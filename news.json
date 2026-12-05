@@ -1,14 +1,54 @@
 {
-  "generatedAt": "2026-12-04T21:39:56.481275+00:00",
+  "generatedAt": "2026-12-05T03:07:09.060183+00:00",
   "categories": {
     "България": [
+      {
+        "title": "Никулден в Бургас - празничната програма по часове - Община Бургас",
+        "description": "",
+        "date": "2026-12-05T00:57:10+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV1lpTXFuekdrV3NsNW5qMm4yNzRDQVZ5cndQdl8zUUVlQ0toLXp1NmNMckpVR1ZyR2hlZkhuWlZPYjg1ekdsTTZJaTBWSkQ0Z0Z6djNCV3haVThSVVBQbnBFYm9jVW9GQzFsclZ6TmhCNHhYd1B6ZGhjZm5hYkVkVGZJZ2dXNjNMNFE?oc=5",
+        "source": "Община Бургас",
+        "image": null
+      },
+      {
+        "title": "Полицията във Варна проверява нощни заведения за деца без придружители",
+        "description": "Специализирана акция в шест нощни заведения и две места, където се организират рождени дни и събития, посещавани от малолетни и непълнолетни, провежда полицията във Варна. Основната цел е да се провери дали в тях има деца без възрастен придружител, каза пред журналисти Надежда Русева, специализиран служител за работа с деца в отдел „Криминална полиция“. Тя припомни, че в тези случаи се налагат актове на родителите, които са пуснали детето без при",
+        "date": "2026-12-04T22:53:15+00:00",
+        "link": "https://www.bta.bg/bg/news/bulgaria/1261539-politsiyata-vav-varna-proveryava-noshtni-zavedeniya-za-detsa-bez-pridruzhiteli",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14187151/4055.jpg"
+      },
+      {
+        "title": "Радиовъглеродният анализ е категоричен: В саркофага лежат костите на цар Самуил",
+        "description": "Лабораторните изследвания и протеомиката са категорични - скелетът принадлежи на биологичен мъж, а датировката е съвместима с годината на смъртта на владетеля",
+        "date": "2026-12-04T22:22:51+00:00",
+        "link": "https://dnes.dir.bg/obshtestvo/radiovaglerodniyat-analiz-e-kategorichen-v-sarkofaga-v-sv-sofiya-lezhat-kostite-na-tsar-samuil",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/10/03/3032585/384x216.jpg?_=1791021810"
+      },
+      {
+        "title": "Вече официално: Кристин Лагард оглави Световния икономически форум",
+        "description": "Досегашният президент на ЕЦБ ще поеме новия пост през март",
+        "date": "2026-12-04T22:09:32+00:00",
+        "link": "https://business.dir.bg/ikonomika/veche-ofitsialno-kristin-lagard-oglavi-svetovniya-ikonomicheski-forum",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/08/19/3018048/384x216.jpg?_=1795623496"
+      },
+      {
+        "title": "ГДБОП пресече незаконен превоз на деца с бусове до софийско училище (снимки)",
+        "description": "Шофьорските книжки на водачите са отнети за 1 година, съобщиха от междуведомствения координационен център",
+        "date": "2026-12-04T21:39:39+00:00",
+        "link": "https://dnes.dir.bg/krimi/gdbop-preseche-nereglamentiran-prevoz-s-busove-na-uchenitsi-ot-sofiysko-uchilishte-snimki",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/12/04/3054805/384x216.jpg?_=1796423481"
+      },
       {
         "title": "Огромна скала се стовари на шосето и затвори пътя през Искърското дефиле (снимки)",
         "description": "Заради срутището полиция отцепи района край Черепишкия манастир",
         "date": "2026-12-04T20:43:10+00:00",
         "link": "https://dnes.dir.bg/intsidenti/ogromna-skala-se-stovari-na-shoseto-i-zatvori-patya-prez-iskarskoto-defile",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/04/3054799/384x216.jpg?_=1796420634"
+        "image": "https://static.dir.bg/uploads/images/2026/12/04/3054799/384x216.jpg?_=1796427213"
       },
       {
         "title": "Съхраняването на българските говори и историческата памет на сънародниците ни в Украйна обсъдиха учени от Българската академия на науките",
@@ -24,7 +64,7 @@
         "date": "2026-12-04T20:10:00+00:00",
         "link": "https://www.bta.bg/bg/news/bulgaria/1261533-mezhduvedomstveniyat-tsentar-na-gdbop-e-signaliziral-institutsiite-za-nereglamen",
         "source": "БТА",
-        "image": "https://www.bta.bg/assets/images/BTA-logo.svg"
+        "image": "https://www.bta.bg/upload/14076567/3005.jpg"
       },
       {
         "title": "Началниците на отбраната на България, Турция и Румъния обсъдиха сигурността в Черно море",
@@ -57,14 +97,6 @@
         "link": "https://dnes.dir.bg/svyat/bryuksel-prevede-po-smetkite-na-kiev-1-8-miliarda-evro-za-otbrana",
         "source": "Dir.bg",
         "image": "https://static.dir.bg/uploads/images/2026/12/04/3054796/384x216.jpg?_=1796416235"
-      },
-      {
-        "title": "Брюксел преведе по сметките на Киев 1,8 милиарда евро за отбрана - Dir.bg",
-        "description": "",
-        "date": "2026-12-04T19:45:02+00:00",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdElzOHBoMDZnRFdPUkpmcHk0bkNHeUo3aVNmU2EyYWQzNl9sUTBpTVprLW13VFFNS296UXFvRE5TX3dOeWxydFV3VWNpMzAtRjlBZlFObnZmeWpVTE1PelhJZFZBOUFLYk5FVUtwUHRrN2Q2MEJpcmxMSEc5a0J1ZEl5SFJFWFBlZDFJNS1aalZja3hqUFE?oc=5",
-        "source": "Dir.bg",
-        "image": null
       },
       {
         "title": "Танцовият ансамбъл на Лили Игнатова получи награда от „Роял Албърт Хол“ на церемония в МВнР",
@@ -169,41 +201,89 @@
         "link": "https://www.bta.bg/bg/news/bulgaria/1261476-s-tarzhestvo-i-zarya-beshe-otbelyazano-zapalvaneto-na-svetlinite-na-kolednata-el",
         "source": "БТА",
         "image": "https://www.bta.bg/upload/14186453/8.jpg"
-      },
-      {
-        "title": "Грейна коледната елха в Самоков, празничната програма през декември продължава с тематични партита и събития",
-        "description": "Грейна коледната елха в Самоков, а празничната програма продължава с коледно влакче и тематични партита. Светлините на дръвчето бяха запалени на площад „Захарий Зограф“, с което в града беше дадено началото на коледните тържества. През декември жителите и гостите на Самоков ще могат да се возят на коледно туристическо влакче, което ще се движи всяка събота и неделя. Курсовете ще бъдат от 10:00 до 12:00 и от 16:30 до 19:30 часа. Маршрутът започва ",
-        "date": "2026-12-04T18:40:29+00:00",
-        "link": "https://www.bta.bg/bg/news/bulgaria/1261438-greyna-kolednata-elha-v-samokov-praznichnata-programa-prez-dekemvri-prodalzhava",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14186255/IMG-206810b3c54d22446ec22e44831838b2-V.jpg"
-      },
-      {
-        "title": "Дигитална платформа с карта, енциклопедия и архив за българите в Украйна беше представена днес в София",
-        "description": "Дигиталната платформа „Българите в Украйна“, обединяваща интерактивна карта на българските селища в Украйна, енциклопедия и отворен архив за личности и исторически събития, свързани с българските общности в Бесарабия, Таврия и Крим, беше представена в Литературен клуб „Перото“ в София от нейния създател Михаил Панайотов - бесарабски българин от село Кулевча, Одеска област, журналист и редактор в Българската национална телевизия, председател на Сд",
-        "date": "2026-12-04T18:38:37+00:00",
-        "link": "https://www.bta.bg/bg/bg-world/1261473-digitalna-platforma-s-karta-entsiklopediya-i-arhiv-za-balgarite-v-ukrayna-beshe",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14186405/IMG_4492.jpeg"
-      },
-      {
-        "title": "Министър Николай Найденов подкрепи в Брюксел европейските насоки за участието на децата във вземането на решения",
-        "description": "Министърът на правосъдието Николай Найденов подкрепи на днешния Съвет „Правосъдие и вътрешни работи“ в Брюксел европейските насоки за обратна връзка с децата и обърна внимание на значимостта от целенасочени усилия за включване на децата в уязвимо положение. Децата са самостоятелни субекти на права и мнението им трябва да се отчита на всички етапи от процеса на формиране на политиките, подчерта Найденов, цитиран в съобщение на пресцентъра на право",
-        "date": "2026-12-04T18:32:33+00:00",
-        "link": "https://www.bta.bg/bg/news/bulgaria/1261469-ministar-nikolay-naydenov-podkrepi-v-bryuksel-evropeyskite-nasoki-za-uchastieto-",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14186239/0412-4.jpg"
-      },
-      {
-        "title": "Полски изтребители прехванаха руски \"Ил-20\" над Балтийско море",
-        "description": "Разузнавачът е летял на 40 км северно град Ярославец, но полското въздушно пространство не е нарушено",
-        "date": "2026-12-04T18:27:34+00:00",
-        "link": "https://dnes.dir.bg/svyat/polski-iztrebiteli-prehvanaha-ruski-ilyushin-il-20-nad-baltiysko-more",
-        "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/04/3054788/384x216.jpg?_=1796412736"
       }
     ],
     "Свят": [
+      {
+        "title": "Американските конгресмени публикуваха стенограмата от изслушването във вторник на изпълнителния директор на Nvidia Дженсън Хуан",
+        "description": "Американските конгресмени публикуваха стенограма от изслушването във вторник пред Комисията по външни работи и специалната парламентарна комисия по въпросите на Китайската комунистическа партия на главния изпълнителен директор на технологичната компания Nvidia Дженсън Хуан относно връзката си с Алис Хуан и това какво знае за отклоняването на усъвършенствани чипове за изкуствен интелект към Китай, предаде Ройтерс. В показанията си, дадени при закр",
+        "date": "2026-12-05T02:22:49+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1261547-amerikanskite-kongresmeni-publikuvaha-stenogramata-ot-izslushvaneto-vav-vtornik-",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14186220/3a0dbef99a864464820d48492f28c631--3--7a4d990873914c6383f1a2dc60e56491.jpg"
+      },
+      {
+        "title": "Германският президент Щайнмайер направи прощално посещение в Чехия",
+        "description": "Германският президент Франк-Валтер Щайнмайер, чийто мандат скоро изтича (президентски избори в Германия ще бъдат произведени на 30 януари догодина) посети тази седмица Чехия. Визитата на Щайнмайер бе предварително оповестена, като чешката информационна агенция ЧТК съобщи за нея още на 27 ноември. В информацията си от 27 ноември ЧТК отбеляза, че Щайнмайер ще се срещне с чешкия президент Петър Павел и че двамата ще обсъдят бъдещето на отношенията м",
+        "date": "2026-12-05T01:39:52+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1261530-germanskiyat-prezident-shtaynmayer-napravi-proshtalno-poseshtenie-v-chehiya",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14172660/1a2460d1a7ef400bbb09e89a0c5e919f--0--a98798ca3e1f49db8cbb374bc18d104c.jpg"
+      },
+      {
+        "title": "Украинският президент Зеленски възнамерява от догодина да повиши минималната заплата в армията",
+        "description": "Украинският президент Володимир Зеленски съобщи, че възнамерява да повиши от 1 януари минималното месечно възнаграждение в армията на 40 000 гривни (890 долара). Това означава двойно по-голяма заплата за някои войници, докато на този фон Украйна продължава да се отбранява срещу руската инвазия, предаде ДПА. \"Войниците, които в момента получават по между 20 000 и 30 000 гривни на месец, от началото на новата година ще започнат да получават по поне",
+        "date": "2026-12-05T00:32:03+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1261544-ukrainskiyat-prezident-zelenski-vaznameryava-ot-dogodina-da-povishi-minimalnata-",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14150825/878c505f9de74f02834bd5dd5ffa99de--0--e3d7481dd6e44a0299bcbc937b3b48ff.jpg"
+      },
+      {
+        "title": "Американски Ф-16 се разби край бреговете на Иран, пилотът катапултира, съобщи \"Уолстрийт джърнъл\"",
+        "description": "Американски изтребител Ф-16 се разби в района на Ормузкия проток, а пилотът му бе спасен от безекипажен катер (морски дрон) на САЩ, съобщи \"Уолстрийт джърнъл\", цитиран от агенциите. Според източници на изданието пилотът е изпълнявал мисия в района на протока, когато самолетът паднал и се разбил, а Вашингтон в момента изяснява причините за катастрофата. Президентът на САЩ Доналд Тръмп потвърди новината, съобщиха агенциите. \"Всичко с него (летеца) ",
+        "date": "2026-12-05T00:00:57+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1261543-amerikanski-f-16-se-razbi-kray-bregovete-na-iran-pilotat-katapultira-saobshti-",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/3623771/95efdf2423534218a61015f29db33962--0--9a9a5ef2b32c4328b99c2afda9f93c2e.jpg"
+      },
+      {
+        "title": "Американски Ф-16 се разби край бреговете на Иран, а пилотът беше спасен с морски дрон",
+        "description": "Президентът на САЩ Доналд Тръмп съобщи, че изтребител Ф-16 се е разбил в Близкия изток, но пилотът е \"добре\" и е в \"отлично\" състояние. Президентът обаче заяви, че на този етап не е ясно какво точно се е случило със самолета, нито дали е бил свален, или е паднал вследствие на техническа повреда. Всичко това се случва в момент, когато наскоро се навършиха девет месеца от началото на войната в Иран, предаде Асошиейтед прес. Американски официален пр",
+        "date": "2026-12-05T00:00:00+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1261546-amerikanski-f-16-se-razbi-kray-bregovete-na-iran-a-pilotat-beshe-spasen-s-morsk",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/3623771/95efdf2423534218a61015f29db33962--0--9a9a5ef2b32c4328b99c2afda9f93c2e.jpg"
+      },
+      {
+        "title": "Изпълнителният директор на Nvidia Дженсън Хуан ще бъде изслушан при закрити врата в четвъртък в Комисията по разузнаване на Камарата на представителите",
+        "description": "Главният изпълнителен директор на компанията Nvidia Дженсън Хуан ще даде показания на 10 декември при закрити врата пред Комисията по разузнаване на Камарата на представителите на Конгреса на САЩ, съобщи председателят на комисията, цитиран от агенциите. Конгресмен Роб Крауфорд от републиканците заяви, че изслушването ще бъде засекретено \"с цел да можем да изясним до дъно някои много сериозни опасения за националната сигурност\". Това ще бъде трето",
+        "date": "2026-12-04T23:46:23+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1261542-izpalnitelniyat-direktor-na-nvidia-dzhensan-huan-shte-bade-izslushan-pri-zakriti",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14173446/f8546fa62bf545e1b0a0562e699a78ff--0--6f3655373eba4c2aa18b90d437f93495.jpg"
+      },
+      {
+        "title": "НАТО, ЕС и Украйна призоваха Русия да се съгласи на дата за мирни преговори",
+        "description": "НАТО, ЕС и Украйна призоваха Русия \"без повече отлагане да се ангажира със съдържателни преговори\" за прекратяване на войната в Украйна, съобщиха Франс прес и ДПА. \"Приканваме Русия да се съгласи на дата и без повече отлагане да се ангажира със съдържателни преговори\", заявиха те в обща позиция след видеоконферентен разговор, в който участваха специалните пратеници на президента на САЩ Доналд Тръмп, а също и висши европейски и натовски представит",
+        "date": "2026-12-04T22:26:00+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1261548-nato-es-i-ukrayna-prizovaha-rusiya-da-se-saglasi-na-data-za-mirni-pregovori",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/11835592/358e22f9bc1c42dcbe22fa37b2401eae--0--f1e609eb9cd34d6084fab07322956622.jpg"
+      },
+      {
+        "title": "Великобритания, ЕС и НАТО призоваха Русия да започне преговори за Украйна \"без отлагане\"",
+        "description": "Великобритания, ЕС и НАТО призоваха Русия \"без повече отлагане да се ангажира със съдържателни преговори\" за прекратяване на войната в Украйна, предаде Франс прес. \"Приканваме Русия да се съгласи на дата и без повече отлагане да се ангажира със съдържателни преговори\", заявиха те в обща позиция след видеконферентен разговор, в който участваха специалните пратеници на президента на САЩ Доналд Тръмп, а също и висши европейски и натовски представите",
+        "date": "2026-12-04T22:26:00+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1261537-velikobritaniya-es-i-nato-prizovaha-rusiya-da-zapochne-pregovori-za-ukrayna-be",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/11835592/358e22f9bc1c42dcbe22fa37b2401eae--0--f1e609eb9cd34d6084fab07322956622.jpg"
+      },
+      {
+        "title": "ЕС ще наложи нови санкции на Русия заради Украйна",
+        "description": "Европейският съвет съобщи, че ще наложи нови санкции на Русия и ще продължи да предлага ограничителни мерки, колкото дълго е необходимо, докато Москва не бъде принудена да започне искрени преговори за устойчив и траен мир в Украйна, предаде Ройтерс. \"Русия трябва да бъде държана отговорна за нарушенията си на международното право\", добави Съветът.",
+        "date": "2026-12-04T22:12:00+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1261536-es-shte-nalozhi-novi-sanktsii-na-rusiya-zaradi-ukrayna",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14158693/5fbb3b02b53f4d7bbd159c1a4562004a--0--6fa7193f878a492bae0acab9f6a82bde.jpg"
+      },
+      {
+        "title": "УзА: Копия на 45 редки ръкописа на Авицена бяха пренесени от Индия в Узбекистан",
+        "description": "Копия на 45 редки ръкописа на Авицена (Абу Али ибн Сина) бяха пренесени от Индия в Узбекистан, предаде узбекистанската агенция УзА. Агенцията отбелязва, че издирването на ръкописното наследство на великия учен, съхранявано в колекции по целия свят, и осигуряването на достъп до него за научни изследвания придобива днес не само историческо, но и стратегическо икономическо значение. Изследователска експедиция в Индия, организирана в рамките на изпъл",
+        "date": "2026-12-04T21:57:00+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1260865-uza-kopiya-na-45-redki-rakopisa-na-avitsena-byaha-preneseni-ot-indiya-v-uzbekis",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14184310/0893c2df508a01741574cf7b9be99187_nor%D0%BB.jpg"
+      },
       {
         "title": "Доналд Тръмп каза, че ще се запознае със закона \"Епстийн\", но той все още не е дошъл на бюрото му",
         "description": "Президентът на САЩ Доналд Тръмп каза, че ще се запознае с мерките, приети от Конгреса, за публикуване на още досиета, свързани с покойния осъден сексуален престъпник Джефри Епстийн, но те все още не са на бюрото му, предаде Ройтерс. \"Ще ги погледнем. Все още не са ми изпратени\", заяви Тръмп пред рерпотери на заминаване от Белия дом за посещение в Аризона. Ускореното приемане по-рано тази седмица на законопроекта от Конгреса изправя президента реп",
@@ -219,6 +299,14 @@
         "link": "https://www.bta.bg/bg/news/world/1260816-kazinform-kazahstanskite-vlasti-predlagat-alkoholat-da-bade-etiketiran-s-kyuar-",
         "source": "БТА",
         "image": "https://www.bta.bg/upload/10619713/2dd22803ab4f43f7a18b4dfd4c2dbca1--0--1b82060d23ca44a89fd01cf3211b5592.jpg"
+      },
+      {
+        "title": "Международните стабилизационни сили може да влязат в ивицата Газа до месец или два, заяви Николай Младенов пред АП",
+        "description": "Върховният представител за ивицата Газа на Съвета за мир на американския президент Доналд Тръмп – Николай Младенов, заяви днес пред Асошиейтед прес, че Международните стабилизационни сили (МСС) може да влязат в населения с палестинци анклав през следващите 30 до 60 дни. В интервю за АП Младенов посочи и че се очаква обучението на палестински полицейски сили, чийто състав е предварително проверен, да започне в Египет „съвсем скоро“. И двете стъпки",
+        "date": "2026-12-04T20:30:00+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1261538-mezhdunarodnite-stabilizatsionni-sili-mozhe-da-vlyazat-v-ivitsata-gaza-do-mesets",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14186922/80e015a4b6aa45ef88afeced0028d480--0--7fda4ac251ee4fdb8bb20ec7fd672296.jpg"
       },
       {
         "title": "Международните стабилизационни сили може да влязат в ивицата Газа до месец или два, заяви Николай Младенов пред АП",
@@ -261,132 +349,20 @@
         "image": "https://www.bta.bg/upload/14184434/9ce62849f0494d16aae67aa503391be9--0--d84a2937a3a74ccab290e953bf39ff1c.jpg"
       },
       {
+        "title": "Руска ракетна атака взе две жертви и рани най-малко 11 души в Киев, съобщиха властите",
+        "description": "Руските сили атакуваха снощи украинската столица Киев с балистични ракети. При нападението са убити двама души, а най-малко 11 са ранени. Това съобщиха украинските власти, цитирани от Ройтерс. Градската военна администрация изнесе данните в публикация в Телеграм. Но според кмета Виталий Кличко ранените са 12, включително две 16-годишни момчета. Двама души са в тежко състояние, каза той. По-рано Кличко съобщи, че от развалините е извадено тяло и ч",
+        "date": "2026-12-04T19:10:00+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1261540-ruska-raketna-ataka-vze-dve-zhertvi-i-rani-nay-malko-11-dushi-v-kiev-saobshtiha",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14186921/2b810dc826714b889e61dda414ab88cf--0--834f15f0a62442208100a798a8469ff9.jpg"
+      },
+      {
         "title": "Отломки от руски дрон раниха най-малко един човек в центъра на украинската столица Киев тази вечер, заяви кметът Кличко",
         "description": "Отломки от руски дрон паднаха в центъра на украинската столица Киев тази вечер в центъра на Киев и раниха най-малко един човек, заяви кметът на украинската столица Виталий Кличко, цитиран от Ройтерс. Отломките са паднали близо до аптека, повредена е административна сграда, написа Кличко в комуникационното приложение Телеграм. Очевидци заявиха пред Ройтерс, че са чули силни експлозии в Киев.",
         "date": "2026-12-04T19:10:00+00:00",
         "link": "https://www.bta.bg/bg/news/world/1261504-otlomki-ot-ruski-dron-raniha-nay-malko-edin-chovek-v-tsentara-na-ukrainskata-sto",
         "source": "БТА",
         "image": "https://www.bta.bg/upload/986478/e61ee13822a54bbab69ff30e0e515da4--0--b371f8a58e9e412fb8ddd05f105a704f.jpg"
-      },
-      {
-        "title": "Ливанската армия арестува 13 души след сблъсъци по време на протести в подкрепа на \"Хизбула\"",
-        "description": "Ливанската армия заяви, че е арестувала днес 13 души заради нападения, при които са ранени петима войници, по време на нови протести в подкрепа на ливанското ислямистко движение \"Хизбула\", предаде ДПА. Военните обявиха, че сред арестуваните има ливанци, сирийци и палестинци. Те са обвинени в стрелба и хвърляне на ръчни гранати срещу войници. Повредени са и превозни средства на въоръжените сили. Протестиращи блокираха няколко пътища, водещи до лет",
-        "date": "2026-12-04T18:47:00+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1261491-livanskata-armiya-arestuva-13-dushi-sled-sblasatsi-po-vreme-na-protesti-v-podkre",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/649166/13e9922a2e0a4c9896a90a39282a90a9-04a3eea50ab74f22a9f7340e252a9081-8f84645dcc2c47899eada6ab6081c521-74ed2.jpg"
-      },
-      {
-        "title": "\"Нощ на звездите\": 15-ото издание събира на една сцена таланти от цял свят - БНТ Новини",
-        "description": "",
-        "date": "2026-12-04T18:47:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMVNoMDBjNVFFRmhHTVZqdXBmXy1RZWxYZHVZNFdPLXU4RHZHM0NCOXZaMmRxVGVjQTJ2aGZpb1NtaXBCWHk3dUtjX255UHJKZFhPX1lfNktQanBReTJWcDg4aTR4ZFRGTXNfamZTb3B6VVdIYnRDYUxGT3pEWmU4a3ZiT2phVFVmV0tVOThyWXNsVTNoVHlfU2VHSVNUY0w3QXd6UjRRQ2NNaVlmQnptbEJoLXA4MzA?oc=5",
-        "source": "БНТ Новини",
-        "image": null
-      },
-      {
-        "title": "Двайсет и един души бяха ранени във Виена при катастрофа на трамвай и бетоновоз",
-        "description": "Двайсет и един души бяха ранени днес в тежка пътна катастрофа във Виена, при която се сблъскаха трамвай и бетоновоз, информира в писмено изявление ръководството на градски транспорт на австрийската столица, цитирано от виенското радио. Според първите постъпили данни шофьорът на бетоновозът вероятно не е забелязал трамвая при завой. Вследствие на сблъсъка трамваят е излязъл от релсите, като е сериозно повреден. \"При инцидента са ранени 21 души, ед",
-        "date": "2026-12-04T18:36:39+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1261493-dvayset-i-edin-dushi-byaha-raneni-vav-viena-pri-katastrofa-na-tramvay-i-betonovo",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/682422/91fff1814f9546939dfcad49c77a3efe-91fff1814f9546939dfcad49c77a3efe-b51859b4adf84ff6892e70c1fc6d8531-50825.jpg"
-      },
-      {
-        "title": "Какво може да стои зад пищното посрещане, оказано на Ким Чен-ун при първата му държавна визата в Китай",
-        "description": "Пищното посрещане на Ким Чен-ун по време на първата му държавна визита в Китай, която се състоя тази седмица, породи разнопосочни оценки и коментари от страна на анализатори и експерти. След посещението си в Китай севернокорейският лидер заяви, че визитата е издигнала отношенията между двете страни на “ново, по-високо ниво“, предаде Франс прес. По време на разговорите в Пекин във вторник Ким Чен-ун и китайският президент Си Дзинпин се ангажираха ",
-        "date": "2026-12-04T18:14:24+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1261454-kakvo-mozhe-da-stoi-zad-pishtnoto-posreshtane-okazano-na-kim-chen-un-pri-parvat",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14176035/6925b740bcfa4ce08e969c7d6b47909b--0--678fe004108b40b6a853aea744f81974.jpg"
-      },
-      {
-        "title": "Урсула фон дер Лайен заяви, че днес са преведени 1,8 милиарда евро по Заема за подкрепа на Украйна от ЕС",
-        "description": "Председателят на Европейската комисия Урсула фон дер Лайен заяви в публикация в социалната платформа Екс, че днес от Европейския съюз са преведени 1,8 милиарда евро по компонента за отбрана в Заема за подкрепа на Украйна от ЕС. \"Току-що разговарях с президента Володимир Зеленски. Морският транспорт в Черно море - жизненоважен маршрут за световната продоволствена сигурност - остава застрашен от руски атаки. Това може да има тежки последици за хора",
-        "date": "2026-12-04T18:06:42+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1261466-ursula-fon-der-layen-zayavi-che-dnes-sa-prevedeni-1-8-miliarda-evro-po-zaema-za",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14103734/03bad3466b1a4a129a185f76e7e8f5b6--0--7cbe7e64108341aeb0084b4688d62072.jpg"
-      },
-      {
-        "title": "Началникът на отбраната на Германия определи навлизането на руски ракети във въздушното пространство на Полша като нападение",
-        "description": "Началникът на отбраната на Германия Карстен Бройер определи навлизането на три руски крилати ракети във въздушното пространство на Полша преди две седмици като нападение и ясен сигнал към Запада, предаде Ройтерс. \"Това нападение, извършено от Русия, очевидно съвпадна с провеждането на военно учение на Коалицията на желаещите в Полша\", заяви той в интервю за германската обществена телевизия А Ер Де.",
-        "date": "2026-12-04T17:45:12+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1261452-nachalnikat-na-otbranata-na-germaniya-opredeli-navlizaneto-na-ruski-raketi-vav-v",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/7065007/0d936b7adb3d41c7a5b0b5f8c9ea2efd--0--b56ccfc8e82a480e8be54dfc72fc250e.jpg"
-      },
-      {
-        "title": "Лондон и Париж заявиха, че викането на посланиците им в Москва е \"маньовър на Кремъл\"",
-        "description": "Франция и Обединеното кралство заявиха днес, че извикването на посланиците на двете страни в Москва е \"маньовър на Кремъл\", с който се цели \"отклоняване на вниманието от усилията за мир\" в Украйна, предаде Франс прес. Посланиците на Великобритания и Франция бяха извикани днес в руското Министерство на външните работи заради предполагаем текстови запис от разговор между британския премиер Анди Бърнам и френския президент Еманюел Макрон, който френ",
-        "date": "2026-12-04T17:43:58+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1261445-london-i-parizh-zayaviha-che-vikaneto-na-poslanitsite-im-v-moskva-e-manyovar-n",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/2456085/d6b6493ed62849469f0001441b3e664f--0--01a8ffb124014e8688c7108b967fca8b.jpg"
-      },
-      {
-        "title": "Външният министър Лавров ще ръководи делегацията на Русия на срещата на върха на Г-20 в САЩ, обяви Кремъл",
-        "description": "Външният министър Сергей Лавров ще ръководи делегацията на Русия на срещата на върха на Г-20 в Маями на 14 и 15 декември, предадоха световните агенции, като се позоваха на говорителя на Кремъл Дмитрий Песков. „По нареждане на руския президент Владимир Путин външният министър Сергей Лавров ще оглави руската делегация на срещата на върха на Г-20 в САЩ“, заяви Песков. Президентът на САЩ Доналд Тръмп по-рано днес заяви, че не очаква руският президент",
-        "date": "2026-12-04T17:26:04+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1261441-vanshniyat-ministar-lavrov-shte-rakovodi-delegatsiyata-na-rusiya-na-sreshtata-na",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/13847303/139995d315164d428491371c4f38e0ec--0--9d9cde531fcc48208c981f158fef0fb6.jpg"
-      },
-      {
-        "title": "Самолет пусна над Хавана листовки с призив за свободни избори",
-        "description": "Най-малко един малък самолет пусна днес над Хавана листовки с призиви за свободни избори и свобода на словото, предаде Асошиейтед прес. Кубинският президент Мигел Диас-Канел окачестви случилото се като антиправителствена провокация. Засега не е ясно кой е организирал операцията. Става дума за \"явна контрареволюционна провокация\" и за \"част от ескалираща кампания на агресия срещу Куба, която компрометира сигурността ни и териториалната ни цялост\",",
-        "date": "2026-12-04T17:13:02+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1261419-samolet-pusna-nad-havana-listovki-s-priziv-za-svobodni-izbori",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/304200/Cuba-flag.jpg"
-      },
-      {
-        "title": "ТАСР: Словакия и САЩ потвърдиха стратегическото си партньорство на разговори в Братислава",
-        "description": "Словашкият външен министър Юрай Бланар и заместник-министърът Марек Ещок посрещнаха днес в Братислава заместник-държавния секретар на САЩ по политическите въпроси Алисън Хукър и придружаващата я делегация, предаде словашката новинарска агенция ТАСР. Министерството съобщи, че двете страни са потвърдили, че САЩ са ключов стратегически партньор и съюзник на Словакия и че имат силни исторически връзки. Двете страни се съсредоточиха върху по-нататъшно",
-        "date": "2026-12-04T17:09:28+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1261435-tasr-slovakiya-i-sasht-potvardiha-strategicheskoto-si-partnyorstvo-na-razgovori",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/304397/Slovakia-agency.jpg"
-      },
-      {
-        "title": "Германският външен министър ще посети в близките дни Пакистан и Китай",
-        "description": "Германският външен министър Йохан Вадефул ще посети през следващите дни Пакистан и Китай, съобщи министерството на външните работи в Берлин, цитирано от ДПА. Вадефул ще призове двете страни да засилят натиска върху Русия, за да я убедят да започне сериозни преговори за прекратяване на войната в Украйна, заяви говорителка на германското външно министерство. Тя отбеляза, че Пекин и Исламабад поддържат близки отношения с Москва. През уикенда Вадефул",
-        "date": "2026-12-04T17:05:46+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1261409-germanskiyat-vanshen-ministar-shte-poseti-v-blizkite-dni-pakistan-i-kitay",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14182152/0b7ba26703da411092cfdd53740861e4--0--4cd4ae8fa59e46448b3ddc70dbf1fa21.jpg"
-      },
-      {
-        "title": "YouTube ще плаща по-малко пари от Disney за излъчване на наградите Оскар - manager.bg",
-        "description": "",
-        "date": "2026-12-04T16:40:01+00:00",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZjR6SmhJcU1DbGhiUnU0bkp4Y0xLSGRUbU5CNFlaX0pmUXNOQmViZjBzX1VWVEJocWZyX25FVEZjaFhZMWhxT0VEZTROYW56Zm5qeUdzdVFQTnZIeE9WZ3Y2eG5uWjV3bjhHNDhueHd3R1NQU1NvT0VpdHFXazBjLUwtUV8teTBiQkYtRF9ybWNpWVdDc2NwZlZ3N3l3MDVlcTlHakRoLUp2aF8yelJVcERnTUN1MnVqUEtPMS1TMlhidERUWlNRdGphcVE1QkNuU0NEWFBfZjNVanlvdUplbG5KZ3o?oc=5",
-        "source": "manager.bg",
-        "image": null
-      },
-      {
-        "title": "Пакистанският премиер се срещна с иранския президент в Техеран",
-        "description": "Иранският президент Масуд Пезешкиан заяви днес, че Иран е готов за диалог и че страната настоява за мирно решение на конфликта със САЩ, като в същото време подчертава правото си на самоотбрана, предаде Ройтерс. Усилията за посредничество за прекратяване на конфликта, който започна с американски и израелски удари по Иран през февруари, като цяло буксуват през последните седмици и ударите по корабоплаването в Залива и срещу Саудитска Арабия от стра",
-        "date": "2026-12-04T16:39:33+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1261417-pakistanskiyat-premier-se-sreshtna-s-iranskiya-prezident-v-teheran",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14100205/b6d4258cada94baeb1419a6c5e7247e2--0--87ab4ed07713483fb7fe54a8fc17af66.jpg"
-      },
-      {
-        "title": "Турският вицепрезидент призова за преодоляване на напрежението около Иран чрез дипломация след среща с иранския президент в Техеран",
-        "description": "Турският вицепрезидент Джевдет Йълмаз призова днес за преодоляване на напрежението около Иран чрез дипломация и подчерта важността на стабилността и мира в ислямската република за Анкара, съобщи сайтът „Тюркийе тудей“. Йълмаз говори след среща с иранския президент Масуд Пезешкиан в кулоарите на провеждащата се в Техеран 18-а среща на върха на Организацията за икономическо сътрудничество (ОИС). В изявление в Екс след срещата Йълмаз заяви, че с Пез",
-        "date": "2026-12-04T16:33:00+00:00",
-        "link": "https://www.bta.bg/bg/news/balkans/1261324-turskiyat-vitseprezident-prizova-za-preodolyavane-na-naprezhenieto-okolo-iran-ch",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/13310040/3369564f231a42d9afcb8cc32490f949--0--db356a0b1824440cb3afecbd4413d07b.jpg"
-      },
-      {
-        "title": "Партията на Вучич ще бойкотира президентските избори в Сърбия - Свят - manager.bg",
-        "description": "",
-        "date": "2026-12-04T13:40:01+00:00",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZGN1dTFhWUhudEZjOTdPem96aEVCZ2thYnFfS0VUM3RKYndycVU4S3FId2J1OG5vT19xalJvaEVJSDBCamFKMDdKMzY0MGdRV3VFY0VqVmEwa3p6VkhOODZjZW1peTdrSmFrWWg0TGwyQWFteENsNFpRMFpOV0s5TEZabXBFbGl6QzNqNTJQYy1wVUJTR2c1TExYSU5jNENudFlNWWY2RXZndzF1?oc=5",
-        "source": "manager.bg",
-        "image": null
       },
       {
         "title": "За първи път: Броят на милиардерите по света премина границата от 3000 души - Свят - manager.bg",
@@ -401,6 +377,30 @@
         "description": "",
         "date": "2026-12-04T12:31:12+00:00",
         "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZUljaFREUUhMbnd4QW9NWUVnY3RJcmhVX1R0QXh2OVk3Q3NDM2ZKWEJpS2V5SjMycC1iczFVREZOTGo5c1VEN2Q4WlEtU1RIcE5tNjdkY2xGaHJ4Wm1zS0c2V1lILTVWSXdJV0FHMS11cHUyV3kwcnJYTDlNdFpvZmEwVjlidnNTaVZoMGtLSzBDenVNSFQ0cUw1OHQwRTRhNjBGRjdneV9xR2N1WDJ2U3Y2OGZVclZQX0xCdjRPcjNOZlY0c2UwOVZ6aHQ2elNqWk0tUnp1ei1WQQ?oc=5",
+        "source": "manager.bg",
+        "image": null
+      },
+      {
+        "title": "YouTube ще плаща по-малко пари от Disney за излъчване на наградите Оскар - manager.bg",
+        "description": "",
+        "date": "2026-12-04T12:07:27+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZjR6SmhJcU1DbGhiUnU0bkp4Y0xLSGRUbU5CNFlaX0pmUXNOQmViZjBzX1VWVEJocWZyX25FVEZjaFhZMWhxT0VEZTROYW56Zm5qeUdzdVFQTnZIeE9WZ3Y2eG5uWjV3bjhHNDhueHd3R1NQU1NvT0VpdHFXazBjLUwtUV8teTBiQkYtRF9ybWNpWVdDc2NwZlZ3N3l3MDVlcTlHakRoLUp2aF8yelJVcERnTUN1MnVqUEtPMS1TMlhidERUWlNRdGphcVE1QkNuU0NEWFBfZjNVanlvdUplbG5KZ3o?oc=5",
+        "source": "manager.bg",
+        "image": null
+      },
+      {
+        "title": "The Daily Telegraph: Принц Хари и Меган Маркъл ще останат във Великобритания - Свят - manager.bg",
+        "description": "",
+        "date": "2026-12-04T11:43:30+00:00",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeF9wMzNlT3ZFZGkweTlzdjFEd043SGQ4SnZpSWZCcWUtNjEwbHUwN1F6WDFTMU1aSjlqTmg1eHdmMnUxTUdwVW9HeXZ3NnU5eUhXb2ZzMVhfNFBldXRSWE0tNlpsbTFMMmtQZ3g4aGhGeUF2MFJ2UTdySXRpUk9hamdkWU5la1cwemJnTld6clljS0ZKQ2FheEJkX3I4eWF4amd3bzh0RVVtSDVtR0lZOFUzdWEzQjM2emd2RA?oc=5",
+        "source": "manager.bg",
+        "image": null
+      },
+      {
+        "title": "Президентът на Аржентина си направи с AI клип на Капитан Америка, който бие журналисти - Свят - manager.bg",
+        "description": "",
+        "date": "2026-12-04T11:19:16+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaW1uUEZmem94M2VERlVHcTF0SXJScFdDVVdYbHp0RzFMUDZXNnhrb1FJS2ptZ2xDOGoxUy1ra1BKSXdyMFpaOUdScndKaXlYaVZVTFlWd2FHdDdZbzhRT0tQYkJQQ2VCU0JnN1dwS1ZUN1FzUzRwRjRrVExlODYtdDg2al95ZWF4aDBKVE5oLXdJanFKRHNsdlpTTHVtQkhfbzlRMm45MkN5Zmk3Mnd3czAzalFKclYzcWRLSHJySDhoUHJXakRaQkZR?oc=5",
         "source": "manager.bg",
         "image": null
       }
@@ -420,6 +420,14 @@
         "date": "2026-12-04T13:26:00+00:00",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUWd6clVYZVhQMG9kX3h0OV9ORFZ6TG9TV0tLbkN0amVRU2l6SnhNanRTSldVcXNDRW9tQUhKSDVyVDN4ZVlTbFdmREVDVjQ3QldKUDZPZzJ1WExWUFozeG9vWEJ5R0FjVVVUekJ3WVFRTGtiT0o4SlVabkJWbnA1eWRhYWNnYzZfQm15ekpEdkYyRXFoMWJybHZvUlRZaWR0QWE4emE2bkx1M3V2Z2JKd1dBZ210SUxROGc?oc=5",
         "source": "Инфоз",
+        "image": null
+      },
+      {
+        "title": "Република на академиците - Площад Славейков",
+        "description": "",
+        "date": "2026-12-04T10:29:17+00:00",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fdEVzT1F5MTBkdWVZbnhsRWFKRG9LVUc5d3lUdjF0OUJhOTRRMHBGTjBwMTdLQ2Jnd1JWandvZWE0X3FlSmFZSnI0dk9Rb3ZLUVI5SHU3YmJmY0N2eGJDd2x4SUp0ZVlhMW5pQg?oc=5",
+        "source": "Площад Славейков",
         "image": null
       },
       {
@@ -487,14 +495,6 @@
         "image": null
       },
       {
-        "title": "Три български изследователки ще получат по 7000 евро от конкурса „За жените в науката“ - Kafene.bg",
-        "description": "",
-        "date": "2026-12-03T09:03:20+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPNEFPWkc3T2g2VWVBME5zenFEdDBUOGRORy1sMXBfb1JTYVNvd1AtZ1E3MDNJS05vSkpnU085T2JxMVRZNWJiQ1V2b3JKNnV6S0pZMnBzM0dleVQ3U0ZWdHJ6cnVKSktYWjcyRTFKWHBXeXR2T0RlSHlKazZPdHdSSlhGd0FRM1JsdkYyeUs0M1lIX195OE15ZEd0ZUdEX0QzUEVudm1QU0dqcjJNNkhWeFlqZER2LVVnVjRJUEhZM0IzdUxMMTE0OUN1dkdMZU1JbHhicFlJOUpWMWZhcG0zUjBOb01CSjNLcFNOUFQtR2VHcVZrSEQtYkQzMXdRVEVrRm95Y1dtZnc2Q0pKbHZCc3dlZWhidmRKQjVGR011N2YyY2pPd3lIZjdiLVRsb0tQcjRtY2hSVldOc0k?oc=5",
-        "source": "Kafene.bg",
-        "image": null
-      },
-      {
         "title": "Любов Костова: Науката е гладна за млади хора! - БНР Новини",
         "description": "",
         "date": "2026-12-02T11:36:46+00:00",
@@ -511,6 +511,14 @@
         "image": null
       },
       {
+        "title": "5-то издание на Варненския фестивал на науката: Какво да очакваме - БНР Новини",
+        "description": "",
+        "date": "2026-12-02T09:01:47+00:00",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGtUdDFfUDBGZjZpUEVOT0s3Z1hZel9MTkE4T0pPbnBWS05hbThuSFBkME9FUHJ5MVRFS3E0TGZlOWpwSHZlYWJWTVVqd0tOd3M0V2Q0OGpFVlhwSWFXMjlTMjdLc3hTeWhpNjFHLTRlcFJRN0Z5V2tSeEJOZ2lrMkVubDJkNzVTWTM1Q2FkXzVEUC1UVkw5elBfUXJjcE5LTG9kc3BB?oc=5",
+        "source": "БНР Новини",
+        "image": null
+      },
+      {
         "title": "До 31 декември е кандидатстването в конкурса „Създай въздействие“ с три награди от 1500 евро за създаване на прототип - MediaBricks",
         "description": "",
         "date": "2026-12-02T08:44:35+00:00",
@@ -524,6 +532,14 @@
         "date": "2026-12-01T16:50:01+00:00",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEWjdLaEx0WTJ5QXdZMDdFM0JnWXYxVjZ2WTZZWHJnaXhjNkRzN0VFdWhvRXJ4czdhRnFHMUdWUWZwNU5sZWJSVVdLNV9VYVdYSXdWYzBjcTFkV0U?oc=5",
         "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Синдикатът „Висше образование и наука“ настоява за допълнителни 21 милиона евро за възнагражденията в държавните университети - Утро Русе",
+        "description": "",
+        "date": "2026-12-01T15:20:36+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBONVBGX1ZtTUN0ME1DdVJOekNpWl9mcVdDcW5JU1l0U2VaeVdHc0V3eWNrZG85NjRENFVpLWw5Nll6dXZ3WDlmUEZKcWktQdIBSEFVX3lxTFB1eUQyd3lvM3RWWklTQTZsdWgyVXhpWlpOYlVFVkxhUFlKYzVYUjlGcHdwQmFPSVJJb3IyQWVSYzZJaVZITW5NQQ?oc=5",
+        "source": "Утро Русе",
         "image": null
       },
       {
@@ -559,11 +575,11 @@
         "image": null
       },
       {
-        "title": "Институтът по математика и информатика на БАН е домакин на заключителната конференция по програма за отворена наука - БТА",
+        "title": "Институтът по математика и информатика на БАН е домакин на заключителната конференция по програма за отворена наука - Утро Русе",
         "description": "",
         "date": "2026-12-01T10:43:45+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWkJYT0diTDFBbWJQdFZNbzlpVTFyRTJRTmdXbmNkdU5PRFpTNjJrM2JvNTBCUjgwbmcxRHRhQ1hXSjR6a3BnanJFQmhZaGVJd1JKWTVscWtxLWFDQVdlTHk4QS1vNklXeDlzM24tQ29KRGpWOUZOX2hEdG44OUF1M2ZyTUg0WFZQRVZrZnhPZ3BQZFZkbUN1aW1rVG1xbUV4d0pzMzViOUFUczdEMWF1ZTVlemdISy05Sm80?oc=5",
-        "source": "БТА",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmU28weEFOTy1PNVZsRkdzamY3LU9ObWRFUUxHdlAxUHBOcGtpWVZYN1EyTzJqSmZMTC15eGVFNl8tak1BNmg2SDQtZ0pWQdIBSEFVX3lxTE5tUmkwa0dUZ2Z6TE9tdFJFN0RaTFVKMEZRcEJWSk1ubXUya3d3bG01WUd6UFN6VHMtcDg5RXYzbWRWR3BOZDFsSQ?oc=5",
+        "source": "Утро Русе",
         "image": null
       },
       {
@@ -593,19 +609,19 @@
     ],
     "Образование": [
       {
+        "title": "Вторият випуск медици на БДУ получи дипломите си - Chernomorie-bg.com",
+        "description": "",
+        "date": "2026-12-04T20:34:14+00:00",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUY0U2gwNUx6cUNNdGNrYTItZTVFTThpV1JWOExWSGk4VjlMQ29PMDVZczhlUkFzVlFYX2JEUlVkOTdUWjhhWVByanhKUHhxMk01b01IdVozaHZJcTZUMWRFYXZwOHlZU1Y2QmpGeFhsX3JiekhPc09WamwyUksxc0tuSExSQUpHYXVBU0xXa1M?oc=5",
+        "source": "Chernomorie-bg.com",
+        "image": null
+      },
+      {
         "title": "Регионалният център за подкрепа на приобщаващото образование в Ловеч отбеляза 20 години от създаването си - Ловеч днес - новини и коментари - LovechToday",
         "description": "",
         "date": "2026-12-04T19:23:29+00:00",
         "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOV1FWUFlXWFRQV1dBaVhzbDYtekxQd21rakdMVldQS3FCRW1FRWZtaTM0WW01RXRHVkl6M2VJOFVtdWQyMTlwRVUyZE5HX1FtamxGUVdmMWtHTTdjVEU0THVhakZnV0pTb1dlbkhZRXVWekRoV19HV3dyVzZSd0VOWnVpYXBvMUl6MDRmR0xYNm9rSkQ1OEF6aGdfbHRpSXo3YUZudzEzVFNreHFYRjRCYlVlUVJmenJobUdtR01ja2p0NTdidlN4dE92UDdSci0yOTJfQUtXb1o0aEZwR2Y5dlhpSzJNaFhibnBqZ0tLREZnUmhjM1hQMkttanJZVEZjMm9jck9Yb2hTVkVrd2NQNTJrU3VVTjFBQ3dWclVYVDc0YW92blBpaTlxWGdqV2ZsdFpRbzhReUFVQW03TWdBS1FQbw?oc=5",
         "source": "LovechToday",
-        "image": null
-      },
-      {
-        "title": "🔗Линк в коментарите ⬇️ Министърът на образованието Георги Вълчев съобщи, че вече се обсъждат варианти за обследване на всички учебни заведения в столицата и търсене на дългосрочни решения за отоплението им - Facebook",
-        "description": "",
-        "date": "2026-12-04T17:10:43+00:00",
-        "link": "https://news.google.com/rss/articles/CBMimAVBVV95cUxPUlFIZHREbnFQNVdDb1RXdmdNdDJkS01Ja25Zc003WEl0c2JFMjJHRDlvN3VnSnVxR2lhXy1FSXAwSzBPdW5acjRUblNxS25zdmZ0U3VieFZPa0ltdDFGaHAwYjlqRkw5R2NUZUN1Zk9ZNFdjVjkyVDZRc1p1WXdSLXdINFNKZlRKTFZWM21xek83aGloVDhOalhURkVmRmNuOXJ6NVNlTHA3a2xvWjRfX0tqdjh4MmhmcmZrZEdSU2JiM29mbU5LREkxS0s4Vmp4aER6Zm9vUFpfaU5yNUwwU09wVDFOY2M2cWI0T3NIN0hnRV95NXlpY1V2RERBR3FoU25jeUdVUTVPUHVjSWhHM2UwV2I5anJHRi1iRnNPWDhId1dpTTVLTk53Mzh5R3FtV0RuY1Z6UWJhbUVqR3Q2N2RVLXZmQjZMcGxOOF9VY2puU1QxZEpTSndPdWotMnVfWFBDX1RfNkxiR3ByakhteUs5RElEVlVuUm5oNUtmS0dPX3VNam1VTXBzVjRRZFl6NmM2dXRvbWs5UVFzRTFjRG1iYkpzZlhad2lvZkRNZmlHUGRoaEQ5NU5EX2hqTWZfbGxLZWw1THMtZWRqa0NGeHRPc25lVHB3cEcxR0hDQVRyRmZoNUNXMXprRVdIdGdqcWpDMklMS1dvcUNqWDYxWGY1OTBMUV9jUXFLcVFBdDVYQWluYWcxbzIyR1dnaTZmLUJHMlc3NU55T2U5c3ZyNDZEVGZCQV9rc1VEbjRSeElNMzREZ2RvOG1DalU3YU9MeW9BbU5tdnhpOFdJZXhUTWtmQ0FlbFQxcVRoMGROaDRYUy12WW5KYkplMDZQUUxiZWRnVmhZZzJaTnFmNU9ub3BNUGx4bGY0?oc=5",
-        "source": "Facebook",
         "image": null
       },
       {
@@ -617,11 +633,43 @@
         "image": null
       },
       {
-        "title": "185 години традиции и поглед към бъдещето отбеляза Шесто основно учили... - Загора БГ",
+        "title": "Румен Радев: Пловдив може да бъде модел за развитие на професионалното образование и индустрията в цяла България - Novinata.bg",
         "description": "",
-        "date": "2026-12-04T14:42:15+00:00",
-        "link": "https://news.google.com/rss/articles/CBMipwVBVV95cUxPM05iMmVvZ0h0SnV1UXZWYUFRYVdzMmJlcTFoLTlrVmpkQm9BN2p2dGRicGoyUVBFSlJXbElQV0xCeUVRYlRoZnhGd2xFREFXZHdKQ2JLQVVzM1RqUlhGVWRRalRiLTVmcWsxV3pwQjlPdFZFRElxODRscmhHREYtcHZOcFRGWkNwcHNzeU1vN3d5WW0xU0pQaU5aS2hQZGdxd2VSM0JhYWQ2MGFjUmp6Um1BLTRDRTFnWEdneHBmWXhNV2FiWDVZTDFDZjYyWEFvR25fdUxacUdhMERPVFFGQjlGdGw0WWxSWWd5UFFSeG15b1ZsdDUwX2YyY1ZVNG1XeTNqVFdISEs3ZzdtYTF0M3VxcHpMZWh1aTM3bUtVTTJDNFo4cUh6eFZ0QWdhSzc3N3JPUVU0WFQ1TjNKU28tS2hpZV9IWnd6NlRwTnV0bnhiem9kenRuRnZWNEhDTVoyRUhDU0ktUFJGLUNfUUZuUnlLMHY0SHZpRjA5TlBJdDhfRlAzdzNIQUxKZ09ORjNzeGJ6NVpfWWlYZ0l0Y1lQbEVJWlV0UDdJc08xM0dtdUN2YWYxblRxTEFTRF9uMWJyQmNTSl9HTF8yS0t3VjNfbzA3NW9XazVxV2lHTUdKeFRFSHk2Zmw5NEdZQ1psb1NON3I4UlNIUVJwU1JfRkhzeDVIaWI2ZXdhYTcxdlJPWHYya0RxUnVqMlNlME9Zb3Y2VTh4RTRobUVXR3hjT0lHcXVwMGFLU1J5RV9ZcHo0QXNjUlFCUTRoc3ZNVGVrSTdST0dmMVpTd2gtMW9qSm9ZaS1wWXpQakhSYXNSMHhrODdfZjZoRlVuTjFKaFdUUkYycGhyUTBLQm9rdk9Db05hMWg5RjY2NzR6TC1UTmJrRlE5emoydUNB?oc=5",
-        "source": "Загора БГ",
+        "date": "2026-12-04T14:20:12+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZXVYMWxHR3lUNldaOUxnSFVTdVZqUHQ3ZGQ5d3RIUThkQVAyanpnekJuZXY1X0JoYk1iMndjS2VZLU53WFV4b1ktNkFCUjFiNzRLY2hvYzcxN3k2ZUFTSTlsTGh6cE1Ybk1hZWU1RURESk5ER3dlTlRwOVBsUFBxQk1aTlhEU3Nncy1mWDh6cmJnUTlEdE5tT1NLdnZNeWlxcmJqM3FEYzY5c0dpNTI5Tlp3ZmVBNE1RaTR1SW1IT2x1MEZhOXViV3Z4T3Rlcm9pQ05KMkxLdTU?oc=5",
+        "source": "Novinata.bg",
+        "image": null
+      },
+      {
+        "title": "Ученичка от ПГТ с награда от кмета на Бургас - Chernomorie-bg.com",
+        "description": "",
+        "date": "2026-12-04T13:38:19+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGVYdDNhU29aa2hEVTAzakJvR2RVOS1XeDR4bElnakNLNE1uMlI2SDZXaHJNYUFpN0RKdW5xdF9xcnRFVkRDbzFGQTdxOUxFYkM5Tjg4N1BkaGlxUVFYTTBOZ3lQbEZ6Vkl5VzBkUWxSaDZxa25kNmVGVWFpMHl5Y09Gb3ZXTWl4NFlR?oc=5",
+        "source": "Chernomorie-bg.com",
+        "image": null
+      },
+      {
+        "title": "МОН РАЗШИРЯВА ДИАЛОГА С БИЗНЕСА ЗА РАЗВИТИЕТО НА ПРОФЕСИОНАЛНОТО ОБРАЗОВАНИЕ - Министерство на образованието и науката",
+        "description": "",
+        "date": "2026-12-04T13:33:54+00:00",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTYyMDJHaHBocms1djF6eVNuMjFUbzhrak4wQkpsMUNnc0hUVHpVcFVPZWtsYWtOYURXOHlNRmNUUDNXQy1VWEdzLWRsQjJER1ZiOVdYS0ZEWnRqeTNYbnpfRUMyN1lPNnFneEoyNFgtaWRNN19JVWMxX21tZWtYVlRBbld3Zy1JNklDTlFUa1dnczJ5RzNBUC00ck90RGQ2Z0RYeTN3?oc=5",
+        "source": "Министерство на образованието и науката",
+        "image": null
+      },
+      {
+        "title": "Регионалният център за подкрепа на приобщаващото образование в Ловеч отбеляза 20 години от създаването си - БТА",
+        "description": "",
+        "date": "2026-12-04T12:49:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWpUampqNUJ2VjBJc3RXSjdFMVhyT182SnJkSDVlRXdtRExoX1NKeHJSeTRJNnJUeTM2clNfaHgtQjBVWUx6VDBib2RNS3FqcWJSTHlTclFhNjREWDQxcUdhcjFVMm9fcHFpTllyTUgxcC1LeFpwQ2xuTzdhYURMcWVVaUMtcHlxYnJWV2hJbHY2dUpYY1JlUmFGOU9zZGR2SFo3RDAzQnRFQ3BZQ2lDemZ4TE5xNlBBcjI4?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "В Бюрото по труда в Шумен са обявени свободни работни места за лаборанти, шофьори, учител, електротехник, фелдшер и други специалисти - Утро Русе",
+        "description": "",
+        "date": "2026-12-04T12:28:15+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Kb2Jka3NYZ0pmeXdKbk5uREh6ZWY0eWRCcURDZVlTaUJ5SW1PX3JDeURzT29nSEFXb1hMWUZWZ1Bjemt4WTEwYVh1VUoyZ9IBSEFVX3lxTE4zSUhvbzFsMFRkWFpCTGdtcmNyay0xNHVvOTVmXzNEWE04SnhNN2xnLUlaYlk0b2tURmZHUC1rbzBnbTRXbDM1cA?oc=5",
+        "source": "Утро Русе",
         "image": null
       },
       {
@@ -641,19 +689,19 @@
         "image": null
       },
       {
+        "title": "🔗Линк в коментарите ⬇️ Министърът на образованието Георги Вълчев съобщи, че вече се обсъждат варианти за обследване на всички учебни заведения в столицата и търсене на дългосрочни решения за отоплението им - Facebook",
+        "description": "",
+        "date": "2026-12-04T11:13:24+00:00",
+        "link": "https://news.google.com/rss/articles/CBMimAVBVV95cUxPUlFIZHREbnFQNVdDb1RXdmdNdDJkS01Ja25Zc003WEl0c2JFMjJHRDlvN3VnSnVxR2lhXy1FSXAwSzBPdW5acjRUblNxS25zdmZ0U3VieFZPa0ltdDFGaHAwYjlqRkw5R2NUZUN1Zk9ZNFdjVjkyVDZRc1p1WXdSLXdINFNKZlRKTFZWM21xek83aGloVDhOalhURkVmRmNuOXJ6NVNlTHA3a2xvWjRfX0tqdjh4MmhmcmZrZEdSU2JiM29mbU5LREkxS0s4Vmp4aER6Zm9vUFpfaU5yNUwwU09wVDFOY2M2cWI0T3NIN0hnRV95NXlpY1V2RERBR3FoU25jeUdVUTVPUHVjSWhHM2UwV2I5anJHRi1iRnNPWDhId1dpTTVLTk53Mzh5R3FtV0RuY1Z6UWJhbUVqR3Q2N2RVLXZmQjZMcGxOOF9VY2puU1QxZEpTSndPdWotMnVfWFBDX1RfNkxiR3ByakhteUs5RElEVlVuUm5oNUtmS0dPX3VNam1VTXBzVjRRZFl6NmM2dXRvbWs5UVFzRTFjRG1iYkpzZlhad2lvZkRNZmlHUGRoaEQ5NU5EX2hqTWZfbGxLZWw1THMtZWRqa0NGeHRPc25lVHB3cEcxR0hDQVRyRmZoNUNXMXprRVdIdGdqcWpDMklMS1dvcUNqWDYxWGY1OTBMUV9jUXFLcVFBdDVYQWluYWcxbzIyR1dnaTZmLUJHMlc3NU55T2U5c3ZyNDZEVGZCQV9rc1VEbjRSeElNMzREZ2RvOG1DalU3YU9MeW9BbU5tdnhpOFdJZXhUTWtmQ0FlbFQxcVRoMGROaDRYUy12WW5KYkplMDZQUUxiZWRnVmhZZzJaTnFmNU9ub3BNUGx4bGY0?oc=5",
+        "source": "Facebook",
+        "image": null
+      },
+      {
         "title": "Премиерът Радев в ПГЕЕ: Невероятна среда за ефективно и съвременно обучение - уча в Пловдив",
         "description": "",
         "date": "2026-12-04T10:59:29+00:00",
         "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxORUhZWE5sRTY0bUZjN2I0VnRpaXZsRklfa0wzNlYwWmRYZnJGcVlBdzhJWnZLUXA4SFZEUHRlSWdqX2ZLcktpVGpOTV9STUtkbThwNjg5cnlJVWtxLU5UV0dsWXZKQjhaNE5TQ1lnRTFtSW84SHFkZ1V3NjhCbXktTTRDUEswSDhoRG1wV0FBQjJYdHhTYkxTMV9JSG9ybGxpTjBabEV5REt4dHMwVFlrTDc3MlNSUnRWSmQzNE4tS0owX1RnZ0ZleGZnZjBYdmMwOVExMWwtbUQ3ZEM3VDlRSFd1OGU5SXl6NWJoM2NOYkhTZm9wS0NMdFRiRGxtWlEzQW9VcVphWUZ3REMtUGthbm8xRlJjYzgxOFRONVlOWVlPeFFJLXltV3VNT1RHVmpEalVtMUotT3JyMThYY3BrNXlR?oc=5",
         "source": "уча в Пловдив",
-        "image": null
-      },
-      {
-        "title": "Общински помещения в русенски учебни заведения ще бъдат отдадени под наем след публичен търг - Rousse.Info",
-        "description": "",
-        "date": "2026-12-04T10:26:33+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUVd5NFJ5ZXBxazBfdkNVX3JtS280cVpTeEV0eUFISU54WGkwc0tVYmtjSzdMd1NqZ2FsTVpUczd1T0ctdFV6R2ZJUElwbHdkZTVoUWtnanFoUnctVXpJSmlRZ3RjbVNyNHI5blRlanJleEt1SGYyR3plOTJhYlJic204Y1NYcWMyUGoyRTl1UUlvLXFPWFcwM1h5OW9IZTBoRUppT2t6eDhleTdRREdxaU1hTkhBbmV6YndqOHRhYXM?oc=5",
-        "source": "Rousse.Info",
         "image": null
       },
       {
@@ -673,11 +721,11 @@
         "image": null
       },
       {
-        "title": "„Единни в многообразието“: празник на таланта и приобщаването в Търговище - TargovishteBG.com",
+        "title": "Учителят в ерата на изкуствения интелект е във фокуса на международен форум във ВТУ - Янтра Днес",
         "description": "",
-        "date": "2026-12-04T08:05:31+00:00",
-        "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxQc0lZeGV4VmNFNEd5SHg0Y3lkWmlHMm9iYXdWbmRIeFZTTUxxSFlmdWVBNENkckN5aFQzdGtUQmVJN2hiT09PaFZwc3NvOU9DRnpGYlE1NmJpdUx0VTZrZGRMVXFHQ3JsU1lWbGx6MXExTlJWeWVOVmZ6alFyazl0c05uOUV6bExrQTFjUHlBZHZEbE9IbzdVQUlONEJtS0JyS0xsWDMxT1NZMlY1YnNndWtmV0pySm13eXJfbXdfLTBuTkVGMDVyRjFWMUc0RGFTZHRiYWpqaFRLSDlYTG5rODRxQm5haHVaSHZ3X1hzdkc4OFliaWE2R2hLckNmcnZTWkxGMU8tMEFGQUNhQXRCaDJ3YmxRd1VVaWo2WVMyLVJpRE04QUo1ZlNDZFZzQzlOdHZPSkhqQXRzc2Fhek1RV29xU3NNc0czNXJtUlZEX01BR0gyUmVES3lSSFVYeWtWblRNdkxFMXk4ejVMUFpJMHk1U1UxRUpIa0FrX3k5ZDRWZ0k3Z1d6V0JwM2o4XzM0ZmZYdWx2aHpnRW9TcDZFT29MS1VSWGZNSS1ubzQtTzBFU2ZqNmdTXzlTdkU2U042VFhUenM5QVpEUDJNQzdUbg?oc=5",
-        "source": "TargovishteBG.com",
+        "date": "2026-12-04T08:53:04+00:00",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcjBmZnZheExZWEd3R1UwZHJDRHNCTVoyclo5bTk0d0N4UVNaUUJJRHlDWGd5LWVTN3QxOVBUWHJTMzBkWDNSU0JQS0hEaWJ3bFdSVEhlZE5QdmJlMnNaU1U1UTRzQVU1OWYtalJlRlZveTdRSU9ST09tR2F4dzdua2NoRlZRa0xoMG5wamNQYmJLczJXRThzMTNRWmlUTkExblQ4RjdiM1lrSXN0cUFVTE91alFIZlhRblU4UTZ5cGJaT2R2ZFE?oc=5",
+        "source": "Янтра Днес",
         "image": null
       },
       {
@@ -721,6 +769,22 @@
         "image": null
       },
       {
+        "title": "Премиерът Румен Радев ще участва в дискусия за професионалното образование и бизнеса в Пловдив - Дебати БГ",
+        "description": "",
+        "date": "2026-12-04T05:20:31+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcHVHYVNvaDAwSGxiUnNCSDhtMHZKNjFKTGlNbHlpQndvcWZXcnM4WHZyWUtZc3FYZ3AtZVJiZ2k1REh3eHZzczdRaVNuRWlTcDVXT1hNdTlPR0VsRmswNE1tbFp6NS1VMmdNRjl0cy1LMVhIc1YwdGNydVNMYmFpTzFMWllSSEVkcG1YSjg2VF9qMHVuWTBTd0ljdmg5cG9hU1ZsNTVNVWpuRGpoZllOdG84Q0hwMF84?oc=5",
+        "source": "Дебати БГ",
+        "image": null
+      },
+      {
+        "title": "Премиерът Румен Радев ще участва в дискусия за професионалното образование и бизнеса в Пловдив - БТА",
+        "description": "",
+        "date": "2026-12-04T05:15:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcWpyMmhpN00tMnNnbERNaXFxN0VGTVRDZDE2UDdEbUJpOWlEazVueVFuUXJFUWRwTHFqNTgydFNmdXA0djRuaUtGOHF0eUoxVHpIYW50OFd0X2NNM1F6NThwUVViMElPUzlueG8xbHFiVTExTzBydUctZDZvNmFRaTJ2OEx4QlhjOVdQckhSYWNxZzJXdUpXN3hNZ3U2SnFsQmRLZ2ItczdoRXBpX1ZfcXBxVHhyN09TZkxQNUZjdDhOQQ?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
         "title": "В разрез с конвенция и съд: министър спира достъпа на студенти до стипендии - Dnevnik.bg",
         "description": "",
         "date": "2026-12-04T04:12:00+00:00",
@@ -737,59 +801,11 @@
         "image": null
       },
       {
-        "title": "ПРОМЕНИ В ОБУЧЕНИЕТО НА КАНДИДАТ-ВОДАЧИТЕ, ИНСТРУКТОРИТЕ И ИЗПИТВАЩИТЕ СА ЧАСТ ОТ ОБСЪДЕНИТЕ МЕРКИ ЗА ПЪТНА БЕЗОПАСНОСТ ОТ МИНИСТРИТЕ ПЕЕВ И ВЪЛЧЕВ - Министерство на образованието и науката",
+        "title": "Ивона Дерменджиева от НУПИ „Проф. Венко Колев“ – Троян е спечелила целогодишна национална стипендия от Американската фондация за България - Троян експрес",
         "description": "",
-        "date": "2026-12-03T20:56:39+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUF9LN05obnZPMnhCZDN2dHQwOTRBeFRfS2pEdnNHV1F5SzRNZGt6aWI0aXVfb0RNdzFDMDcyczdzcVZ1elRVWmw3TFNfcjFnTUhQSGdrODlJQXJaLXlDZ0tUTWdTZzhuS0tXZUxKYzBEX3NzSzFnODJMT19nQWhoZm1rTzhFdTdVSlBYR2ZMS001Q1JkYmlkcFpocnNXUk9pYU5sNU0yZVpTTDlqdkVrT2xBenduZEFQT3AwSVpHdVFBYmtOck9HNWlKNDJyTlVIQldTalNzMGRLX3JFOEMzekhxMVU0V0I2U2Z0VVU0YXhmTS1SczFjQl9zcEhhQlNSV3R3WVhPZkc?oc=5",
-        "source": "Министерство на образованието и науката",
-        "image": null
-      },
-      {
-        "title": "ЕВРОПА ОБЕДИНЯВА УСИЛИЯТА СИ ЗА ПРИВЛИЧАНЕ И ЗАДЪРЖАНЕ НА УЧЕНИ - Министерство на образованието и науката",
-        "description": "",
-        "date": "2026-12-03T20:56:39+00:00",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnZ4TU9Uam9Da2Y5UTBzdXdCMTRtc0VZZ0ZVSWFzeFR5NUlvT1poSnVDM0F0T3UyYXFFX3pDZXlHVXBKVFRIa0JUX0xYdkNBUDVkUDlHRzEyVzRBc3J1dkMxQjlrcUFjMTdjV3ZhUUJyYkNSVXlEOXViV19tQ1Q0UTR2cFpocVpyalJSa0tkTlNVMUp6OEJTTw?oc=5",
-        "source": "Министерство на образованието и науката",
-        "image": null
-      },
-      {
-        "title": "Премиерът Румен Радев идва в новоизградения ТЕХ ПАРК на ПГ по електротехника и електроника - уча в Пловдив",
-        "description": "",
-        "date": "2026-12-03T20:37:53+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPaEk4M0NwWFlQOFVtTU1WSl8yZmJmTUVsVnlIZHo5N3czTjVhTjJrTzRqcWQtQzRZTnJ2QUJhcjA0Y1pJU3Q3OFpQQm9QVV9TZFhaNmpCd2JBWEw1SlZpTTdxLXQybklybVlXTDhHUGJHZ3hWcjNIbDlwVDI4ZDhLMWliWWtGSmZLdDhRcWZHV1hfUWlBc3EzYXhkcTV4OFBSR0VoemM3VlpSQU1KdkhTNHZCOGhCUzlCRHl6djNSci1paC1zM3VrZzdZNEtZM0xNSTNDOG9ERllyRmFWa3kzOHlVSnpYaUZBZTR5VEVCVmpneWN4R3hxME1kcVMwSHFGMzB6VWpFc0NLQkVXejJ2UDhwZ0VJRDV3bVIwbFYycklTT2NxWGtLTWNJTXNFS1V4YnNfSFNBZE1fdmdxOFJ6OG1HUQ?oc=5",
-        "source": "уча в Пловдив",
-        "image": null
-      },
-      {
-        "title": "Ръководството на УАСГ изпрати 208 абсолвенти с дипломи от Аула „Максима“ - Stolica.bg",
-        "description": "",
-        "date": "2026-12-03T18:40:41+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMjUwUWk3WnNjNG45eGJBMHZJWGl5N2xRYVIzeXhOdjVTVTgyTG1mUTRiRjh4S2s5MjI4NFJJOUdnOE5RWUJ3M055aVhabGNrQzd0Nk8ydXFGUGx1OXR6LWNmTUcyR3JJSjN4OWRpeXJQVi0xdVJVN3haVHRfMG1ZUUxaSE1WVi1tQ25FMTJFNk5ZYzRKcUQ3QW93ZU1rU3JDOGdJ?oc=5",
-        "source": "Stolica.bg",
-        "image": null
-      },
-      {
-        "title": "Нова наредба ще определя правилата за кандидатстване в детски градини във Варна - Chernomorie-bg.com",
-        "description": "",
-        "date": "2026-12-03T16:33:54+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNGVfUTBJRG1yTjJ0OWN4c19mVFlZV1pqMEhpNnpWdm56ZVlHNlNDYkFOWFZpQVhXQXl2VkZMN0p2Zk0xUnBHMXdUZzhrOVNVcDdnRHJrbkFYY2xFcUo3YjhqNjhDWkp1TDhzNnRXZ0NNV01tUmJUR25iaE5YRlRiWjFGbVgzcVZKaTFkc1drMWZ6aUZmWFREQi16cnV6eS1wWkhsN0N3SXFfSHZRMUF6VEdQTFUxalNaSGtj?oc=5",
-        "source": "Chernomorie-bg.com",
-        "image": null
-      },
-      {
-        "title": "Обявени са осем свободни работни места за специалисти с висше образование в Бюрото по труда в Лом - БТА",
-        "description": "",
-        "date": "2026-12-03T13:46:38+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMzlWeHRuekxpSjhNeWRzYjNsa0tHN0pCNUlFTlB0QU11U1BLdnFSUEkyV044dFoxdmRKZ091U3FQdC1CNnNJMm9nbjZublhEOXRNSjZqSnJWcXBEdWhQVjdqZ1FuNjFnSWRvbW1OeEhKY3lhRWFnekJydkkzMG5Lc2V2dWlCelkzVlZabklRNVlWUFd4MVlMQWlJNXg2d3RhUjQ5VTRXZ1NsYlVfb0dVQWgyd0tvMmZqTXNiSUdWcUF5QQ?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Втори протест срещу конкурсите за директори, след Пловдив и Раковски изразява недоволство от избора - уча в Пловдив",
-        "description": "",
-        "date": "2026-12-03T13:33:32+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQVzhSRWVaNjI3eEZGbVNvclJkTTdJR2FPRU1EZkRmNXRvUG5HN1d5dzk2MXB3YTQwMmszZ1lmMkJIVU5XM1YtQmxkY2lnUTdCam5BdlprckhjTV9qUk5yaTlBR1VvemhiYktXaGNFeVhtVldQclp5Rk9ZNXdURnJXOHZYZ20xelZIU3JlNWw1Tm84TXdjbHJEUUN2RHJsZTlWdDRYMS1CYVdtS2djdkp6M2t6a2ZCU2pFRkFsaEpicTVUdl9kcHU0UVdBUmY4V1ZFUTBiby1tdWlMS3pqTkNwelpYelBYOU1OaVEwczB2R294VW03OHBWR3R5ZEc3UU1RVFlJU19VTzBhdjEzY2JiWnRMcTFaV29pMHNtUDFyc2c4VEtYU3luYTQ0al9yUkhsaWFmSDdydDZWMDVLbEFMaTBhYw?oc=5",
-        "source": "уча в Пловдив",
+        "date": "2026-12-03T22:42:20+00:00",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0hYMWdwandzMzFxQnVkSVB4VTh4Y1hhV1IzRVIyWDVTTjNGWllVdkNfTEtwUGNCalNITWZJLTRNek9EbnJJX2I2TEEzVzB6d2JJQWNfV0dnblQ0RFVwaEJJRDMyalhob3lhS0ZhRkZmc0RtZkxOTEJzenNmM2FsVzhxeFZMZWdHdndOMXM3bG9QYXphdms1SjFIczhNXzZITko0ZS1HczYzZlAzLV9UTV9B?oc=5",
+        "source": "Троян експрес",
         "image": null
       }
     ],
@@ -819,11 +835,27 @@
         "image": null
       },
       {
+        "title": "Над половината малки фирми и 90% от големите компании у нас вече имат собствен уебсайт - Investor.bg",
+        "description": "",
+        "date": "2026-12-04T12:54:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQXzF6a1FXOVlielNWbHg2cDdMM0toNmI0RnNTX01MVkhUR1dpUGZpWWxGS2pMR3JEN2NNc1hCUklKc2lVT29nT2t5UW1RVG0yU05Db2RHNXJFLWdKbnBkU01HZXpNSjVBM0VMajgtbldBU3JRMUhLV3Q0czdEVnZ4d3RQeGFPSmREYlFfb2JncFBURDl4X3p2QzN6ZG1US3JnMF9VbEk5aW9vcVFTSV9mWUpsMWVtMFNrTXNIUS10UzZqMzFFM1RCN0NtYWUxZi1wb3BqeDNtWnZJZkticEE?oc=5",
+        "source": "Investor.bg",
+        "image": null
+      },
+      {
         "title": "Центърът за върхови постижения H2START към Тракийския университет поставя основите на научно партньорство с Китай в областта на водородните технологии - Divident.eu",
         "description": "",
         "date": "2026-12-04T11:43:00+00:00",
         "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZ3RJYXUxLUxBaGZrNU02YjJ5d3pUT0QzakpoRTZrLUFvekZwbDRMMDRSLW83TEJfNzFNekJDd05vSHVxS0dlcVpGZzFoX080R0piSWNtSG8yMk9wUldvbDVUcGR4aUlHN0s4R1JhVENnYk5KNjhkWTJOczMxWTV4MHJpYjkyYW1YUTFDN2pBR1liWHV1TjVCVjFHMW9vNThqdUJpU2NsbS1lbVdic0hJcnJkOXJWelFXSjBqelppbDIyUmRBd2FrSFFKQ0U0WnBVNHRhTWRJcTFvVDVQVGpiWjVlUTRHQi16dnNOc2kxOTJsRXBYRlBQUXB1N2xNQjNZZl92SEs5aVRYMTVUS1E?oc=5",
         "source": "Divident.eu",
+        "image": null
+      },
+      {
+        "title": "Центърът за върхови постижения към Тракийския университет поставя основите на партньорство с Китай в областта на водородните технологии - БТА",
+        "description": "",
+        "date": "2026-12-04T10:29:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRUJCNTI4UG1VaWJoQTNNaVRYOWNZcVlqa25DSHBWWHV0RmlFUUpjOTdrOFNFSWc4UG5idnVqU0ZLakVzYkVLWEFQQmx3RzhmUmRxSERERmgyeG1neHVjaEdHN2JoakZINDI5c3pEa2gzNHVELWsybXVsNEJXWDBnVFZPZXc0UTJZXzRZenZ1RFpfLTFTd0VLbXNqQVZiVHF5cDNrb2VwaEFtUjVRaDJ3WHdrSThnSlVLR0wtcWcycGVqWEVWdmZLZXJfMkVvYzF0Ui1nYXlVWjlSdHJfdWdlajJ0TG8xZw?oc=5",
+        "source": "БТА",
         "image": null
       },
       {
@@ -840,14 +872,6 @@
         "date": "2026-12-04T09:53:19+00:00",
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbFVyaXV4a0NUTXZncXFHQUJsOXlxRkJyQW0xSVBzb2FfeVBQeTgyZTYtdjRDMVotNkhMTlBNM3ZvMHZMZVV2SUVndE03Ym40VmpSdzBJSzlibWhjQ0h5Z3BueHI3UVJZTjZvaUZLVFd4bUV4QklTQjF2RFhyenItTWxlVlFOSlYyaHE0dmVn?oc=5",
         "source": "Инфоз",
-        "image": null
-      },
-      {
-        "title": "Банките пред милиарди разходи за реформа на киберсигурността: ИИ заплашва фундаментите на финансовата сигурност - 3e News",
-        "description": "",
-        "date": "2026-12-04T09:23:46+00:00",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR21yc1pkUThpY29yWDJhSUttXzlIamhFb0xfclNKY2tGQ2x4Y3V6SEVHQVZ4SGhNdDA1N1B5MHh5YWt0eExyUTNJRXNnTUlXU2dkUS1wclhYRlZuTXVmTkZQaDVuNHZ1RDRfcG4za3RrLUlKOVJnSUVjQjVpME8xMHJ3SU5LNDVRazEzbDlwTkNsWmg2MnN3elVCaFczTVhQTW1qdkF6Q2VYNkFZLVhCM3BVWkNxMmpkVENIZkk1aDRNQ0x4U2l3NzBERC1vVzVvVnZ4UnFyOTlTTmZRQU9Ycw?oc=5",
-        "source": "3e News",
         "image": null
       },
       {
@@ -894,7 +918,7 @@
         "title": "BG Wallet и бизнесът в България: кое как ще работи - Капитал",
         "description": "",
         "date": "2026-12-04T04:58:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZi1DeFVKTlBJQ3lRT0ZaLVVNU3EzUjFGYzBDQnd0V29FV2pBWHNwQXRoRDk3QWQwcWsxR3BDTFNmSzVSVFJUak5kSnlWV0s5MXpDZDFkUldxdDRENzdEbGl5VlhuZlI4NmEwelFiNGF2VWxoNDJ6VzJFbEMzZ0YxRU5VTlNOanZzWWlWNXUzLS1SUk9NcUNYVHVmd2g0Qy1BaWdjV0RYTzZFVjNielR2TjZueFAtWVdaWmdjOWxrbmpTTFQyNDJDMw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX3pUbFlnM2xMeDZjaTdnTlhOSFdRbUQ0OUZ1dTZDX3VMRF95ZjZ1WTlrNUhlcnpoX2NhaGd0SkRYVWJxZzA5Y2w4RlZBSURTRExZT1BrMG0xRmRnMDVvWU5icVBEVHV6eVpXMWZ2Yk5SWXd1bUlfTlZUOU0yVFN6bkpvQUNrMFZsd2lNRFZ4c0s3a01YLW9WU2FOVmNYcndUUlFwZ1AtSV9ncXFvTEpOaGtYSXI5X2hhY0c3R1dR?oc=5",
         "source": "Капитал",
         "image": null
       },
@@ -985,14 +1009,6 @@
         "link": "https://news.google.com/rss/articles/CBMihAZBVV95cUxOeUd2QnZSQ3YyQXpUS1VMZkZqcl9Sa195S0VOWG1NTjNpSmFod0I0bDZzcnNwZHZmSmtVYVV4T1ExbjVxYWZyT1hSakhIR1BLNFY2ZkhDQXhsYVFyd0dUY2diejZxSmhZQWZEdlNWcnBSX0x6NVIzZW5sVHVvU0NEel9yNEpRRVRWTU45T3NBVERpN2U0QWVNUmNTY0NSS2RtaVRxVXU2MzV2bjlIcjdJSzZlQndnaVdXbWJsdzgzTy1iSXBGU3Vsb3ZuSEdBNHMwY0tJZjNKYUNIMkVBckEzMU5rczN6RnhNNl9qMGpzbU5TbXRDM0ZVdWRVV0l2STVzd1dRYTl4WEdMQU1UTi1GTV9DVVlsVFVnbmdyRTRMRE1iUE9nWTl1YkU4VGs4Y1g4bXpjR1NqMm9jV1ZSZVUwVWNSbVhIY0EtN3d1aS1FZ2JsYkdnMDlGN3d3Tmxrajc1Y2ZnMWp3NHhhak41NTBNUEdrM3lBa3R6YXlseU12aHJfZmpXQnRKSnhWTUIwRG5uOXBPV2lyR1poYXBLd3NXTTZqUjNLcC1WTzdqRU05bGlyak1PTTFjb1BBemFZbk9LelRNTXVCdmVmNl9xclplV0NvVlk3N29weXRoaHg0c3RJd1lnUWRvZXFFM3lhZ3VMSHBFRks4SGNvd0tYeURpNFZCLXlDSDYwYmpYOEZ6Wloyd0l3NGFFRmdvS2Zta3FNSXJtRXhGYlQyNlhvRTFTRkNQRnVsTzdmbDNRUjAxSVY4X0J4cF9BUEFLaTR2aUxoY3JLYzBYWjlmLVFnYzNhYmN6dE1zWFdBOWxlVXJiNlZEWUwwZkdJRWZ5b2ppSHkzcnlyX0pJZlJnRkdfTUFjdUVTcnQzMElvbWZTaTQ3NlhkOVJGRW5jdzRzemRJOXczckVUdFhKODI3LVJrY2ZvY1BwbEgzSzlYdWUtdVlLQlVEV0FYbERuVlkwcUgxbldqMFB3QjJDQkVGRXVjNGwtN0E0WmVqb2gzX1UzYl96Z201WEhL?oc=5",
         "source": "nova.bg",
         "image": null
-      },
-      {
-        "title": "Технологичните гиганти призоваха за спешен преход към постквантова криптография заради нови заплахи от AI - 3e News",
-        "description": "",
-        "date": "2026-12-03T08:21:15+00:00",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLW1odi1iQ1JyX2gzbFoySFVtcHFWZkR3d1ZsN0hCNzhfUHVRVlJyOFNxMUVFZWI0Sm9pT0k3Y0VjUUw0Zi0tNkxwZEQ2ckhaVHB5XzB6N1dlLVRSUWR6T0xGSnhoTmlmM2JrVWxJVi1UVElHcEdkam9zaHhLQ2xrM3loN08zYXlQTU1XNzRfZGdiMDFVbms5R1V3NERWOW5peDNfTmgzaFBoby1XNHk1V1JfdC1hckRmZ2FTR2JZUUVVVWk0aE1SQ3NrcXU4YW4tTnJlWDhjX2NpWXZi?oc=5",
-        "source": "3e News",
-        "image": null
       }
     ]
   },
@@ -1009,7 +1025,7 @@
     },
     "Наука": {
       "fresh": true,
-      "count": 23,
+      "count": 25,
       "feeds": 1
     },
     "Образование": {
