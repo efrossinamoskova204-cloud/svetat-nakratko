@@ -1,151 +1,391 @@
 {
-  "generatedAt": "2026-12-25T09:31:30.954160+00:00",
+  "generatedAt": "2026-12-25T16:51:54.567570+00:00",
   "categories": {
     "България": [
       {
-        "title": "Взрив в къща на Бъдни вечер в Германия рани един човек, издирват още двама",
-        "description": "Към момента не се знае и какви са причините за инцидента, щетите са значителни",
-        "date": "2026-12-25T09:07:33+00:00",
-        "link": "https://dnes.dir.bg/svyat/vzriv-v-kashta-na-badni-vecher-v-germaniya-rani-edin-chovek-izdirvat-oshte-dvama",
+        "title": "Вижте как изглеждаха българските храмове на Рождество (снимки)",
+        "description": "Празнични литургии се проведоха в цялата страна",
+        "date": "2026-12-25T16:50:55+00:00",
+        "link": "https://dnes.dir.bg/obshtestvo/vizhte-kak-izglezhdaha-balgarskite-hramove-na-rozhdestvo-snimki",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/11/3056649/384x216.jpg?_=1796985593"
+        "image": "https://static.dir.bg/uploads/images/2026/12/25/3060915/384x216.jpg?_=1798219873"
       },
       {
-        "title": "Путин: Русия иска вечен мир с Украйна",
-        "description": "Нелегитимно споразумение неизбежно ще доведе до нова война, заяви руският президент",
-        "date": "2026-12-25T08:54:28+00:00",
-        "link": "https://dnes.dir.bg/svyat/putin-rusiya-iska-vechen-mir-s-ukrayna",
+        "title": "Трима загинали при пожар в ресторант в Сараево (видео)",
+        "description": "Двама са турски граждани",
+        "date": "2026-12-25T16:00:53+00:00",
+        "link": "https://dnes.dir.bg/svyat/trima-zaginali-pri-pozhar-v-restorant-v-saraevo-video",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/05/3054904/384x216.jpg?_=1798192090"
+        "image": "https://static.dir.bg/uploads/images/2026/12/25/3060904/384x216.jpg?_=1798217830"
       },
       {
-        "title": "\"Мир, топлина и повече добро\": Какво пожелаха политическите лидери за Коледа",
-        "description": "Йотова, Радев и председатели на партии честитиха Рождеството",
-        "date": "2026-12-25T08:11:45+00:00",
-        "link": "https://dnes.dir.bg/politika/pozhelaniya",
+        "title": "Турция предава руските ПВО-системи С-400 на Индонезия. Синът на Ердоган се срещна с Путин",
+        "description": "Не е известно дали двете събития са свързани",
+        "date": "2026-12-25T15:47:15+00:00",
+        "link": "https://dnes.dir.bg/svyat/turtsiya-predava-ruskite-pvo-sistemi-s-400-na-indoneziya-sinat-na-erdogan-se-sreshtna-s-putin",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2025/12/20/2939774/384x216.jpg?_=1766189100"
+        "image": "https://static.dir.bg/uploads/images/2026/12/25/3060863/384x216.jpg?_=1798210143"
       },
       {
-        "title": "Тръмп обяви, че до 24 часа ще разкрие причините за смъртоносните взривове в Сърбия",
-        "description": "\"Дали е било експлозия, която би могла да бъде случайна? Никой не знае\", заяви американският президент",
-        "date": "2026-12-25T07:13:33+00:00",
-        "link": "https://dnes.dir.bg/svyat/tramp-obyavi-che-do-24-chasa-shte-razkrie-prichinite-za-smartonosnite-vzrivove-v-sarbiya",
+        "title": "\"Докторе, не ми е добре\". Как да ползваме медицинска помощ по празниците",
+        "description": "При отказан преглед или поискано нерегламентирано доплащане здравноосигуреното лице може да подаде писмен сигнал",
+        "date": "2026-12-25T15:38:20+00:00",
+        "link": "https://dnes.dir.bg/obshtestvo/doktore-ne-mi-e-dobre-kak-da-polzvame-meditsinska-pomosht-po-praznitsite",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/12/3056935/384x216.jpg?_=1797079342"
+        "image": "https://static.dir.bg/uploads/images/2026/12/25/3060903/384x216.jpg?_=1798216364"
       },
       {
-        "title": "Как Христос наследи Митра и Непобедимото слънце в деня на зимното слънцестоене",
-        "description": "От дълбока древност хората вярвали, че в най-късия ден от годината светлината побеждава мрака и носи спасение",
-        "date": "2026-12-25T06:52:56+00:00",
-        "link": "https://dnes.dir.bg/na-fokus/kak-hristos-nasledi-mitra-i-nepobedimoto-slantse-v-denya-na-zimnoto-slantsestoene",
-        "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/21/3059816/384x216.jpg?_=1797871407"
+        "title": "Национал на България сменя клуба в Сърбия - Gong.bg",
+        "description": "",
+        "date": "2026-12-25T14:40:56+00:00",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbS12VHd1bmJyZmdETUFyLUN5WEZCdnhMbmhJMTR5TkRMQlpySWNNc1BSdXJlY3lnV0JyZHlRbU0wZVUxeGlsbFhLdkVVcFdUQ1dHMFhJWk9DN005SDVwaWphZVVJbExGRHRqYVFkejZCaW1BdWl0SkRyNTRTbVNFemdFdWhjVkdCbEdaZXpGaUpFbDNZN3lZ?oc=5",
+        "source": "Gong.bg",
+        "image": null
       },
       {
-        "title": "Честито Рождество Христово!",
-        "description": "Да си пожелаем много любов и мир - и в душите ни, и в света около нас",
-        "date": "2026-12-24T22:00:31+00:00",
-        "link": "https://dnes.dir.bg/obshtestvo/chestito-rozhdestvo-hristovo-6",
+        "title": "Коледни бебета проплакаха в столични АГ болници на Бъдни вечер и Рождество",
+        "description": "Всяко новородено е получило коледен подарък",
+        "date": "2026-12-25T14:05:13+00:00",
+        "link": "https://dnes.dir.bg/obshtestvo/koledni-bebeta-proplakaha-v-stolichni-ag-bolnitsi-na-badni-vecher-i-rozhdestvo",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/17/3058574/384x216.jpg?_=1798134254"
+        "image": "https://static.dir.bg/uploads/images/2026/12/25/3060864/384x216.jpg?_=1798210503"
       },
       {
-        "title": "Путин: Хората ще употребяват по-малко алкохол, ако не показват на екрана пиене на водка",
-        "description": "Путин направи този коментар в отговор на изказване на режисьора Никита Михалков",
-        "date": "2026-12-24T18:29:52+00:00",
-        "link": "https://dnes.dir.bg/svyat/putin-horata-shte-upotrebyavat-po-malko-alkohol-ako-ne-pokazvat-na-ekrana-piene-na-vodka",
+        "title": "Коледни бебета проплакаха в столични АГ болници на Бъдни вечер и Рождество - Dir.bg",
+        "description": "",
+        "date": "2026-12-25T14:05:13+00:00",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYS01MDVJWFZGWThWTmFRdmt5SWhaRzl4RF8yNnFYVFZBNFVFaXpFamJFOGlPb19FRERadzk3SzdfaXkxS3p0NktlWVZqSjJTUmtmTXJaQzQ2eDJBZWhjcThTdWNtbEVOSDJRb0UyWkhKWjZaNUhDc1BYb3ptY3dEX1VjLXlBN0pqYkpPWmJwd1ROdmNIWVlTcWhGZmVkaHpmdi0zZV90eVVmY2FnMWc?oc=5",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/10/3056315/384x216.jpg?_=1796909179"
+        "image": null
       },
       {
-        "title": "Българският патриарх: Нека бъдем вестители на мира и да простим от сърце един на друг (снимки)",
-        "description": "Даниил възглави тържествената служба в патриаршеския храм в съслужение с епископи и благослови българския народ",
-        "date": "2026-12-24T18:01:55+00:00",
-        "link": "https://dnes.dir.bg/obshtestvo/balgarskiyat-patriarh-neka-badem-vestiteli-na-mira-i-da-prostim-ot-sartse-edin-na-drug-snimki",
+        "title": "Руска ракета Х-101 е била свалена над Финландия, НАТО изрази \"пълна солидарност\"",
+        "description": "Няма основания да се счита, че това е бил умишлен акт, заяви финландският президент Стуб",
+        "date": "2026-12-25T14:04:16+00:00",
+        "link": "https://dnes.dir.bg/svyat/ruska-raketa-h-101-e-bila-svalena-nad-finlandiya-nato-izrazi-palna-solidarnost",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/24/3060738/384x216.jpg?_=1798136725"
+        "image": "https://static.dir.bg/uploads/images/2024/12/27/2836747/384x216.jpg?_=1735331598"
       },
       {
-        "title": "Русия и Украйна си размениха тленните останки на близо 300 загинали военнослужещи",
-        "description": "Москва няма информация и за задействан механизъм на наблюдение от страна на САЩ за спазването на примирието, заяви говорителят на Кремъл Дмитрий Песков",
-        "date": "2026-12-24T17:49:49+00:00",
-        "link": "https://dnes.dir.bg/svyat/rusiya-i-ukrayna-si-razmeniha-tlennite-ostanki-na-blizo-300-zaginali-voennosluzheshti",
-        "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2025/08/14/2903045/384x216.jpg?_=1755177574"
+        "title": "Финландия вероятно е свалила руска крилата ракета в сряда - Dnevnik.bg",
+        "description": "",
+        "date": "2026-12-25T14:02:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMzh3UERYUHBLNEVRNkNuYnNGaWRJWHMtZGpmTlo1RFM4azZJa1lUS0l3NmU0N2V1cW0yWXM1cWxaM0ZvUTJodDk0S2dObmlXaVlHSk52ckppUWVmNkRnRG5yMGF0SGExR191Qkl6OWxyRWktOF9yQlFQSFJvSGw4R2NSQ3VVSWdSSUlqUkZlMVhjR2w4X2FycDB6dlhSV2RtOUVqaGxNenlQUUZyTzVEbmQyb1I1X1drMnI3bA?oc=5",
+        "source": "Dnevnik.bg",
+        "image": null
       },
       {
-        "title": "Откриха тялото на 63-годишен грък в барака в Смолянско",
-        "description": "Съдебният лекар е установил, че мъжът е починал вследствие на хипотермия",
-        "date": "2026-12-24T17:08:48+00:00",
-        "link": "https://dnes.dir.bg/intsidenti/otkriha-tyaloto-na-63-godishen-grak-v-baraka-v-smolyansko",
+        "title": "Задържаха шофьора, причинил смъртта на мъж и бебе при челен удар с висока скорост в Хаинбоаз",
+        "description": "На 49-годишния водач са повдигнати обвинения",
+        "date": "2026-12-25T12:50:13+00:00",
+        "link": "https://dnes.dir.bg/krimi/zadarzhaha-shofyora-prichinil-smartta-na-mazh-i-bebe-pri-udar-s-visoka-skorost-v-hainboaz",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/24/3060733/384x216.jpg?_=1798135700"
+        "image": "https://static.dir.bg/uploads/images/2026/10/22/3039310/384x216.jpg?_=1792675252"
       },
       {
-        "title": "Мъж хвърли от третия етаж бебета близначки край Париж, едното дете загина",
-        "description": "Второто момиченце е в тежко състояние, очевидци са пребили 48-годишния мъж",
-        "date": "2026-12-24T15:35:24+00:00",
-        "link": "https://dnes.dir.bg/svyat/mazh-hvarli-ot-tretiya-etazh-bebeta-bliznachki-kray-parizh-ednoto-dete-zagina",
+        "title": "Дядо Коледа се спусна от покрива на болницата в Добрич (снимки)",
+        "description": "Инициативата се организира за първи път в лечебното заведение с идеята да се превърне в традиция",
+        "date": "2026-12-25T12:34:48+00:00",
+        "link": "https://dnes.dir.bg/obshtestvo/dyado-koleda-se-spusna-ot-pokriva-na-bolnitsata-v-dobrich-snimki",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/10/17/3037170/384x216.jpg?_=1792189682"
+        "image": "https://static.dir.bg/uploads/images/2026/12/25/3060853/384x216.jpg?_=1798205143"
       },
       {
-        "title": "Наводнения и блокирани коли в Гърция, евакуираха посред нощ граждани край Атина",
-        "description": "Най-тежко е положението в зоната на селищата Мандра и Елефсина",
-        "date": "2026-12-24T14:58:35+00:00",
-        "link": "https://dnes.dir.bg/svyat/navodneniya-i-blokirani-koli-v-gartsiya-evakuiraha-posred-nosht-grazhdani-kray-atina",
+        "title": "От белгийския Itsme до българския BG Wallet или колко струва закъснението",
+        "description": "България започва изграждането на европейски портфейл за цифрова самоличност. В Белгия и Нидерландия цифровата идентификация вече е част от ежедневието – от банковите услуги до отношенията с държавата",
+        "date": "2026-12-25T12:21:04+00:00",
+        "link": "https://business.dir.bg/ikonomika/ot-belgiyskiya-itsme-do-balgarskiya-bg-wallet-ili-kolko-struva-zakasnenieto",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/06/04/2992052/384x216.jpg?_=1780557280"
+        "image": "https://static.dir.bg/uploads/images/2026/11/18/3048987/384x216.jpg?_=1795014446"
       },
       {
-        "title": "Израел конфискува 53 портфейла за криптовалута за 6 милиона долара, свързани с Иран",
-        "description": "Парите са били използвани за финансиране на терористична дейност и придобиване на оръжия и оборудване за контрабанда, заявяват от израелското военно министерство",
-        "date": "2026-12-24T14:49:13+00:00",
-        "link": "https://business.dir.bg/banki-i-finansi/izrael-konfiskuva-53-portfeyla-za-kriptovaluta-za-6-miliona-dolara-svarzani-s-iran",
+        "title": "Най-добрият подарък за Коледа е чистият въздух през цялата година",
+        "description": "След монтаж на вентилационна система в детска градина концентрациите на CO₂ падат четири пъти. А знаете ли колко са преди това?",
+        "date": "2026-12-25T12:17:04+00:00",
+        "link": "https://business.dir.bg/energien-pazar/nay-dobriyat-podarak-za-koleda-e-chistiyat-vazduh-prez-tsyalata-godina",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2025/05/09/2874012/384x216.jpg?_=1763744425"
+        "image": "https://static.dir.bg/uploads/images/2026/07/02/3003684/384x216.jpg?_=1783011471"
       },
       {
-        "title": "Мъж и бебе загинаха при челен удар между две коли в Прохода на Републиката",
-        "description": "Жена е в тежко състояние, затвориха временно Хаинбоаз",
-        "date": "2026-12-24T14:18:11+00:00",
-        "link": "https://dnes.dir.bg/intsidenti/mazh-i-bebe-zaginaha-pri-chelen-udar-mezhdu-dve-koli-v-hainboaz-zatvoriha-vremenno-prohoda",
+        "title": "САЩ и Китай се споразумяха да удължат търговското примирие помежду си",
+        "description": "Сделката ще важи още 6 месеца",
+        "date": "2026-12-25T12:12:03+00:00",
+        "link": "https://business.dir.bg/ikonomika/sasht-i-kitay-se-sporazumyaha-da-udalzhat-targovskoto-primirie-pomezhdu-si",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/24/3060729/384x216.jpg?_=1798128692"
+        "image": "https://static.dir.bg/uploads/images/2023/07/17/2585334/384x216.jpg?_=1689570517"
       },
       {
-        "title": "Витлеем посреща първата си мащабна Коледа след години на войни и конфликти (снимки)",
-        "description": "Хиляди вярващи и скаутски оркестри с гайди изпълниха площад \"Ясла\" пред базиликата \"Рождество Христово\", кардинал Пицабала поведе шествието от Йерусалим",
-        "date": "2026-12-24T14:11:04+00:00",
-        "link": "https://dnes.dir.bg/svyat/vitleem-posreshta-parvata-si-mashtabna-koleda-sled-godini-na-voyni-i-konflikti-snimki",
+        "title": "Тръмп обяви, че ще подпише законопроект за ограничаване на износа на американски чипове за Китай",
+        "description": "\"Мисля, че това е законопроект, който може да създаде много проблеми, но ще го подпиша\", заяви президентът на САЩ",
+        "date": "2026-12-25T12:05:10+00:00",
+        "link": "https://business.dir.bg/pazari/tramp-obyavi-che-shte-podpishe-zakonoproekt-za-ogranichavane-na-iznosa-na-amerikanski-chipove-za-kitay",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/24/3060692/384x216.jpg?_=1798124432"
+        "image": "https://static.dir.bg/uploads/images/2026/12/21/3059542/384x216.jpg?_=1797834796"
       },
       {
-        "title": "Световният шампион по сумо, обвинен в домашно насилие: Представял съм България, невинен съм",
-        "description": "Софийският градски съд наложи най-тежката мярка - задържане под стража, на Симеон Станкович",
-        "date": "2026-12-24T12:23:33+00:00",
-        "link": "https://dnes.dir.bg/temida/svetovniyat-shampion-po-sumo-obvinen-v-domashno-nasilie-predstavyal-sam-balgariya-nevinen-sam",
+        "title": "Япония се съгласи да плати рекордните 10,25 млрд. долара за американските войски",
+        "description": "Петгодишната вноска до 2031 г. скача с над 50% след месеци преговори",
+        "date": "2026-12-25T11:57:27+00:00",
+        "link": "https://business.dir.bg/ikonomika/yaponiya-se-saglasi-da-plati-rekordnite-10-25-mlrd-dolara-za-amerikanskite-voyski",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/24/3060675/384x216.jpg?_=1798116910"
+        "image": "https://static.dir.bg/uploads/images/2026/11/16/3048132/384x216.jpg?_=1794846268"
       },
       {
-        "title": "Арестуваха кмета на сръбския Димитровград и общинари за злоупотреби",
-        "description": "Владица Димитров е член на Сръбската прогресивна партия на бившия сръбски президент Александър Вучич",
-        "date": "2026-12-24T12:10:58+00:00",
-        "link": "https://dnes.dir.bg/svyat/arestuvaha-kmeta-na-srabskiya-dimitrovgrad-i-obshtinari-za-zloupotrebi",
+        "title": "Тръмп подложи на съмнение руската намеса в Барич и намекна за вина на Сърбия - Dnevnik.bg",
+        "description": "",
+        "date": "2026-12-25T11:40:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOFdHei1LMVdaQUNPZld1QmFKT01TT284N2plY2VuVmIzMlpmdkV0dThYdm00V3pjT3NGU0VIR2IwNFk5eGw4N1hGU0FQRi1vNEVIQ1VGNGlSVUZNY1VFZ1Bqczd4S2ZRbkdyckRpNGttLWN5Z0p2cXA5SlZfV2xabVJqSXNEQXA2dk85ajJVZGJyam5sVU1oVmV1WENZdXEyLVE?oc=5",
+        "source": "Dnevnik.bg",
+        "image": null
+      },
+      {
+        "title": "2027 г. носи пет дълги уикенда: Как да планираме отпуската, за да почиваме повече - nova.bg",
+        "description": "",
+        "date": "2026-12-25T11:25:06+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxQVnJCVVR0akh0OUpHMmVWajcwWTJhY0k0U2h4T1ZEeHpZN24xaU11YlBxY3hOWU4xanRlUWd1S2JHc2JqdmR1N0JhTUJpMTNoVjlPVzVjSk1CRkRFRDgxQ01RYzRWRU96UzZxVEtzQlEzRnI1T29OVjBoZFVPTkNGZTEzWkJVUjNxNDB0TFZsaDl2R2Uxc0lLSjR3dVRRendEbDBEQ0lXQkZmc2RQTm1HUy1BS25nU0VyZk9YcVlVYkVVek9TVi02aWpGY0U5dGRLVkRpMjVWUE82Z29HbTQ0Nmh6SzNJaFNHaDVFSnQ2bDZ1dTFaU1lGUXlfdlhoU1MyQWp6Yndxa09sdWRYWXpjWUlLQ0k1NF92b29oSnA0dFU1OHRLMXBwUzdwSjEway1lVVZyMW1NV0NGZ2xNR05nMmhRVUlCNjNmVm8xbmVvX0J3dmRKVXN5bGVVckVuMG1pTUlDcWgxNjVsTVg5c0w2cDRsVkVWMTkwMjdhdkh2aUtaNnNJVFROMDdLdWhkMXZiaUVaeDVESHRSeUJKVXBZVVZFMXh6bUZPSkJGZEZFeVAwbzlYV1BvdkUzYlRPanVtRlBEd2x5eVgwSjhrNnVlNWUzME1JTHIxVUdXWXRQVEhkMEw3ZVBpb25YdlFDM3NiMUhrUldiR3BnZjlHOFRQLWctWmR0LWxaLXZ1U0VrT3JXdTd6MG1HNUM2aThZRkg5SlZXMmFOaUpBek5GUkFiXzctN2tSMG5UamItRHR0SXFQLU5QbGk0Zm1tTklPOFhqTDBHREZJNA?oc=5",
+        "source": "nova.bg",
+        "image": null
+      },
+      {
+        "title": "Коледното примирие в Украйна остана само на хартия след стотици щурмове и обстрели",
+        "description": "Киев отчете 1167 убити и ранени руски войници за денонощие, докато Москва обвини украинската армия в 3210 нарушения преди паузата да изтече",
+        "date": "2026-12-25T11:21:58+00:00",
+        "link": "https://dnes.dir.bg/svyat/kolednoto-primirie-v-ukrayna-ostana-samo-na-hartiya-sled-stotitsi-shturmove-i-obstreli",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/24/3060678/384x216.jpg?_=1798117273"
+        "image": "https://static.dir.bg/uploads/images/2026/12/23/3060590/384x216.jpg?_=1798056373"
+      },
+      {
+        "title": "Путин вика в казармата 286 000 руснаци през 2027 г. - Новини СЕГА",
+        "description": "",
+        "date": "2026-12-25T11:21:16+00:00",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZUVjMnB2VmRFX3ZyREdBc3Jnb08wQ3ZJei1WTjFfV0x2UnBQUjRXYXF4NGVUdHVEdndrZlRtRUQ5RWRJTTE2bjEzVlZpdS0tcmlEM1NYT3puUHZxb3dkZGFLb0F5YVJRU0l5eVZlcUs5cnkzSmtpbU1FR0JGLUxyY3dGODNPVmlCRm04QWFfemJSS0dvUklv?oc=5",
+        "source": "Новини СЕГА",
+        "image": null
+      },
+      {
+        "title": "Обвиниха шофьора, причинил катастрофата на Хаинбоаз, при която загинаха баща и бебе - nova.bg",
+        "description": "",
+        "date": "2026-12-25T11:05:24+00:00",
+        "link": "https://news.google.com/rss/articles/CBMilwVBVV95cUxNSEZCd0lsUGsxaTNTemhUYTNDWEw4UFZFc2FVbWUyZG9JS0thY1VLSWdCRS1aby11OEJ2ZGFKY2l3UHo2Z2YyS091OEJKaE1QMnc5ck5wQy1CeUY1dC1tbkFpMEYwYVhpTHlXRTRCWWtWNVZzZ1dKQ29IQjYxV2ZsTlJzdFR1OGl4LUQ3cHRiMnljQlJpckt0R0Fxd0NGbDRfNzVyWEJya0E1R2tLQUpiVXd1SU82bFd1TnNZQXZMR0o2dHI2Szk1X0hUbkVKVUlKbHl4RVo1WXI2OUNSMmlQcy1YaWtuMU9YazNjWWpNWG1BTm9saGtnb2hHSExyT3JWMUNQY2tiSWZaUlhLdzluaFlLMHR2RWtDaU1WWEdKQlJDVjZWWTg5elVNbnhGZ2YxeHFmQ0FONXg4R3N5U3VoWjlfV1Y3UGt3NHJfRW05YVlxNXM5TnRUZXhGY0p6Z25BWHlYWFlJWlhBWWRBc3h0bDZUOTJUNUNmeHBtdU9SdnlUUDM0ZTg0QUIyQnppWnhjWktfWlBnUThPbW1NaU9KSnpDTjQxVGxDcS1Sb3pXanNrZ2YtYnU2MHpqbXI4MVBOblg5WXVlLWlnZnAxdXZTck1WNWh6MnFURHBqUzhiNlNXZC1kUjVrR1ZoRnBLd3QtWVRsbjlPa0FvQmUyVU9KN3ExRGgzM0x2N3BIY2RFalZQUWtOZHpndnppLWlrck9LSkNuSFRQOE5KSFVTS1d4UGt5VUFwU0Z1aERObHRraVJ0cjlsRS1xOUNrUl9WalY4R2tkME5OOHBKLU9uVlJuYkV1SWdiR1h4VWFqbGVFZzIwbUdOd0QxNzUwUThNVnY1RUd6eENmTDd1cWxzVzNtblpjOVFraDA?oc=5",
+        "source": "nova.bg",
+        "image": null
+      },
+      {
+        "title": "В Бенин разкриха: Наемът на Уору изтича след дни, ЦСКА вече преговаря - Dsport.bg",
+        "description": "",
+        "date": "2026-12-25T10:44:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHFOWVFrMGpidDdwM3NOODh6aVNDY2c5R0c2TGNCbjFiaFd1X0xkSVlEb1BncXZSeE5RVWJMZmdNRmN4aXlzOVoxazI2a3R3a1VleGFQcFZZODZNWkZwaTNGd3Y0aGxQY0JndEx2bVN1VzVmdUZaMGJFRG92TlJGWHluV1dzM3B4SHlpMlNFUDhtS3E5bUtVcDNHZl9xUDdw?oc=5",
+        "source": "Dsport.bg",
+        "image": null
+      },
+      {
+        "title": "Марко Рубио е преговарял с Куба, заяви Тръмп - Dnevnik.bg",
+        "description": "",
+        "date": "2026-12-25T10:30:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR1c4dmE2dngwcF9nazQ0REVjQi1KZ0s2R3I3ZGdUc05VNWJYbVo3ZmIxd0hrN3FJVHR0TUZVVmNFaGNfQXlMMUNGMXJZMFdMQlVyc0dlcUZXX1RXSFk5dW01SWJOTXhCNl9DNHN3Ym9CRl9IT2lvZWNvbERmdTJVOHFhMXQxME9WY25TRjBnazloZjFLWDFBVWF1czAzeFg5R0dF?oc=5",
+        "source": "Dnevnik.bg",
+        "image": null
+      },
+      {
+        "title": "Голямо свлачище блокира пътя между Девин и Широка лъка",
+        "description": "Трафикът се осъществява двупосочно в една лента",
+        "date": "2026-12-25T10:15:26+00:00",
+        "link": "https://dnes.dir.bg/intsidenti/golyamo-svlachishte-blokira-patya-mezhdu-devin-i-shiroka-laka",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/01/11/2944596/384x216.jpg?_=1768142163"
+      },
+      {
+        "title": "Папата разкритикува посоката на съвременния свят и съпостави кризата с тази от Студената война",
+        "description": "Истинският път на живота е в милосърдието и себеотдаването, заяви Лъв XIV",
+        "date": "2026-12-25T09:58:54+00:00",
+        "link": "https://dnes.dir.bg/svyat/papata-razkritikuva-posokata-na-savremenniya-svyat-i-sapostavi-krizata-s-tazi-ot-studenata-voyna",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/12/25/3060826/384x216.jpg?_=1798195538"
       }
     ],
     "Свят": [
       {
-        "title": "Опасенията от AI банкови обири завладяха света - bloombergtv.bg",
+        "title": "Japan Military Death - БТА",
         "description": "",
-        "date": "2026-12-25T09:11:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlVORlhPeFQyeVMyQmdMako3Z21rWmNuYWJMTFp1Uzd6Vi0xMkI5UVZzT3NPQlJFVmJqLUcyY2RzcDNScHlwNHhOTU1wNTJXMEdVckxQaEV3MG43SFdtek9Wd1JxZ2NSNmhmTXJRUjhJUTdTNWdZYTc5MHlya3RqUnE4aGxUNWNCcjQzS1dmZDFjZnlVSVRUU1VZdEhTZjFXR3VQR29jdXI?oc=5",
-        "source": "bloombergtv.bg",
+        "date": "2026-12-25T16:34:25+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3Mnl2RmFLSjRhY3V2V3J0MkpDN3BRNGdqc0pzekQxZm9UdjhUaGV5d3I2U1lJY0J1Wk9uZWRNMUNCR3RTdmV3bEE3aW5jN2gzVFBvSXpwZw?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Russia Christmas - БТА",
+        "description": "",
+        "date": "2026-12-25T16:34:24+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02Y0N2OFFsVmJBTU9hSFQ4OW9oTlBheEV5QnhvSEFmTGp2ejZTZThhU1IwVnpYajFfazl2YXNZRXQyNk15ZXowUFFOMEk5c2NWdWltVmtUVQ?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Папа Лъв призова света да се събуди в коледната си благословия - Dnevnik.bg",
+        "description": "",
+        "date": "2026-12-25T16:17:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQci0wRklpM0ZEdUNDY2ZMYmhaX2pseVlua044LVEyTkl4NlZCNFpjeXJDU0Y5VGtaWTQ4dk9NWHMtdHoycTVHcjN6VnowdGJIWEcwY2RnNU5DVGFSQ2J1M2NSeHlNUmFfMUJxV1ozYjdERWVueFBDdVd1RmpVcVpmQ3V5TjFzdldzeTA3dUpWT1ZBUVRDSllqY2ZveTR3RzZx?oc=5",
+        "source": "Dnevnik.bg",
+        "image": null
+      },
+      {
+        "title": "Фотогалерия: Светът 2026, част II - Капитал",
+        "description": "",
+        "date": "2026-12-25T15:59:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYUNUX1BoVXFqaVpHZlItSVNReFgwSVZpNENJNmJ0UFJhUlVGeUM4YmVXN2hoNjc5eUp1bThSVTgyRXlxZzR5SGE1NV82UlpXdE52bHI3WHJBeHFlZWhRUDluTjdROEZ5VVFsVGE0VjRQbUpvRmJWVEZidnZUUzMyQi1BRHpVR3RFaVQtbGRyXzdyTDRiVUFZT1RDdVAwOG9MaUhpR0FR?oc=5",
+        "source": "Капитал",
+        "image": null
+      },
+      {
+        "title": "Britain Royal Christmas - БТА",
+        "description": "",
+        "date": "2026-12-25T15:35:22+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wTzJYcGdWMGE4cEVjZ0p4ZFJxeGh6cGdoaG1rSFZOTC1TUHZlRjNBTzc2amZQQkd1OTZGb1FtNXJVczB6TnAwRXBfRG83MjhBWHVPQ3BiWQ?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Syria Christmas Idlib - БТА",
+        "description": "",
+        "date": "2026-12-25T15:35:21+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13TF9ldzdycDBfUmhLbE5OTUw0NEU1aVhSWlJBMTFSRTZmS3JPaEZjOER4WVpMcHZCakx0T1BxM3AtY0FfcnRobmR2UWItaFBuTWVBV1ZIbw?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Nigeria Christmas - БТА",
+        "description": "",
+        "date": "2026-12-25T15:35:19+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RS1NtVTFWaFRwd1ZEbmlMVndabGoyLUFnQ1lWai0teUNhN0NXNFEybmp2QThjM05GZHlqX2NYblJ1Y3RiUjVoLVV6alN6MnZHR1BGMFJxVQ?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Israel Palestinians West Bank - БТА",
+        "description": "",
+        "date": "2026-12-25T15:02:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjUUhra1g1NGdLdXplQnlQRDRqV1FzZ0ZucFRIRmFWRE1RcFk0OFBkNm13WnhPMVBWcGtwOVNpdnFlUk9HbjB2SVVvMHlKZ01OSmNQZFFGTQ?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Православният свят отбелязва Рождество Христово - Телевизия ТВ САТ КОМ",
+        "description": "",
+        "date": "2026-12-25T14:58:19+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLW02UEREdHMtYkpHUVdHXzh0d1QwLVVVNjhIaGZ2ZXQ5ZnlqWU9iTE43S093VXptTWlfMDhBazJvMTZjS0VtTXMwWjh5MVU2LUp1U0ZZd1lycGR3aVotNUNoZlBKLVN0SnNMOVhlcmpFOXJYQWdKTmlmUHN5eDhyc0dn?oc=5",
+        "source": "Телевизия ТВ САТ КОМ",
+        "image": null
+      },
+      {
+        "title": "Russia Putin - БТА",
+        "description": "",
+        "date": "2026-12-25T14:35:40+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OLXVzb1B2RFU3V2ZpbXlENi01SDFyMzhsUVBEbWppSW0zQWdiTFBkcjV6R0xKVWVXLXdZbkhxUW84NWhaY2FCN01PUkJFdVU2Y283UEVMbw?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Честитки за Рождество Христово и Коледа в православния свят - portal-silistra",
+        "description": "",
+        "date": "2026-12-25T14:27:44+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VanZOM21FREVzczVRWjZiYXgzak1rdVowTW5wQ1VrWmdTVUtiZXVCVFFfSTg5bkNLMnB0X2JVcVNGOWhhQ2pGVkt5ZVlQekp2OFFj?oc=5",
+        "source": "portal-silistra",
+        "image": null
+      },
+      {
+        "title": "Рафиня: Не ме сравнявайте с Меси, той е от друг свят - Gong.bg",
+        "description": "",
+        "date": "2026-12-25T14:23:28+00:00",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVhhblhyTWRIZXJNbG5UV1RvMWNqWkh6X2Y2ckpJR0ozLTh0ZE5rTjRQZXdfSUJIaXdVWE1LeTl6ZjB0U0ZmcXRXblBlb2dEbk0yb19KUWo3UEE1VVl1SXpVRnA4a3JLT1lqZ1hmY2E4clNwUEllamhiU2pPbHJDRFRNX1M4ZzZxbXRsblhWZF9iai1OQTV6Nm9LbWJtdEth?oc=5",
+        "source": "Gong.bg",
+        "image": null
+      },
+      {
+        "title": "Washington Christmas - БТА",
+        "description": "",
+        "date": "2026-12-25T12:38:25+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtXzZwMXZxNzVUS0VBc2JJUng5N0VIXzJTRkQ4blJvaTdPYVlNb0RrY1BQSUZxeTFjbHU2QjZJS1Q0OF9QQ0dNYkRRdXpqeVAta3lXNG4tZw?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Hungary Christmas - БТА",
+        "description": "",
+        "date": "2026-12-25T12:38:24+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UZTVMTHRscVQzZHZhRVB1TDZxLUY1ZnhaWGZBaEtEMWs5NjhVMm9RcGoza3RBZ0JhR3NTMlhMZ19RcmNtcnhZd2VpUUdtNGZmWU5sUmFWMA?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "APTOPIX Britain Royals Christmas - БТА",
+        "description": "",
+        "date": "2026-12-25T11:54:54+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9obDdQWW9ma2N1TVMtNUprVjNwcnoyenowTkFJbkt1WExNNm1NcXdkRC1nc01mTnlZN2pDV3lKaUVWQ1hZYU1lY3g3clpNWG9rZmNtakpUMA?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Християнският свят празнува раждането на Спасителя - БНТ Новини",
+        "description": "",
+        "date": "2026-12-25T11:28:17+00:00",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWGFZdmxVMEl1T1RSMmdCd2pyZ3BwU3YtN25UbXlESnFFUjJkQXFQb05Xa25xTVlHd05VNkxuY1VQMXNxSFB1VnYyT3NaYVUzejNXTzRZS0xkLWN1UC1Yeld0T1VDUGphWEZYUGIyT2doek0xZXh1OVE5UG5QM0Z6eE1sN2ZJMXBzUUpNWE43dVRnaGV3a2YyWnhxVGo?oc=5",
+        "source": "БНТ Новини",
+        "image": null
+      },
+      {
+        "title": "Germany Daily Life - БТА",
+        "description": "",
+        "date": "2026-12-25T10:38:10+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jTFdUeU51TnNWVEdlNEh4MUVsVFM2YU96aGJucGpCRFlfTDlDZW9IVlVhOVcwN2doazZuUktCSUowU3ctbTZERkpYQ3d2LThFd3JZNWI3UQ?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Britain Royals Christmas - БТА",
+        "description": "",
+        "date": "2026-12-25T10:30:03+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51Qk5WX0VkblBOT05RRnJ0Z0FDVHVhaDFpb0ZrSV83bVAxcDVvRWw0RzB3cHNrRDZhcC1lWWtGR3dTbFlCTFdVSy10dHZ5SHJmRjFOZGRrSQ?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Папата разкритикува посоката на съвременния свят и съпостави кризата с тази от Студената война - Dir.bg",
+        "description": "",
+        "date": "2026-12-25T09:58:54+00:00",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNVNMVWN1YmdmUlRNdTBITmxBZTFpcTU0dXBTMkY2Mzh2NE8yRF9VV0k1emhlZm9iMWUyWEdteENUazdXU2xaams3NVRtM1c4N3lRV2MxUzFtNXFEUlJ6ai1XeWNlS0J0c3hVVUNzQ1RJSHpyVC1YVFJESzJXYzB2bFBINy1JOENGRlVaWVFFYTNuUnozemtpRDRDOGo1WVhHbU9hRWNRZWw4QnRPdDNDdWFKaGY4V28tN2YzZzlYaw?oc=5",
+        "source": "Dir.bg",
+        "image": null
+      },
+      {
+        "title": "Mideast Wars Yemen - БТА",
+        "description": "",
+        "date": "2026-12-25T09:56:18+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IYmYydEYwT3FzMDczX0dfeEtxNlhOYk83N3hHd1dsVWhyQjRDcW03dlFEMmd4dDRGaDZmc0xkck92WXJoT2dRdzAzaXFLTnRzN0U1bWxKSQ?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "India Kashmir Fire - БТА",
+        "description": "",
+        "date": "2026-12-25T09:56:15+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oVTRNdUUxVDlocUU4QXFlZVVkVlpVb3I2SDBCZUlwSmlRX20yOENFUkFyQ1R4QnVnX2tpYUg2OFloamxCalkwYnFKV0RHZ25rUmxUY29iZw?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "APTOPIX India Kashmir Fire - БТА",
+        "description": "",
+        "date": "2026-12-25T09:56:10+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vUHVsV0doZ1pwRHZsZmN1SkJkeFd5OThKblNQNkJPS0JjV05nRnc3LV9LUVBlRmNQU3drUHhsYkVtRHJCT1BpT1F5U2ZvenBYcmJfNlZzZw?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "India Kashmir Weather - БТА",
+        "description": "",
+        "date": "2026-12-25T09:34:14+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Kb0V1LTY2VWxZSEFfc0QzR082anhyenFyS3RHeWZFb1NwMW9oMGNBNVBMYmpFSC1rUUJXdUpycDBIQl9PT214d3R6UE5oZ3ZtWFV3QXR6Zw?oc=5",
+        "source": "БТА",
         "image": null
       },
       {
@@ -163,191 +403,47 @@
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNmpLc3djR1BEbnJSMXNYR1llZXEtd2VqSnV2anhYNWFuYlhvLVpNZW5fTUtoWndYdGRWVThGRDd2RHRhRU9YMVhtU3Fsb1JremhkMHA1NTlUZEwzdjhUOFQ1d1d0bEJ2dThGV1VaMUhYWTNZRWFwUF82T0lvakFTaFk4cUtVd0VfaDZWdW54enV3RU9PSVU0?oc=5",
         "source": "bTV Спорт",
         "image": null
-      },
-      {
-        "title": "Pakistan Bombing - БТА",
-        "description": "",
-        "date": "2026-12-25T08:38:32+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWUTdkWEIxUHNTRDVyeTRwdkc5M05KbDY1MHMyVkJSeDB2RWl5eDA2UWo4VzVrSThLNGo4U0ZwcXNoNUtjQTI1a0c1Um5OcXVzNk1ZWFhKNA?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Китай призова САЩ да спрат със заплахите си за употреба на сила спрямо Куба - БТА",
-        "description": "",
-        "date": "2026-12-25T08:12:33+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWDFCa3UyZUdsYkVqUWQ4VGlRZXZXUDJSRk5WUUhHZm1fdWM5ODUwRFpNc0V1VkRLbDFOZXkyd0Q4bG9yWHpTYkJKVHZfbXRXYzhVWnplb3JTOUgzS2lMUmF3Y3B2Z3hYWnlaT0pFODlSOU03RmJjMUtpMEFwS3VSaWRidWJfdmIyRWFGWndQdVdXOFhfWDQxNlRFQUk5YktXN0prS3VBWllhNEhjY0hjcDZOUW9JV3dXZWFJ?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "India Bus Accident - БТА",
-        "description": "",
-        "date": "2026-12-25T07:55:46+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBleDRsdDNrOVNSRERoQlgyanBONHE4cXBySWFQdWRUbWgzbzFsNkZnV1ByNWZzVlE5dkp1dVpoMzlsN1FFbldRZVdwWnBFemVPSUVuQmF5UQ?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Palestinians Christmas Bethlehem - БТА",
-        "description": "",
-        "date": "2026-12-25T07:38:14+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzMDdyNFhncUQwMDNvaFZMd05RclA2RkdsUWdpdkQzZTg1QVd2R25sR2VVUDJFZTk3bkhKSUdXd1JuMjR6TlhZMEZwVVgyb2pRVUFrMEZQVQ?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Israel Palestinians West Bank Christmas - БТА",
-        "description": "",
-        "date": "2026-12-25T07:38:09+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55UkhpMkE2X3VjWTcwUEZ1LWM5aUg2cG80LVRaNkZoMkVTTk5wVTFaajFyTjhSNWo4cWRldmRNTGM1Q0JvbXpWSkpYWXBvSFdMeUl5b1lLMA?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Тръмп каза, че Киев ще получи \"скоро\" ракетни системи \"Пейтриът\" за противовъздушна отбрана \"през\" НАТО - БТА",
-        "description": "",
-        "date": "2026-12-25T06:53:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcWhoQ3lxbzFyQmQwRmU0aUZKVFlFS0JzdS1TNWtqeEVnSnpPcDh6UUdYN2dCel9BaWxLSE5HOTNjUWQyY05fcVVlUEVvY3NSYzJyamRTNXJDcFNKamtUV1l2UXNGRVl2a0FSNldWeUl1M0haSFhuQmFuaHV5dlQwQ0VaNFotRVp6SDVqTFBFUFJfb0ZmSEZCb3VpUDFBcWFhdEU3dTItTk0zb2FUbGxfY1h5UVNEb2s?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Папа Лъв XIV призова за мир и единство в съвременния сложен свят - nova.bg",
-        "description": "",
-        "date": "2026-12-25T05:15:16+00:00",
-        "link": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNa3QyNFlyXzFlUEM5TmJrc193dl83UTYxRzhCOVBDMDVHRm9qUmVULXR0dE5kRWxaRVFXVVB6TTlCR3hjS0JINDl3LTQzVDYyaDFmdk91SnhCTXJGUmNuMm1McTBwbTEySGUzT2RxM1NWald1SThjdmZyUE9TZmZmeDduZ0w5WFVacEczUzZka2RXQlJDT1F5VEFoaVRJcWM5WVA3SHpKQ0hTa0FsczVJcEJBTTk3c2tOU2VuYTYxOFdGb1cyT2FRajVHQ3ZKYW9TSVRlaHhabzg0UVZNUFRzODRnQWhGN0FMci1wNi1Xa1BoUnNPb0dsMmRGMUhmcWZ6cmZON3dRZjFxd0xDVDNEWDgxYmZQek1SRzJrTXhsY0taQWFkSjVTM3NDenBUdVRiV2h6TWRfcFJGUmZpRDQ5aXVRa0pDV0xESks0QWxRblYtbkQydG93U2pFTGZSdC13RTN5eW1rMVhZRlhVWnBKVzA5bG5hWDJ3bnpCU25KWHFzdWV4dy15bnpvX1pRRUJPM3M5dVlXS3NrZmcwOUNIVG1LMm9qRWxnSl8wS3NVdzR4MERPeTF0TFlvVnFjTksyQ2pSNXFERFphcU94WDFDbzN2MzZ5XzZjR255X0E3YWpkM3hNU1VXc3ZJV2JEZlo1eXpkR0oxU1JtOVk?oc=5",
-        "source": "nova.bg",
-        "image": null
-      },
-      {
-        "title": "Germany Christmas Mass - БТА",
-        "description": "",
-        "date": "2026-12-25T00:37:41+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxeWN5cGxsb0c5VkNwRmw0SWZzdEJNSGJVYktSa3hZNkt1UEpTV2R2TzZwTzBfNkpiU1o1QVU1c0thX29OeG1xbkwtWG9ZM20wRUZiX0lCZw?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "APTOPIX Trump - БТА",
-        "description": "",
-        "date": "2026-12-24T23:59:33+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9faENJUjM0bmV0UnV5TGdVaVVMUkZxR1ExSUdpUUVZVk5rc0cyNnk1S2JoaGlacTZIMzJnbkpKd2hlbmRwc04xQWFFVjN5UE9GMWVIWngwOA?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "APTOPIX Vatican Pope Christmas - БТА",
-        "description": "",
-        "date": "2026-12-24T23:37:49+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WdWtBYWpsUF82OUFFaFZFamo4TVRjVm51NEFHREQwcWtUbnU5RFJMV3BqTXAySF94cVh6T3ZyNldlN0pqbkhORnRLMVI0Y0FzQzBROUdwYw?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "APTOPIX Germany Christmas Market - БТА",
-        "description": "",
-        "date": "2026-12-24T23:01:17+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3bDdXYzlEd0VSOVIwMXlLaG5vQ1NqcTFlTWwtckxOOERLVG5NU1FLdzFtT2dlMEExZVcyV1U3Y3g3ZlFfZVVTd1VLdVFiZGhuYzdtTG03aw?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "APTOPIX Mexico Virgin of Guadalupe - БТА",
-        "description": "",
-        "date": "2026-12-24T23:01:15+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzcGtjR05lUzJvQTRud1A4UmZFdlJCYkZHSURVbnFnckhwUTZrc1VYMDVCODBJeXNBR2g1allqTW03cmtXZGtQRnVOS01sV3FEVmpYZ3hIbw?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Czech Republic St. Nicholas - БТА",
-        "description": "",
-        "date": "2026-12-24T23:01:14+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1YmRFb2NKNEFZUkJCWk9MXzlIMTVhaUZldHJzMjRuMmU3RnVZLW5WZWhEZTZRaDJtQm5PaC1laXQxM21oS00xQWdEY3RCZ2x3cE5WbGNNZw?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Israel Interfaith Holidays - БТА",
-        "description": "",
-        "date": "2026-12-24T23:01:11+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VYnlYR0R0b1RidWVNUzhIMkUxTGlsUEZDSnR1TkEycTdueUc3aHFoSE94b0FJRkJBNkt4dHV5Q0VETmpEZUt3dTV5cll4NGVGZnZPNmpzZw?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Seattle Christmas Lights - БТА",
-        "description": "",
-        "date": "2026-12-24T22:52:37+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ySFRuZnIzeWdUWUdmRDJqdGdRNlZzM3RYUWM4MGkwcUZNWmszb2NBOWVZSk53bnJUTktVT0VQUk1ST3FNZTVkUGNfN3dJeERBdmc0bkdBSQ?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "APTOPIX Germany Singing Christmas Tree - БТА",
-        "description": "",
-        "date": "2026-12-24T22:52:15+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84TTY4MjB2NVFuWlEzM2JGUDZocGs0TkxRMk1kZ3BDY0ZsTms4VUk5dDZjeDVaLVpSeTFLa01nYzAzN1N1REFyampQSHBHVzJ3Z3I5ZDB2bw?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Holiday Traditions Around the World Photo Gallery - БТА",
-        "description": "",
-        "date": "2026-12-24T22:52:07+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVSnhnVkM0RVRIdndlZXhtRWNuZmdLcWs1X2UzVGtzSXE3QlplVGkzWGhrbGJRQklRcmlhUk1famdPdGtITm4yU0FxLXB3a2pSQTJEcjNvMA?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Lithuania Christmas - БТА",
-        "description": "",
-        "date": "2026-12-24T22:37:16+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Mb0c0WXJUVmRZYmhUbG9tbFU2ak1QOC1YZGs2dE40SzJXLTFYcWRLR1J2SVBmSFdudXV0SG9XVjEwMGM4S0V5TlViOFliaHoySmlOWTRidw?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "APTOPIX Brazil Christmas - БТА",
-        "description": "",
-        "date": "2026-12-24T22:37:15+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TUUY1Nk5UV1dHaV81eVYzNHNmUjc2V2hzYk5SS0M3QWZfS0FBLUdDRGtQXzBLSWttUnk2Um1qeXlEQW5PcUhHYmplb2RHNGVId2tWZEhoVQ?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "APTOPIX California Extreme Weather - БТА",
-        "description": "",
-        "date": "2026-12-24T22:37:13+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51NFdBNnlPaXF1YWNtc2dkT1VON0hvbHIzc2paakY3azZWMk5oeVh4LUxvdno4V25rT3ZTQkRKUHZYel9WNVlFSkJxaFBEYXd0eF91R2NyZw?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Guatemala Devil Burning - БТА",
-        "description": "",
-        "date": "2026-12-24T22:37:05+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2V0c4NEpJcUFYQUZKQ1YzdTJyWVU4VFRxbEN3LS1GVHRndkZRTVFFbTNSS3kyZGQ1LUhuWm5oRVNyV1hUR0J3ZW16R0R3eW9TVnZrUzA4UQ?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "APTOPIX Washington Extreme Weather - БТА",
-        "description": "",
-        "date": "2026-12-24T22:37:05+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11R1B2SDBjQUJaV2p0aTBBQnRBY0RKVUJhR25MLUtSbUdBRFFib1JOYkNSSEhYeHRla3VuZXJveHZiS3ZEMUJxcmU4bGNOZjhsVXI2eUJZOA?oc=5",
-        "source": "БТА",
-        "image": null
       }
     ],
     "Наука": [
+      {
+        "title": "Науката, която се създава с публични средства, трябва да e свободно достъпна за всички, каза проф. Петър Станчев - Утро Русе",
+        "description": "",
+        "date": "2026-12-25T16:05:59+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sSjR6eG4xdjdUYnRFb3NfT3RvSUU2X09WZFV4cE5xb05femJWN0RFQzBIMmF2NmtCdU1CMzJ3clBOQnkyUTlRTF85WUR1d9IBSEFVX3lxTE5aVW1kMVA2c2IyT2oxUHk1OWt6MWJNX3MwQUdZVmZYV19NQUhEVTZtNFN4NHUtTGlvalYwNk93T19kWk5HVWE1MQ?oc=5",
+        "source": "Утро Русе",
+        "image": null
+      },
+      {
+        "title": "ОБНОВЕНА Инициатива на Европейската катедра в областта на отворената наука и иновациите в дигиталното културно наследство ще бъде представена в София - БТА",
+        "description": "",
+        "date": "2026-12-25T12:54:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRFVVV2Z6ZG1RVFZNTjFOUTBpQWp4OXdVc1FJQlVEclZUcnBKeTY5R1A5SFlwWF9YbHlMVy1GUUJyY1YzNXZqTjJwTUd1eElwSVp2cUZ5VDJCU05lWEVyMGFweWxYNGU5RnQzTDJ1QzA0SUtFam1majJXV1RUbzVYaHhnMks5cVpsZ0ZCYnZFbmVsQXZXUG54Yk1BaUNOSHJFd3hmdEZodmM4bEVEUHJHRWZQOExXQQ?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "529 милиона орбити и нито една Витлеемска звезда: какво показва ново изследване - HiComm",
+        "description": "",
+        "date": "2026-12-25T09:55:22+00:00",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTzU2Wk9tU3ZDSUxzeWcxYVRrVG5hOTNab0NLaThGdHh5TklVRjljNEtQX2loWnc5V25adC1Wc1lPdFdpMFlMcTh0NFA4c3c2cHRIUndBbnNDZEdYYU1QN3M5eTdySTJLdmR6Vk5GYlVhdkNCbWFoZWRXbWh2LVJ3dVBVMktvLUlYaThHUV9EalE2RFRMSzJXSGttdV9WQ3JtZ3hrZ2JHYkl3MmNIZ2c?oc=5",
+        "source": "HiComm",
+        "image": null
+      },
       {
         "title": "Астронавти излязоха в открития Космос заради повреда - Клуб 'Z'",
         "description": "",
         "date": "2026-12-25T08:37:29+00:00",
         "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9vbFE4TXJzczFLdnBLYWtLdzIxXzEtQmVCTlhRQ3B3LU5KYll5blgzNVBCVGoxOHdpM2dV?oc=5",
         "source": "Клуб 'Z'",
+        "image": null
+      },
+      {
+        "title": "Наука и технологии | Частно пространство - Капитал",
+        "description": "",
+        "date": "2026-12-25T08:16:49+00:00",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQm4zdDlDeHNYRkVmQVlNZG1UN0lXdWFyY01YcDNLdUFlS0EyZjJFWnl3Y2d0LWRreE5sWnc2WjJGNmlmVVptUlpTMnQ3SDloTW14TzFxT1QxLWc0eE1GMlNfMmxhQmFhSGFaS3BxMTdiand4cDd6dGQ4ZUtqWFlBYnJiZzMtZ3BLNVZ6TVRpZExvakNiYXVKbEhwUjYwZ3pxWmpWckRKMjlueXYw?oc=5",
+        "source": "Капитал",
         "image": null
       },
       {
@@ -359,59 +455,11 @@
         "image": null
       },
       {
-        "title": "Инициатива на Европейската катедра в областта на отворената наука и иновациите в дигиталното културно наследство ще бъде представена в София - БТА",
-        "description": "",
-        "date": "2026-12-24T17:14:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU3RXZHlIeU9XZExhUXhWdFJPZFhnY2xZbHNjaUx0OFNfZVh0N3o2SWtJNmdvTzdXbTVrM3ltZndJRVRsUWVPTFZ6NUNpX19Sc2U5clI2WUVkM0Y2dFZoYjRqMjN6ckpKREVlcmhyN0dIX1pZQ0ZZS01VS3BMRURTME1FUDlyaUROYUh4REJUMGVRXy1NV2kxQzhjcDdTcm52eV9tRGU1Mlo4OUpfbVJZWHVEcWt1UQ?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "След 25 години учени обясниха извезването на слънчевият вятър близо до Земята - БГНЕС",
-        "description": "",
-        "date": "2026-12-24T15:13:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnJlXzVqamNDcmFGaE85WGpxZzl4MHZrZ3hWYWltZmRkX1hCSUgxT3VUVS03UjhoQXpqeFVKOVV5bnhQMHZ5ZnR5RUZKQjhsa3RHRE9kR3NoX3NqY0diUzhyNEpQOTVRZXVqcG9JOFRoemxhVXozemU5TTBzSjBmV3B2YVJfeEJEeGVXY0oxYlBrMDFxQ3FpMTFsNDNma0RjM0E?oc=5",
-        "source": "БГНЕС",
-        "image": null
-      },
-      {
-        "title": "Физик разбули мистерията на Витлеемската звезда - БГНЕС",
-        "description": "",
-        "date": "2026-12-24T14:24:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1ODVYWnFTZUE4dkkySUFHTEpMRzRvSkJkNUphbHRTTlE1LUJZUFdiZEh2aXBOVUNuT2lXLTZjY3hDZjZVeFBaWVN0WFFBc2pVSHBJUm1TN0tnQlBrRklfRk5QbzhQM2pCdng1bHMwNzdnSVhZOGhn?oc=5",
-        "source": "БГНЕС",
-        "image": null
-      },
-      {
-        "title": "Нова опасност от сушите: те стават синхронизирани, едновременно по целия свят - БГНЕС",
-        "description": "",
-        "date": "2026-12-24T11:32:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0s3SFBFUi1XM1NmLW1ldUVwdDRLRV9yYVdTejZqNmtaN0ZfbzRQdjhmVDBZZTFZQU9tb0VTUVk4alRFMjZvLUZScVRCNWhDNDFTMHFmZnNfZmo4QzdkaDB3WHdJVXNxMnJuRDRkTUlmcEdtTEFFUEJnNjZJNVJJdl9PUXVILUpPWTRHdklUcEN5cXd0a2J3WEJyTVR3YVk?oc=5",
-        "source": "БГНЕС",
-        "image": null
-      },
-      {
         "title": "Наука и технологии | Да се \"надрусаш\" легално - Капитал",
         "description": "",
         "date": "2026-12-24T08:45:36+00:00",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbmJ0cjBWb2ZNS2dNU3h2cFF4ZVF1U1Rpekk5dXhZWDBTYTNOQWsxUkNMT2lLODRWRkJfZVc1Vm5pY3h5cjVBbEM4WE5oTnN5TVMtWm5ydW9Mc21udTNGazdvOW9kTjhsN3BhZTg1QjQ0Y3k5WUJVVS1sTXNxT0JDSE9CQWthSHJhOFBhNGNVZFBwUUVzb3N4ZVQ0cjhydzhtQ0xoNk5UOXRyWk9pbkFPLQ?oc=5",
         "source": "Капитал",
-        "image": null
-      },
-      {
-        "title": "Астрономи разкриха причината за различията в състава на мъглявината Лагуна - БГНЕС",
-        "description": "",
-        "date": "2026-12-24T05:37:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeUJrLWFoaWRVSEFIdGROdEJCZzd1cEVyTkJYZlZOa3E2UUp1MXNHaFV3QmlfY0JGS3F2ZXZLM3YwSk1wa282QUhyTWRDV0E0WjdhekFZdTFLSmthOV82VkVSUTFFWng0NDAxeDc4THdtaElrTHV4d2h0NGpfek9lbFRrZHdDSW45Z2NDZUEyeW9WNUppdUcxSnhqazk5dw?oc=5",
-        "source": "БГНЕС",
-        "image": null
-      },
-      {
-        "title": "Тих мозъчен сигнал може да е ключът към бързото заспиване - БГНЕС",
-        "description": "",
-        "date": "2026-12-24T01:40:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMVBYR1N6UmxOSjh3a1V6NnkwVFp6dnpwbEdnS0Y2OVFGcFRkUGszUDlYbV9oSWQzUG9XSVE1cDlCMjBsTXF3MzNSaUxyQnlXeEF5N0JJRm1feXEycmR0alNTQjlJS2xEdUhBOUdNak1tVER2VDhJOTVwUU41SVZoZ3Y0V3drOXNS?oc=5",
-        "source": "БГНЕС",
         "image": null
       },
       {
@@ -428,14 +476,6 @@
         "date": "2026-12-23T17:12:00+00:00",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcjZBbTR0WFNFaUItNVNTeWc4MTRJVUdzN2FxQ3lad00wY0ZubTluTVZvQUl0d0xfWEtvNWVLV0FTWHhsZ3E0RFhiS0Z3N1g3ZEhJLXVkdmpGTG9lcEZfMzAxWU13QmE4U3JteHEwbWhZdUtWMFhSck0wZEM5LXI0WUtXUEVpR1lNb2c3RW1yVUE4WF9ka0xfR3N6MGU4cDZLRUhNbg?oc=5",
         "source": "Stolica.bg",
-        "image": null
-      },
-      {
-        "title": "Премиерът Румен Радев: Увеличаваме парите за наука с почти 100% в бюджета за 2027 г. - БТА",
-        "description": "",
-        "date": "2026-12-23T13:20:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZE1zXy1HMzI4NV9pZ2JrRGZZSmtsNVdsZG1yMXk1SS1rRXlZTkhyRUlQX00yUGlMV21hOW9YNVJ5OEc0bF84eXUwWVJCdDhvcklVZEl5QTJSQXVVWkpLVFpUa0ZNV1ZQNjg3aFktVHRKM0FwMnJlVlpTb0VyS05LdGhkR3AtS2VveU55T3ZYWkVlQ1JIcDA4NWgzU29WRGhXakMyTExoQWlpSFdhRVBNaXlrMA?oc=5",
-        "source": "БТА",
         "image": null
       },
       {
@@ -469,27 +509,59 @@
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTnE4RVlKZ3FOVFQ3a1FhdXJwaEJDcklGQ3JOSHppMGJ0WTN5RmNMZ3FXMkxzdm1LamVKY0NiM185dUNERGc3MmNyM3J2Y1k4ajA2akpiMm5samtmZG1GT1NUbUxWc28xVmZaWWo1ZTlVdURocDNBb2hVTGwtMEIwUl9jV1h0UHNJdVZXMGRCOHZuWVpWWVktLUpwejUzbWdjTG1nTUFhZk9TX2FDQy1BMmpHbk4?oc=5",
         "source": "БТА",
         "image": null
-      },
-      {
-        "title": "INSAIT представи четвъртото поколение на BgGPT: българският изкуствен интелект превъзхожда 100 пъти по-големи модели - MediaBricks",
-        "description": "",
-        "date": "2026-12-21T11:26:53+00:00",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQXJORDVfVjNZVnpFZVZSWlRVSEFJSzllV1ZXWnd1UnFrN2pxaHo1TWZrNFczNHNuR0M0UUJlejV5YThvMGlYb29iT2stS3Y2TGJteExObEhKWUN2aWRRTFktWU4yaFpQTV9wZnR4RHRxMVlhQnZPbTFiVWFLc096ZUZxMGhwX0NLUVR3a0tXN0NlUXVxTFhnWTVPVFE1dW5UQzFfLTZ1TnY1RGR3bkR0ZHgxWEhVcEp6T2F0cjNxbkJWcHZoUGw3RWRtS2s4NkZmSXJrMFFKRnRaUQ?oc=5",
-        "source": "MediaBricks",
-        "image": null
-      },
-      {
-        "title": "До 5 януари млади научни таланти могат да кандидатстват за участие в „Панаира на науката и иновациите“ – Innofair 2027 - MediaBricks",
-        "description": "",
-        "date": "2026-12-21T09:43:09+00:00",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQjZEQmluLTZzWmRETExyQ1AxWTRWN2JwbW9XSzQ3eVhPQVYteE1DV1N6M0xSV0tLQlBaN1ZsQmRMVXZpQnZaT0c1RzF3MTRwX2c1WjdITTRIOHdrY0xUaE9HSThpTVpncVBnOEJEREZEYmVwNmV1cFUtNjNYN3lrcjNRVXFKNkN2SU1ZNS1oMGcwejZ6WTJrWDJMTHhJYkp1OS05ak1OSDFfdUFXd19wc013NmRRZUI2LTRKODZqR1pQVXpWVzRoa1k3d21jMWREd281ejBQemJiUQ?oc=5",
-        "source": "MediaBricks",
-        "image": null
       }
     ],
     "Образование": [
       {
-        "title": "Архимандрит Мелетий: Религиозното образование не е индоктриниране, а знание - Euronews Bulgaria",
+        "title": "КосоваПрес: Новата „Стратегия за образование 2035+“ предвижда повече детски градини и училища с целодневна организация на обучението в Косово - БТА",
+        "description": "",
+        "date": "2026-12-25T14:07:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zOVNPOHp3Yk16M1hWNU1hUTdDMlI3YzIyVG0yOGMxM1BhSWF1LTdHbk12am1KRDg2ZFZyVEZMSk9MSUQ0UlIyY3hIWkRKcmxibWh2QXhBZVFMeHRXWDhjcjlUb2ZYVjQ?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "ПГ по битова техника събра 4520 евро в подкрепа на десет каузи - уча в Пловдив",
+        "description": "",
+        "date": "2026-12-25T13:46:17+00:00",
+        "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQNEVvZHNXa3IyZWdndVdRa2oweUJRZzRkY2VfTjh3TzlZWUxNUTFkSzR4YjdKQWNjR0JSOG1yUVJJZzVGRmZlY2djcUlqMl9fcFA1YnlpdTg4WklXdGxvM1NUOHBVdnFXWU8wRUZkNm1ReUlIT01GZDhnQWpvc1NZLVRBN1JEc2tOLWhRdWxKdDBOUDdzQVVyZldIaUhrQk1vd3ZFNW9QSHkyNU5Yc3VaOTU5N0R4TWFfTnhFck9PWDlQUVhwQVliR01jX09HQ29QemJJRmNwMTN5S0NldWtGZEpHUnVJcDlIckhFdEN1VVdPZDBEdkFjMnVlZC15Y2dHTGlwWmdLRkxfM29rYTVPQlNKZk52VVJQcS13dVZoSlZFUzVEOEFfOE0wRVRIN0RNZjZReUhyMWRNSjVJWjEzR2NMeGs?oc=5",
+        "source": "уча в Пловдив",
+        "image": null
+      },
+      {
+        "title": "Религиозното образование не е принудително налагане на вяра, каза Варненският и Великопреславски митрополит Йоан - БТА",
+        "description": "",
+        "date": "2026-12-25T12:54:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZmJMNHhZekxsY1VkWm9wRXhvN1JIblhISkNOWndva0o0OWpDSVVvVEJiRkNVeFdIektXdVViTTNmcEJhcVF5ZTV4Qno5QnIwN0dwOWs4UkVnNVhleTNkOUtjYzZ5QThqbjk4WnBDaHJXM181WG1YUEpKUlVjMG1CclZ1S3MxbHlYN3NvR0dWRTlEakFuY2hYR200WWlIQ1FNTGJub01Ha21laEJNaUR5MDFxdzh6Q1lDQ3FodFN1UlQ?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Детските градини в София са 301, а в тях са записани 46,8 хиляди деца - Stolica.bg",
+        "description": "",
+        "date": "2026-12-25T11:26:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVGR4MU1FTzQ3THBkSUNlS2wxcFI5cXpxdDZad1JBWUVOelBaMTRmem1ZYl92OFIwQjM1VzUtN0F4eEJwdWplVFhxa0VUNEgwaEN5Tk1yazBWV21iUDJjUHZTOVFhT2xVYVllME9pc1JFTkVWVXFTN0xBc0RTSGFreG1EcnFxellfLWZLcXFDNG02QzlnVnVCb3NpZ1lqNVZyT1piSU5R?oc=5",
+        "source": "Stolica.bg",
+        "image": null
+      },
+      {
+        "title": "Форум, посветен на бъдещето на професионалното образование и обучение в Северен централен регион, започна в Габрово - БТА",
+        "description": "",
+        "date": "2026-12-25T11:17:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMUVHVVlnaUZpamRHNTBzVEdFOGs4WFc1NTRhVmVRcFRtZGNlc0Z5X3pwZ3BOdjlHTDlPNTItbjJoWGExN0NQUFdMdjVSd3VvQTlneTMtSkNScEFwbEVDTGtKeUpXekRRY0JJVGhSdGhPZVFwOVQtbFM5X3VSSkFteVA0aDBzcGs5ZnBvbzIyNDNHd2hkUHRicUNkd1JMWHpfVE16NUtPbDhoX210RmItVHRMb3B3ckxfby1CZ2FYQ2RCNTF5bWYtN0VCSkFUcjVfeVdSOGtDR2pvM3ROMkpITjBVWTlfR0E?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Злато, сребро, бронз и три купи за младите математици от СМГ на световно първенство - Клуб 'Z'",
+        "description": "",
+        "date": "2026-12-25T09:43:06+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9LV1FRUm52SWlmNXVlWWNMNzdvTU56TnkwMThBZjNyeFR6cmx1TjhWMGFvUGd6TzFBcl9B?oc=5",
+        "source": "Клуб 'Z'",
+        "image": null
+      },
+      {
+        "title": "Знеполски епископ Мелетий: Религиозното образование не е индоктриниране, а знание - Euronews Bulgaria",
         "description": "",
         "date": "2026-12-25T07:22:29+00:00",
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLV255QVJWMzQyRUhaSjJ5WGlSN0pzTHRvdWtZeGRROC15Qm1BU2hNUUxBMnI4NHhaeVpfbUQwLWlzbjBabXFGSl9yQlVVcnBXcl9xd29PbVRseG1PUFpDaUdRYVFjSFFLRGFRakNJOVQ0ZXc?oc=5",
@@ -505,14 +577,6 @@
         "image": null
       },
       {
-        "title": "Ученици от Русе се обучават в три фирми - rusenews.bg",
-        "description": "",
-        "date": "2026-12-24T15:17:45+00:00",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT25kV2V3MEVJTDUxcjVvbmlFOTZtZDd5RTJ2WlNreXRRWWNJb2ZZNjk3VFZpLUZFNjAwb2w3ZjlSdWhSRjc4MWUzS2EwNWhUODBoWElMcVVDc0JyMVMyZENYUTN6RXY2U1B5enU1M0l3Z1A2UmRpYUtEcDJsbUxBa1piOEx5VnM?oc=5",
-        "source": "rusenews.bg",
-        "image": null
-      },
-      {
         "title": "Софийският университет прие правилника за прием на студенти за 2027/2028 година - Stolica.bg",
         "description": "",
         "date": "2026-12-24T14:21:00+00:00",
@@ -525,14 +589,6 @@
         "description": "",
         "date": "2026-12-24T12:38:00+00:00",
         "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORWhqalJpclg4d1gzaGY3Nm1rekdRV1BubC1ZM0l2VVN5WWxMWFlwRE1iYnBaNXZxS0NvWERieTVNQWtoZ2dhN0JwZFlZZ3BFWnlZOU1wVVZ1WUZLQnhodXVEeWRnNUc5aGNwb3dLb1dqTjEwMEszb0lDN1JXMDJVSGNFazlySGh0Z2xFQWozNnhzb2hXb2xiR3kzakRvWWJ3LTNHYnNnQzJiWUpVZElTamZpVWNkdXB3WklrXy1zYVRqRVg0cU9leA?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "В Стара Загора ще се проведе кръглата маса на тема „Образование за промяната – какви умения ще бъдат необходими в регионите на бъдещето?“ - БТА",
-        "description": "",
-        "date": "2026-12-24T11:29:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaHVoWGlrYzVWWnRiM0g4SV9Qd0FvbVd1amtzN19sM1RrYjlrMEU0SW1fYU5oTTBwM2RJZXNmemZpZXVwc0FrMWVXaldxcWNLNjBiaTFyWEc0WmRHNWcwdzBzQ3FLOUg1eHpqT3FRbnZpcnNYT2ZEQ3MzRTVUTEtBTFBnM0pkMmN4QlQwTjlualVqbTUwbmREQXRuOE14R1loLV9aNFlIc1RhSXp3ZEpUcmp2MnFJMzRiVkJNa01JV0stU3c?oc=5",
         "source": "БТА",
         "image": null
       },
@@ -553,22 +609,6 @@
         "image": null
       },
       {
-        "title": "В Русенския университет „Ангел Кънчев“ – филиал Тараклия стартираха курсове за повишаване на квалификацията за учители по български език и литература - Rousse.Info - Новини и събития от Русе и Русенска област - Rousse.Info",
-        "description": "",
-        "date": "2026-12-24T06:02:48+00:00",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSHluR1A3RkRfTzlGZDRMLWJ2UnF0TXg0aDlRMVRWX1hZTjg5N29SRGtZM01vY0h4ZGdIQlZUVEVoMEtLU3FtU3pMYnNDUjdCNXloVWVvbm0yMl9oci1vN2VYblpaUUZuWU9ZODBDbkRzYmRpdjdyaUdZdmpRNjZVTjUxV1Znbmh5ZzFrWDlwM0tBTkdGdjdZdlFXcUFkenV1dVV0RXlvNHZ0MV9rc29PU1h0Q05kS3lueXFyWDNMZlVnZ3Y1WG1oRWRlMDR0VnM5dGZodnJWTkZIVVN5WFU1RnN6cElCVzV5TjlWVGNyZlU5MzVaaUdGTE1VY01pQjNHYTRn?oc=5",
-        "source": "Rousse.Info",
-        "image": null
-      },
-      {
-        "title": "КосоваПрес: Новата „Стратегия за образование 2035+“ предвижда повече детски градини и училища с целодневна организация на обучението в Косово - БТА",
-        "description": "",
-        "date": "2026-12-23T20:10:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zOVNPOHp3Yk16M1hWNU1hUTdDMlI3YzIyVG0yOGMxM1BhSWF1LTdHbk12am1KRDg2ZFZyVEZMSk9MSUQ0UlIyY3hIWkRKcmxibWh2QXhBZVFMeHRXWDhjcjlUb2ZYVjQ?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
         "title": "Прием 2027: Софийският университет слага край на класирането по квоти за мъже и жени - Dnevnik.bg",
         "description": "",
         "date": "2026-12-23T18:56:00+00:00",
@@ -585,6 +625,14 @@
         "image": null
       },
       {
+        "title": "Бургас е домакин на национална конференция за екологичното образование - БТА",
+        "description": "",
+        "date": "2026-12-23T15:08:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZW43U2RJYXFQQnhBcTBlX1hTTEZFRzl0VUg4ZGxOeTZpT0oyVVBqSmx4bUxDcTVkc3Z2Tjdqbm96TGRfSF9zNnN3T2RRaTdVR0Nac2s5b2lPSE9mcW40S3hMelpGdXNCb1pndTFLSU11d1NiTW1lOGUwRDJ2VGNkMGZGLUdoQUh6V1E?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
         "title": "Бюро по труда – Пазарджик обяви 33 свободни работни места за специалисти с висше образование - БТА",
         "description": "",
         "date": "2026-12-23T14:20:33+00:00",
@@ -593,27 +641,11 @@
         "image": null
       },
       {
-        "title": "Австрийските студенти протестират срещу планираните бюджетни съкращения за висше образование - БТА",
+        "title": "Работодателите в област Търговище търсят 26 специалисти с висше образование - БТА",
         "description": "",
-        "date": "2026-12-23T14:05:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmxTVlZDVnFYT1JSblRzZEVLVmtPbWp4ZHFjX3YzMWFvYzhreXR5a0JFejZ3RUtqb25XYVBhSm5iMXlReWJLWGJhNVduQjlPOHpQUUtZWmxJdUF4dWNjTldZbXVXdmE5SDlxbmZueElKaDFTRzJnWjBZRHhrUFVIQW80Y3dBZGo4MDdScmVXU3EwRHNzUzY4cElMeEUxZjVyMXNXbVNNcmYzT0JpVVJfeTNMcVNpdw?oc=5",
+        "date": "2026-12-23T12:19:07+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNU42RDBhTHZScDN5QlI3WGNXdmdvNE5FbVhBMGp3RlpKUHBxTzdiNFJxTG9qek4zd05INkxhRFdWTlJjSzJBOU9uRENYdDM1dmJxVmRVbHNRWVFQbjBsS25hNlFvNjlfbFdDLUItdlZ3XzY3SS1jaDVZVG1lUjEtMVl0STE1NWQwQ3JxdzN0eExrMHR4N1M0Y1kzTGw0MEREcmlSVDROZzkxd2w2amJaR1FzcDhvWkg0Mm5aRUM1WTVoZVhPekN6c2RQSFZIanpsb3lRTVZwamRJQmllNnB5cHIxNm5RcEtCenBSNjNn?oc=5",
         "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Бургас е домакин на национална конференция за екологичното образование - БТА",
-        "description": "",
-        "date": "2026-12-23T13:41:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQazFqcWRqUXRzZTJpZ1dWUElJZUJVXzQxaU5WWElHSWZoUFRBT0UzZ0cyX3lyOU5CaGZvRkVDbWZ3Z1hnN1ZVVG0yNE9GYUxvSDQzNnBnWEJKY083TzVHbEl5TmczZFpNdE5XMV9Ed1Qybm5vZmh0VTUyNHNzZnk5VkFSMEo3NUhEOHhLd1c4OVN0RDdPcWxTZEc4UFEwaWtvS3kzYnMzY0hic3JkMlE?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Коледен дух и подкрепа за учениците от село Душево! - Gabrovo News",
-        "description": "",
-        "date": "2026-12-23T11:16:55+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91cGxUbEV4YW4yYWEyRnd4S3pPYmZUZXlHR2s5cjRJNGNVd0dlNmQwRTZtYWFOWnFKY1hZTzFkQ09DMmhhX3BhMXBBa2R3OXZX?oc=5",
-        "source": "Gabrovo News",
         "image": null
       },
       {
@@ -649,11 +681,11 @@
         "image": null
       },
       {
-        "title": "2 г. еврофондовете осигуряват заплатите за зам.-директор по личностно развитие - БНР Новини",
+        "title": "В Стара Загора ще се проведе кръглата маса на тема „Образование за промяната – какви умения ще бъдат необходими в регионите на бъдещето?“ - БТА",
         "description": "",
-        "date": "2026-12-23T08:21:10+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbTB2MlRiU3lhcmZSeFdZRDhpZDJxbC1RSVprSzVXWF9SRUsyXzVRbnlZV0pQWEZ1MTVIX0JiNnliX0RPSTF6bEhYSE45M296eHZtMHBOTDk1YmhfdDVrYy14emlZdHVpNGN2clhrWTFSYUhXMm5oazVxNDRYelowR2dLclVCWGwwOEcwNTBKZ3kzRFRIaE0xbFc2Yk1MRFdRWllMTFNoN1ROQ1lKMEtCajgxdFV5dE5hT2c?oc=5",
-        "source": "БНР Новини",
+        "date": "2026-12-23T04:31:39+00:00",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVnBmR281ZE9VOFRGNkxWZTBhNS1CbHU4MFROT2tvZ0lhQ0Qtc2UybldIeDB4R2NXVDNZcERlNkpyOXRCT2xnVll3T0k3eE9CZXB3U1AtbllFaWdLOW9jazZ4RV9HRTBVbHN5eUFOOGcxMVB3Zk5uWmFrNmo1cV9JVTZCVUNJeFBXSHN2WEhCdEJNeUhyd2gzVU1lT3A2ZXAtTG02dUhHdDl1V0J3OTZLWmc3VUk?oc=5",
+        "source": "БТА",
         "image": null
       },
       {
@@ -679,29 +711,93 @@
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd2hSSEh5QlBOdmRIZGh4S3hLblNrRFNuZXB6SDljc1NBZHZEODZ2VzVNWWM5NGpyVkpWdTk2MDgtZUFMblZSdzBqSEJUb3U5SEVoaHBUS2dtaV9sQUd1eFFac3dfOGZZODNuVTE0eU9YU1JGWmlzYXdjc3YtZFUydGUtZ05uMjF2dHNudnJJLS1HbXM0MFJpemcxR0VMZG82c2gycQ?oc=5",
         "source": "Dnevnik.bg",
         "image": null
-      },
-      {
-        "title": "УАСГ подкрепя исканията за устойчиво финансиране за висшето образование - БТА",
-        "description": "",
-        "date": "2026-12-22T13:51:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa3hNOGxtV1hTMmpUSzNVeUg5bVRrWGhNajQ4YWRRNVRwblgyTmwwRllBNjhBeHVCbTNWWFZBZnNtTWdUUEFZM29nYXdsMFhOQVVUdFVnRVVDWEZ5Y1k5SkFwaDcxU0RUUko0c3QxMjk0WUZvM2hlcExCeXRpSkVBTmJHZHR6b3V3ZWo4V3VReWRmWE53WE1ZeXNFSk10d01YQmNkb3hDdDJZRHZsODc0X053MmJ0UXh6Z0lwTEVWNA?oc=5",
-        "source": "БТА",
-        "image": null
       }
     ],
     "Технологии": [
       {
-        "title": "Между книгите, изкуството и новите технологии библиотеката в Разград търси път към читателите от всички поколения - Утро Русе",
+        "title": "Любов по време на машинно обучение: Сватбата, на която AI агенти се целуваха, танцуваха и отново се върнаха на работа - Profit.bg",
         "description": "",
-        "date": "2026-12-25T09:01:31+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wWDVvTTFNZVVkcG1IemdXNDhsZmdieXpPaTV6eElkMVNiWXRLQ2h0N2RFWjJINmVBczljMnA3MDRKNDMzX01MWGkzZHlKdw?oc=5",
-        "source": "Утро Русе",
+        "date": "2026-12-25T15:29:23+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BNEk2Z1FENWFnVVg3OGJyQ0E5Q21nNTBWVUxFZXRwTVBGM2l1bVlqN2JhUGh2NEpLWEw5N0dQVGJqQXE0M1J3elRnTzlCVlo4WFZIdTVpUnE?oc=5",
+        "source": "Profit.bg",
+        "image": null
+      },
+      {
+        "title": "AI ще направи кибератаките още по-опасни през 2027 година - Технологии - manager.bg",
+        "description": "",
+        "date": "2026-12-25T15:00:02+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUDY4b1YtbThBaTdpNTA5ZFA3eUhmZlNqSDlYOVRHTm1qQ05nTXZaWmhCUnFWeGcwZm9QdnpvdkVIaTZpcmdZdGVHSmpqaG1raEY5YzhMV29LckZmOXpkZDNFZE5tWlVkM2tCY1NSbklXS0w4YzVJQmtHcHl0MXN3M2dET1d2bjNzNTcxc1dVYmMwODVMMGZfU3JPS0lZdVd2S1FJR3FRQml4MHRfeTBSc1NHampUU0NraXNtV2hCekgtaUtRMldibWVEUHQ0MzV6RDdrNFBR?oc=5",
+        "source": "manager.bg",
+        "image": null
+      },
+      {
+        "title": "Tesla достави първото роботакси Cybercab на частен клиент - Технологии - manager.bg",
+        "description": "",
+        "date": "2026-12-25T14:00:01+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNXzBJRDhPbEdielpLaTRDNkxHRzA1ZGZoQ3dUNVJnZkRrX2ROSDhRQkNCR1RfalBuV1BnOVhHOXlJTzN3VWVScDREQWZBTThVdkh6ZWtCQTh6dzVrejczVW9NMkVvVkhVeWlxWFBpTWhTbnVLMGZfQWp5dEo4THdRSDhRVklQS2RvYW5TSXdTejczNzdjaTR3N2RZWkNMaFhvdWctNHhnaUVXVE5nMzM3cUp3eWtGeWdhcTlJQmt2T3JxaXdleFVzUUs2ZjhnS2pOdllPRXJn?oc=5",
+        "source": "manager.bg",
+        "image": null
+      },
+      {
+        "title": "Изкуственият интелект на прага на 2027 г.: Кой ще контролира технологиите, които започват да действат самостоятелно? - 3e News",
+        "description": "",
+        "date": "2026-12-25T12:14:56+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNUg3bDRyUlFYV0ZDSlQ4UC1kUEJxSkR6UUh4UFR3Z3dVNUFrSFVWQVFlZTZKbkJfcHgwbko2NmMyWTBaMUFpZTloUl9xdXlzSXR3WFY1cFpnOGY0cDNLZWVWdnFNcDJkZTlWLThXbENRZW04czFMMGIwU0tJc1R4WXNhWjY0NGwxblNKellpRTlINTZjWFMtTDl2bkpONXQ1UnBHYS16bjFSenQ0NUEwMjdfU2hiMUdPTUR6QVJNWEI3NTFDTVB6cjRDNV9vaFduaXU2cXp0TVJ5VHFULWlUQUozX0RXR3BZ?oc=5",
+        "source": "3e News",
+        "image": null
+      },
+      {
+        "title": "Шефът на OpenAI поиска от американското правителство регулатор на изкуствения интелект - Технологии - manager.bg",
+        "description": "",
+        "date": "2026-12-25T12:00:29+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOeno5SnBHZHFhelVFUmczOUplQm4zc2FEZERESUxCVEN6ZVphOGd3QmJ3cUdtTENmMW9IRF9MdFdPZjZoeTdyOThiekxOdW9sbDhFUW1rQzlkX3BLbkVHT2tQWFA2NDZiQXlDcW9EeTd1NVMyYnlaWkJEVy1GcTFFTVAtXy1LYlhtOGlZd1NDTUhXSGEyanJqSUlHLTJkWUkzcFFBV2o4aEFtdC1iZjZkc2t6b2xHVlZZZ1NTSVRPVWFvX1BtLXFEWjRBNl94azFKc0tyNWlCT1hwbThOMzh6aUQ3NlU5MnAxeHZraUhGSFczLUhBbzJMRHlyaw?oc=5",
+        "source": "manager.bg",
+        "image": null
+      },
+      {
+        "title": "10 технологии, които определиха 2026 година - MobileBulgaria.com",
+        "description": "",
+        "date": "2026-12-25T10:31:20+00:00",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMYTNQcEp5eVllQW9EM0dlQTlaaDFkTFJEOHlqOWxublVpZHdGSWo5U2x4Rk5vWnhDVElRbFZubEIxanhIS3FzalRIRWI2NzFUZFdMS2k4Nml0VkJaNm9Qd01XZ2dfS0RtUnUyLURBRGhtc1RvaDFjNUJ1VFhFVXc?oc=5",
+        "source": "MobileBulgaria.com",
+        "image": null
+      },
+      {
+        "title": "В стремежа си за независимост в космическите технологии Турция планира изстрелване на своята система „Шимшек-1“ през 2027 г., съобщиха официални представители - БТА",
+        "description": "",
+        "date": "2026-12-25T10:30:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vdHRoU0pxT2FYZmZRdDZ0dWpiNmIxdGV4MXNoTVc3QzNZcmd5anFoOUJnTXltRF95YU9ham5IVjJnT19LYU11TW5IeF9fdkVOcDlRbFlsTTI4RGFjMG1fd19sUnE?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Тонислав Троев и поколението, което ще трябва да опитоми изкуствения интелект - БНР Новини",
+        "description": "",
+        "date": "2026-12-25T10:08:25+00:00",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUmd0Sm9OTzlMU2RFMGt0ZkpmN0VFWl9NZ25qb1hKd05xUjNCN0NTQ01NMU9mblRLazZVTnJRTm1tN3ROQUVETENuLXhKWFVJV1dtOG1IaHhaUzZBZUF5Mm14VXFwNzV3WjZfbE5PMWZRMFBZNEExdWkzRDA5R1R6TXp3dUZ0blNIWEFqQTR6SlZNMDV1YnpkckpLdU1fN3MwZzRNcDBTWE5JNDJQd29tdFRXblFlU2dMOTlpQw?oc=5",
+        "source": "БНР Новини",
+        "image": null
+      },
+      {
+        "title": "Между книгите, изкуството и новите технологии библиотеката в Разград търси път към читателите от всички поколения - БТА",
+        "description": "",
+        "date": "2026-12-25T08:50:59+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbTBlZ1o3aVRmeWZRcU80cERaTWtwU0FSc211U3Vfd3JsdjFjVjh3SHJyOXp2Sm9sbnFyQ1paV0toaWt2b1RYWVNlZGFMbVZKcHd1VzI5RXlWNmV0c1FKN0UyR0t3SmpmTkc2RmoxbzlXT1BnWlRzWlRpNS1Fby1EcjlBc1VKZE51eEhfUHhtLTNjV1FveWx2ZFNmb3hBN29FQ2pPMHVxbktmMnNQN211WU5kbEh1Z2phVUt1X2gtdGdvUVRtQ1MzMFZXSE03SnJMbV9lNmJIeW9KNUVLd0taaThuVjB0N0E?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Наука и технологии | Частно пространство - Капитал",
+        "description": "",
+        "date": "2026-12-25T08:16:49+00:00",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQm4zdDlDeHNYRkVmQVlNZG1UN0lXdWFyY01YcDNLdUFlS0EyZjJFWnl3Y2d0LWRreE5sWnc2WjJGNmlmVVptUlpTMnQ3SDloTW14TzFxT1QxLWc0eE1GMlNfMmxhQmFhSGFaS3BxMTdiand4cDd6dGQ4ZUtqWFlBYnJiZzMtZ3BLNVZ6TVRpZExvakNiYXVKbEhwUjYwZ3pxWmpWckRKMjlueXYw?oc=5",
+        "source": "Капитал",
         "image": null
       },
       {
         "title": "Тесла Роудстър смая с акробатични номера и ракетни технологии - Topgear.bg",
         "description": "",
-        "date": "2026-12-25T08:13:28+00:00",
+        "date": "2026-12-25T08:12:57+00:00",
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNG1TTFF4QWduUU1YUFNoZEsxT3k0VlI0bEwzRU4zay1odDlZSDNTZzVOdkpCb2JLeDM3VExHcUJfdXQ0dWlMZVpsWi1Jd1k3VFNZS1lBMUVIdjhWRHlKZmVMSkZaSzZjYi1XcjI1bzlYNWl4ZVpUVHpIWElVQ2lQSnUxYlA3amJZaWVz?oc=5",
         "source": "Topgear.bg",
         "image": null
@@ -755,6 +851,14 @@
         "image": null
       },
       {
+        "title": "AI ускорява кибератаките, през 2027 г. са възможни още по-големи щети - Investor.bg",
+        "description": "",
+        "date": "2026-12-24T17:51:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbTA0MUdhUEd4VDNKbzVkSHQxcEx1WVV4azZGc3kyQ2hBTFl5N3ZUYVJURlhKTTRRal8xbW11R2FVeklSTUdPdEtkQnRkTnZZQnZUbTdrYVZXYXl0TXluRjViYU9GMFBXRmVCaVJobDNQUDlQSVRpODdSd2tVMzY5d3c0eXJZM1kwMTgxUk10M2dESG1mN0ZEbDZxTGFmQjRYV19sV01rRElYamNwRWtvUUhSekVZNHA5NmpsNnYtd3ZYVDNKZXc?oc=5",
+        "source": "Investor.bg",
+        "image": null
+      },
+      {
         "title": "Европа трябва да развива собствени технологии за изкуствен интелект, заяви Кристин Лагард - БТА",
         "description": "",
         "date": "2026-12-24T16:43:00+00:00",
@@ -775,6 +879,14 @@
         "description": "",
         "date": "2026-12-24T10:42:00+00:00",
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPajFjRXliVk1MWnpfOU53dWttV1dXUFh6MkpoaG81UVRjdldIbUp0QVNlb2tFb3pfczZDMERzeE0xSC1zRFMtcmVTTlVqSkFDeU5LRm9KS3VwVXJDSnBkTWJBdkV3Q0xrM25IcEhXWXF0eTJVNDhjVm5Ya0JUWXRTVkg4Q1BmVGVvUGc?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Близо 2000 фирми са заявили интерес към въвеждане на зелени технологии в производствата, което надхвърля петкратно бюджета на мярката - БТА",
+        "description": "",
+        "date": "2026-12-24T10:40:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTERfNEJYa25kanNBMGtjNzB3RFZEc3hhTEpQRjhIRURkYkhWVWpmVkZ1aHZua3BKelFVVV9na25XRVg0ekVXaUxpa3JHMXkxSXhGYkRuNURpQTNhbFZnd1Z4ZWcyWnotZ2FuME5ETW1ENEk0TW1MazNINm4zRmRiOWxEQ3Viajd5dWZJYWU2bTJKeFo5LVJyblRZaF8zaVAtMmVMYzkzenRucmhUYVZHVzVsazg4ZkJ1b0lIYmNjOGU?oc=5",
         "source": "БТА",
         "image": null
       },
@@ -801,102 +913,14 @@
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbmJ0cjBWb2ZNS2dNU3h2cFF4ZVF1U1Rpekk5dXhZWDBTYTNOQWsxUkNMT2lLODRWRkJfZVc1Vm5pY3h5cjVBbEM4WE5oTnN5TVMtWm5ydW9Mc21udTNGazdvOW9kTjhsN3BhZTg1QjQ0Y3k5WUJVVS1sTXNxT0JDSE9CQWthSHJhOFBhNGNVZFBwUUVzb3N4ZVQ0cjhydzhtQ0xoNk5UOXRyWk9pbkFPLQ?oc=5",
         "source": "Капитал",
         "image": null
-      },
-      {
-        "title": "Автомобилната 2026 г: Китайският възход продължава, кризи и технологии вдигат цените - Carmarket.bg",
-        "description": "",
-        "date": "2026-12-24T06:13:52+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYS1pTkdRX0FlRVREYWhKNDBWZUlULS1iRE1CUkFjQndMeDE3WGwySGVPUlRaU0RLWnFRanhfb0R2Q1h2bmNEdjNuMmhrTFhSTy0wMjh4WHJrUUg5al9MVmJPeDZqX3lseXpqNHBoLVVvQVB1dFFOMXNUNEZPb1VaUldoZzhlcmk3WWo5dFlhMUZXYU9GZ29WMjhmQmFYMHhYRjZrTHlDSERaSUg2am82cmduTkJWVUta?oc=5",
-        "source": "Carmarket.bg",
-        "image": null
-      },
-      {
-        "title": "Близо 83 млн. евро са предвидени за зелени технологии в малките и средните предприятия, каза министър Иван Василев в Сливен - БТА",
-        "description": "",
-        "date": "2026-12-23T20:10:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcmtQbFYtZUpGSlExaEJkTGZ0aTJfNnZXb2Jab0xVZS02V2ZyLXhCaW11bEVIN1htMG1DV2xTajRZeTFjMzB2ZTEtWkFmVHZvbUFxQVVfbkpzUE1qNU9fS2huR1pBYXpSYTRzZVlwckFocDAwRjRqV3Rndl9hMEFCazFEQnZvN2JvRmc?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Гимназията по електроника и химични технологии в Плевен ще е домакин на националната инициатива „Поход на вдъхновителите“ - БТА",
-        "description": "",
-        "date": "2026-12-23T20:10:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OQzE3cW85YzlOSEdpMWNvb0hqX0NlYXY2dG9nOGFDYV85MHdmekZydEpVZy1JTjVubF9XMW9VZ2xwcmc3OURQVXJvMzh1MFE2OGxJWEtR?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "В стремежа си за независимост в космическите технологии Турция планира изстрелване на своята система „Шимшек-1“ през 2027 г., съобщиха официални представители - БТА",
-        "description": "",
-        "date": "2026-12-23T20:10:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15eHlUdENoR1AtelRJVXJwaV9ESHY1YTN1clpscEQzTVhOU2xMX1RMbUpiNmVlR3dBbW5HVmp1RW8yWklkWFFSVVNyUTBDaURJWTdQanVqSTBfMFM0MXE4RTAwX0FDQzdMelE?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Казинформ: Казахстан одобри план за развитие на безпилотни технологии за периода 2026-2029 г. - БТА",
-        "description": "",
-        "date": "2026-12-23T20:10:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQakZmS2drbXBFRl8zdXE0Q3ZaNXpGYzhXblZPSERmc3NLcFRCVUZWSS1zSmEyb1pSd3ZCWlpSUkZvTm0zWUtXRHJsZE55SXJ1VHkxb09JZEh5M3ZnWF9rU29tNzdmbzZqSEJMbnNTeTdpSnRTUHV5TjJReWZEY1h2OENjYjhCbHBVVm5leXA4VHRGNlZnajJwelFNRG5iSkFpT3d5Y2lMLTkwT0lHcVJnNzRpZ2VYZHFCaFZ5dTZ5SnNuTnB1NGNNR0xIdkQ?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Европейският фонд за иновации инвестира в космически компании и технологии, каза еврокомисар Екатерина Захариева - БТА",
-        "description": "",
-        "date": "2026-12-23T18:41:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVHFpSmhGdUxWcmFya1hvNDcxYTBfdnJMSTFMYVVMSE8ySHUzRE1HT240ZDZhSmhWcjRYbFVqRFp3bUZEREY0NXpPbHdXemlxdmI4VTlEWHJTZ3VQbHlsN3pkR3lMbVF2UHJJNUdoaGVaM3RpSUI4LVZKdGt4aW1pUFhDY3ZpckJ6ajBUblplQUZGX2hObTlnZFJwTTZELVhGRGVGRHFKdV80TFZvM01Cb2traWw?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "NASA тества технология за директно наблюдение на далечни екзопланети - Технологии - manager.bg",
-        "description": "",
-        "date": "2026-12-23T13:53:37+00:00",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcjVtTE50MkhiWUN2SHR4S3J3TzZpN1lFMnZieHhvSWhjeWtNeDZJRnB3VndXZDhqR1ZEMXpqaWpHcnVHNG1hSXEwOGc4d2ZibDJheHVpd0RIOHZiZ3VMVXhVM25QN2h3VHJORlRBMGRqSE94NVVXbUMtN0g3RGx0OE1QaXoxblYtVmFTS0U4UFFZUDFXbHVpbkp4bE93STdHMU1tZzhQVmhES1RJRkY1VXJNX2R4Sjc3Nk84N0JYUVNQRnF3TS1MUllvamQ3MzRHb09oZWI3YnIxb21Xem5hQ2NlWQ?oc=5",
-        "source": "manager.bg",
-        "image": null
-      },
-      {
-        "title": "Защо новите американски ограничения върху чиповете може да се окажат почти невъзможни за прилагане? - manager.bg",
-        "description": "",
-        "date": "2026-12-23T13:36:55+00:00",
-        "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOY0s2X0R2MlhsYmRiZGwyUktvOFBOVHMyVDRPVEdfYkNkV1pnLWZ4bmxsa0lHTTNKWHh1dkJTdFAyeWEyMnI0a0Y1NnFXcy1SSWM0UEVfa2djdUkyaFpKTWJTWUZ2REh1UERGYURCN0pWeHdGY0hReHFYMG9mdF9MNnVST2JQZ2s5TXlWWWJ4ekNZaGtJdTgtc1IzTEIyN0VSVENhY01OM1FpNURqbE5HMFFoMzhYcTlUMklpMFNiUTgxUnB4Q0R1bnFPSG5hTmVXUzJmWGJwNGtRMkp0djFHZzhqcDdudU9rLUFJN0k0eUo0NXZzM2JWemF0MDJHcXFZcE05Y2t1YWV0cVBrSHVYbw?oc=5",
-        "source": "manager.bg",
-        "image": null
-      },
-      {
-        "title": "България разширява международното сътрудничество в AI и дигиталните технологии - 3e News",
-        "description": "",
-        "date": "2026-12-23T11:56:18+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcEhkN3NzMjZRQnZ1T0hNZUlBWHpmaUpsOFA3dk5Jd2RIU2dsN0VWQjZ6NnpXMTVZQXBiX2JQdzE3U2lEcVBYbzl1d04wVTFnenZMUWVVMWlGZktyUmtGakJpODlEcmFYUEZwb2VSS05odHhFRWd2MkdYS25tWktDWENlTGFRODNlVEhHMmFaT1Rvc1Zvb25yQjVVdVhtcHJBSFN5OUtKa0dBekVXZ1hFQkdraEowZkJpaUE?oc=5",
-        "source": "3e News",
-        "image": null
-      },
-      {
-        "title": "Университетът по библиотекознание и информационни технологии откри новата учебна година - БТА",
-        "description": "",
-        "date": "2026-12-23T11:12:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZjhHWkcxM1pVZm9TZVhrSnVCOU5XbGhGY3J3MUdRcGVVcEFKV3E0ZjlRWHF5aVZQdTVCSlFZQk4zbDhfOVhJdEJYNUkweEhnZl9OTGExMVh5bXJxOS0zLXk1WWZEbTRXbTBNUlJmNzgyaEJmYzdObFBXRnZuSldPeThjVERKelZWSW9DRFVZYzJkMHVrUU5rTV91bEhJS3I1djNhUXdwYXBhTlVXajVIYXdNUnFOOGlTWHhCXy05ZkRTQQ?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Перспективите в науката, високите технологии и професионалното образование обсъдиха министър Георги Вълчев и посланикът на Швейцария Пиер Хагман - БТА",
-        "description": "",
-        "date": "2026-12-23T10:24:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zMk0xWVljTjVzTWFsU1VrVm5TQlV2UkgzbERSSXZ3dlo4OHpSX2dDcmpaRVNnTXFvU3p5NDl5RnVkcXhrNE1jNW9pVlZVTl8zdmFNU21zTktjN25rWnN3b3lJMG8?oc=5",
-        "source": "БТА",
-        "image": null
       }
     ]
   },
   "health": {
     "България": {
       "fresh": true,
-      "count": 17,
-      "feeds": 1
+      "count": 25,
+      "feeds": 2
     },
     "Свят": {
       "fresh": true,
@@ -905,7 +929,7 @@
     },
     "Наука": {
       "fresh": true,
-      "count": 18,
+      "count": 13,
       "feeds": 1
     },
     "Образование": {
