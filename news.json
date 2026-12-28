@@ -1,14 +1,38 @@
 {
-  "generatedAt": "2026-12-28T01:06:09.769076+00:00",
+  "generatedAt": "2026-12-28T08:08:01.867397+00:00",
   "categories": {
     "България": [
       {
-        "title": "Последният Кристъл Палас спъна шампиона Арсенал - Gong.bg",
-        "description": "",
-        "date": "2026-12-27T20:59:22+00:00",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVXhDSTZhdXpMTnEzdlhkZDE5VTItOUpRS3pPLU5haEtTWm9pZUx3RW5iTWJxZTVwQUd4OHdtMmlHcENJOEQ4cXpzZnJiRGROV1lQeTNobTdxNktRNERuQ0lQVXA3andlLXEtM2Zva0VwQVcwLVM3X2xHeFVpUUhQbF9hcG1QTndycVdWTUxhSnU2amh1YVRhS2p3?oc=5",
-        "source": "Gong.bg",
-        "image": null
+        "title": "САЩ удариха Куба",
+        "description": "\"Ако Куба предприеме каквито и да е нападателни действия срещу САЩ, ще бъде нанесена много по-мощна и тежка атака\", предупреди американският президент",
+        "date": "2026-12-28T07:33:57+00:00",
+        "link": "https://dnes.dir.bg/svyat/sasht-udariha-kuba",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/12/23/3060281/384x216.jpg?_=1798007233"
+      },
+      {
+        "title": "Жилищен блок се срути в Германия, 11 души са в неизвестност (видео)",
+        "description": "Един човек е спасен, евакуирани са две съседни сгради",
+        "date": "2026-12-28T07:30:16+00:00",
+        "link": "https://dnes.dir.bg/svyat/zhilishten-blok-se-sruti-v-germaniya-11-dushi-sa-v-neizvestnost",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/12/28/3061298/384x216.jpg?_=1798446308"
+      },
+      {
+        "title": "Саичич обеща ново бъдеще за Сърбия, Вучич и Урсула го поздравиха за победата",
+        "description": "Новият президент заяви, че иска Сърбия да бъде страна, на която всички се възхищават, и обеща независима политика, повече прозрачност и достойно бъдеще за младите хора",
+        "date": "2026-12-28T06:54:32+00:00",
+        "link": "https://dnes.dir.bg/svyat/radomir-saichich-obeshta-novo-badeshte-za-sarbiya-vuchich-i-ursula-privetstvaha-pobedata-mu",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/12/27/3061290/384x216.jpg?_=1798445066"
+      },
+      {
+        "title": "Проф. Стойчев пред Dir.bg: В САЩ политиката се променя, да чакаме промени и тук",
+        "description": "За \"Прогресивна България\" и Румен Радев местният вот ще бъде индикатор до каква степен подкрепата за тях е запазена или не и доколко е намаляла, ако е намаляла, заяви политологът",
+        "date": "2026-12-28T06:42:00+00:00",
+        "link": "https://dnes.dir.bg/na-fokus/prof-stoychev-pred-dir-bg-v-sasht-politikata-se-promenya-da-chakame-promeni-i-tuk",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/12/21/3059790/384x216.jpg?_=1797868548"
       },
       {
         "title": "Новият президент на Сърбия се казва Радомир Саичич",
@@ -19,30 +43,6 @@
         "image": "https://static.dir.bg/uploads/images/2026/12/27/3061291/384x216.jpg?_=1798408250"
       },
       {
-        "title": "Радомир Саичич печели президентските избори в Сърбия с 83,7% от гласовете - nova.bg",
-        "description": "",
-        "date": "2026-12-27T19:27:13+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiugRBVV95cUxQa0xXZkFkdE05ZWpIV2RiLU1JQ0ZXZlBfZEQ3bnNkbzE5d09RT0F6emc0eUpGZ2NqX2t0WUhGSWxYSGNBUGxTcVVncEd6eGZ0a2E2QWRFc1gzaGY3dWs5ZFI2Z3lyOWVJMElTMDg1MW9mMTVOendzc3dvdVNaQ2toVGY3emJ4OG9CRnNKblRZSHFvS1ZKTVM5RWZvTzVNZnZ5N24tX3gxRm40Wjh0U0NqaWIxLTFPdG9aVW8wN3dqbGFSZFduM2x6eFBxZ2hqc2R4TmpmbVR1MlZMZ05ZeHYwS0tidTMyTWdIVDBoc0cycGFuWXF2WGR6VnBlTmxWQWZtTXhGR25oN1ZKQmYzWVUxTFVwdDh2RUFua3JxZWtIdC1XMXdqaXMtTThIeEU2X0FoNkJWTFNURHFRSlgzTkhlanVNdkcyVjRxOGhDT1pwYjgyTHF4SHJuUDdzSVZVOEhzT29uZUFqOTVEZDZvdlJfc05CQVljMkp4R2tZX2JqTGhBQWoweU5xZEhIYmZLNzdwS0tDcGFlYnltb0NMRkVwR25TTUZtRVlLb3U4N2JObHA5Y0t5QUVQM0p5UVNIdFZiTUJpT0ZpLVY1YlZRb0p4cHZYNmdWMkdfQmhpZ2l4MkUxbE5nLUlBR3hXd05vQThJZFA5T3BFM3MyckcyczhlNVZfRUxjY2ZPN1BjbVYwQnZMbFcySHNMX2RnSWZweHNseHg4RUdPSkpSZmdTa1lUd1VoYUF5cjIwZUE?oc=5",
-        "source": "nova.bg",
-        "image": null
-      },
-      {
-        "title": "Седем спортисти бяха отличени от БОК като най-успешни през 2026 г. - nova.bg",
-        "description": "",
-        "date": "2026-12-27T19:25:10+00:00",
-        "link": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxOOXRROUFGNXBNWTQwYmVQR2dCbVlKMUJOQ0FyQWp3UGJuRkVMY3VKWlFPakZQTHlpVG8xZDcyZDJPOTVXRU5vRW0xajZ1bDVXRzRfbUI4M1AwOWIyQzdrQ3JMNXlNY2J1RmgwOGJJNU9GVDNVRmtmZDNqV2Ywd3pUbmtObmRTV1BsVXd2eXVLZU84OUt6Z09ualp1cWNyUFFxSXV2d2hkLVpRUWFjX1RoRE9yWGpsb3I5N0hZOU4wSklSUExETm9HZHFnclZDdmZyNnlYZEVkcFJQalNXUmIzSVZjM3JTbDJRUU9QWjV1azRFZ29rZnZtdC1memtELUwzcVNveFhLRmhLX25mdmFEOFN1YnpyRmZvVjI5NXJSTEhPeTFmWllWeDlNY0FXTXBVTy02WnphX1RYdWRpNDAxYkVES1h0SFJhckY1dml1TjhUb0x1eUdXQkF0aTNJZi1XblU1b1V0eFNpWXEtUEg4cWNTVzRIR0lQRl9wNmVwdGtNWnRUSV9XRjYwRkRYNFgxbi10X3RoaW40SDBMZmFOSl9fai1tODFlSVF2UVkzekNsN05abmRSWUsxWHBPbVNIdkJCclRyVEpEZ1BnU3ZuUzdLXzVsTXRXclBUMG8tRWdaRFF4TnFOZFZuNUlWQU4zazFqcVVMUnBtcGRl?oc=5",
-        "source": "nova.bg",
-        "image": null
-      },
-      {
-        "title": "Дария Симеонова на чисто: За театъра, киното и уроците на децата - Impressio.bg",
-        "description": "",
-        "date": "2026-12-27T19:00:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WNmFsWEh2bnBVemVhYTZ6OElvSGdpd3JYcVZZYnJBenRkX2tWRWd1TV92VDhpOU5NQnJxd3ZzY3c0VGpqY05CS2lyUWdVdHdtdUpRZGR2c0tFZDJMOVVVZGlvLXQyUQ?oc=5",
-        "source": "Impressio.bg",
-        "image": null
-      },
-      {
         "title": "От поляците до Зеленски. Кой и как е опитвал да мести датата на Рождество за Украйна",
         "description": "Независимо от официалната линия на Киев милиони вярващи продължават да празнуват по стар стил",
         "date": "2026-12-27T18:52:56+00:00",
@@ -51,28 +51,12 @@
         "image": "https://static.dir.bg/uploads/images/2026/12/27/3061278/384x216.jpg?_=1798397129"
       },
       {
-        "title": "Ман Юнайтед се измъкна от дъното след успех над Нотингам - Gong.bg",
-        "description": "",
-        "date": "2026-12-27T18:26:26+00:00",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVzE5VXlpUGVVeUViWHZjV0I4Sm9QcDJrcmNHMmdQWkxYVjdjNjlYcUlWMmpaLUJqSGp6akk2NXluWHZSSGUzVV8ycmUwREFidWR4bEwwdVhnbXBYbHJ3U2wtUUYwbnNnQmNPbXE5d1djM0w4NDJZUkZJM0d6aS1oSVM0WThEbkxJdGM1UGlnc2tYVkFrcXh0cU9ZamNzSUotNk8tWA?oc=5",
-        "source": "Gong.bg",
-        "image": null
-      },
-      {
         "title": "Словашкият премиер Фицо кацна в Москва, има среща в Кремъл утре",
         "description": "Това ще е петата му среща с Путин от началото на руската инвазия в Украйна",
         "date": "2026-12-27T18:04:38+00:00",
         "link": "https://dnes.dir.bg/svyat/slovashkiyat-premier-fitso-katsna-v-moskva-ima-sreshta-v-kremal-utre",
         "source": "Dir.bg",
         "image": "https://static.dir.bg/uploads/images/2026/05/09/2981110/384x216.jpg?_=1778337597"
-      },
-      {
-        "title": "AI, петрол, дълг и война: Осем риска за световната икономика през 2027 г. - Investor.bg",
-        "description": "",
-        "date": "2026-12-27T16:37:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQllhYTlUZ3lGUm1rM0ppOVZ4Qll2NmdrOFZwOU1jOF9pODhadWM5TGFfd0dxcGxnUDhDaDNBd3dkMW9zNTFaaE1oeXlxTEREOUhHMmo5MnpjZFFJbGphSVRrN3pucGdWMDlONkZyMk1IeGFmYzZiVjU1djZoSzFVQUhwZUxYa1ZxQVV4RHdVM1RaWVRkTUZmT3hMYmJVY1c0cXdoTURuU2dLMkI1d0VXaktZc1QteUNYWG9XYzRvYzNUQ0t5VVpjRA?oc=5",
-        "source": "Investor.bg",
-        "image": null
       },
       {
         "title": "Убит е мъж след сбиване на голям столичен булевард (снимки)",
@@ -91,60 +75,12 @@
         "image": "https://static.dir.bg/uploads/images/2026/12/27/3061245/384x216.jpg?_=1798390828"
       },
       {
-        "title": "36-годишен мъж почина след скандал и побой в София, двама души са задържани (СНИМКИ) - БНТ Новини",
-        "description": "",
-        "date": "2026-12-27T15:45:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY3ZwVjZrYjQ1X3dYY09ueXJZb0M3c3k2MXFpMmRUdFBDVU5VTk8xaUtMdFpONVhmSmlucVJlZVVYRy1QVFF3amVHbWpPT2RHdXVsTlBPaG14ZUZIdUllbVM3WmhFd2hiVm5YX3FteXZ0dDZ0R1BsSDRVbWVEeW1LeDVqWTMxa2k4N0Z5WFU4SHZodmtkc2Q0a2NWV0U3Q1o4NVJtWmFrekVWbmF0bXFWRUY1Z2JSNW43RF91Q0ZiNWV5SDJ2ZE5R?oc=5",
-        "source": "БНТ Новини",
-        "image": null
-      },
-      {
-        "title": "Лондон с нов най-висок небостъргач за 1 млрд. паунда - Капитал",
-        "description": "",
-        "date": "2026-12-27T15:25:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeDhiRXdxT2FHV09uSl9rMU5id3pubHByX2dEanQyU0xnMGttM0dQV1FPWVlNYXluNGNyc3pJV29OWkJyODhDWUotWkdnSGlqMkotaTNLbzNTR1ZDeVBZeUdBdmZ6TDF2STUyV2lhU19lbEtfS1o2RXViWFMtT1YtaTZ3NE54ek5lRk9pcXBHa0lsWE92dW5yWEc0UWQyWUhMSFhfNVc4UlkwODQt?oc=5",
-        "source": "Капитал",
-        "image": null
-      },
-      {
         "title": "Зеленски: Поразихме завод за части на ракети, с които Москва тероризира нашите градове",
         "description": "Използвани са само украински ракети - FP-5, \"Нептун\", \"Сапсан\" и FP-7",
         "date": "2026-12-27T15:16:24+00:00",
         "link": "https://dnes.dir.bg/svyat/zelenski-porazihme-zavod-za-chasti-na-raketi-s-koito-moskva-terorizira-nashite-gradove",
         "source": "Dir.bg",
         "image": "https://static.dir.bg/uploads/images/2026/11/24/3051114/384x216.jpg?_=1795542500"
-      },
-      {
-        "title": "НСИ: Сделките с жилища са с 24% по-малко при 11.8% ръст на цените - Капитал",
-        "description": "",
-        "date": "2026-12-27T15:11:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYlIwNlJFN0wxWkV1OXJHSGVzRk5EZWw0UEYyRDdRTGNTMlZSVTRWMjZVUzFTYjBJdnlfdG5vWUgwSVJob21UMnIzZlZwOXdscUg0WVJwQldDN001a04xUnR6aXl6bVFfV24zVWY2R1NORkU5SlhtS3ZNb1ZiSk4xLUZjdWFULXNEemFMNGVBbElvS2JwbEN3LWtkdFF5M2xZSWwzLThDZnhZUkRUamYxM3FNbHRUOF9acU9kT0NFV1RmX0lURHc?oc=5",
-        "source": "Капитал",
-        "image": null
-      },
-      {
-        "title": "Украйна порази руски завод с четири вида собствени ракети - Dnevnik.bg",
-        "description": "",
-        "date": "2026-12-27T15:04:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0E1QVFBd3ZPWTdoQklYNDI4ZEdJQXB6b3RWX0hmMDVRQno3NFY2bUNUazFlU212MXpURC00ZFluV055VjJfbHhPeHpLZVFGT3VUZ3ljZ0RGNXM1X0NiVjk2TVNHYUFDOFVab3JEYXJjaThhRl9qQmxidDNwMFNPdHpiTFAwTnVXZVpLMjVJVFNjM3BKYl90T2c3VVJCcnM2M1FtOUMzX19HV0k?oc=5",
-        "source": "Dnevnik.bg",
-        "image": null
-      },
-      {
-        "title": "Митрофанова: отношенията ни са на историческо дъно - Dnevnik.bg",
-        "description": "",
-        "date": "2026-12-27T14:42:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2NCZjFWb1R5eGRSLVNqVHRXVllOYmdhNVFFcU5STExoTTZRU0JYRUFtT1lWdDJEbUZqQkd2ODVLelJJOHR6U1V2dEt5NXFWSGJKN0lBMEx3U2w1V09FZm0xZHBDSVV6cFhkcHpRZ2tfWU4zQ0lvOVFOTDhINW9fWS1aQ19vcl9kNVZ4NGt0LXB0X0ZJMGN1T3N0QWRiTmR0dXVVUm84N2p6ZVJH?oc=5",
-        "source": "Dnevnik.bg",
-        "image": null
-      },
-      {
-        "title": "Левски обяви изцяло нова членска кампания - Gong.bg",
-        "description": "",
-        "date": "2026-12-27T14:38:28+00:00",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeDZYOWVUa2JGdWVQT3BhUUFneWdudzZ4cmdJaExtelV2eGszMmdWWDM3RTFwdXVFN05SQTRzdU5DeWtXbFhBel9DNjEzWE9DYjFadlpoTWdzeDFQbFl3enVRX2g1VFJSdF9mczF4OU5mTVptVFJMMEFyd1JHSkpqWEdIYnNDRHhWVzUwd2YzN1VXNDR6UEE?oc=5",
-        "source": "Gong.bg",
-        "image": null
       },
       {
         "title": "Путин: Има химия между мен и Тръмп, готови сме за отношения с ЕС, мирът трябва да настъпи",
@@ -155,22 +91,6 @@
         "image": "https://static.dir.bg/uploads/images/2026/10/23/3039552/384x216.jpg?_=1792734381"
       },
       {
-        "title": "Масови съкращения в България: Над 8000 работни места са застрашени, предприятия затварят в 13 области - bTV Новините",
-        "description": "",
-        "date": "2026-12-27T13:50:33+00:00",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNWJBWjRVMXpDUkMxVk80Q1FEc2x6R1VuVHMtNGJrcldsR0JIVmFySnFZWUhTajIyMEpPZjJjZzlpQ2xIT2xmRE8teDN6QUhSNDUzcDgtcmkzTkluQzNYZ3BNMHhkcnlIOEhpalNRSmx3eFNwejZkVDgwZUhhV2M2LW1HaXZTbl8xMW9ESFJma3N2VXo1MHdoeHVkblVHZFY4TWFLcHhiYVZVM203dXNjMk1mbjRnbk1KYXk5eEwxOE5ELXJNWGhyd3JCek9QZHlhSVcweDJmUTBHQUV1?oc=5",
-        "source": "bTV Новините",
-        "image": null
-      },
-      {
-        "title": "Русия е атакувала Украйна с 87 ракети, над 1750 дрона и близо 1000 управляеми авиобомби за седмица, каза Зеленски - БТА",
-        "description": "",
-        "date": "2026-12-27T12:57:52+00:00",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcnQ1WHkwZzRjank2WjRjS1hkT25kV2dENVUtNkpnaE16WFgxYTIzNElKc1ptbE5mbWZmcktITTV0WldpTl9wWFFGaFhFbkdYU2lPZlI4ZWFiZEZ2Zkhva01qN3VSNnBXU0JpWHBweThWYTZiaUFaSVZTeHkxS3k3YjR2T3kyX1djN2lITVZiajhWZ2ZmN3pGNDZHQ21ta0d1QjdiQWxyTW1idzM0M0RXaWx5TGFfR3dZTk5JMw?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
         "title": "Дядо Коледа излезе със сърф от морето край Ахтопол",
         "description": "В рамките на акцията участниците оформиха върху пясъка голям символ на мира с донесени от тях бели кърпи, чаршафи и дрехи",
         "date": "2026-12-27T12:55:44+00:00",
@@ -179,28 +99,36 @@
         "image": "https://static.dir.bg/uploads/images/2026/12/27/3061237/384x216.jpg?_=1798379636"
       },
       {
-        "title": "Путин заговори за \"химия с Тръмп\" и за бърз край на войната - Dnevnik.bg",
-        "description": "",
-        "date": "2026-12-27T12:21:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWm1xdUV6VWxtdWI1MmI3T1dtM3JLcDZPVTJuNnNpWHd2Qno5VjMzcFNTcEtaRUhFVXdDbXNIYjF0YmhkNHBROEpHNHh5akprSjltQmdGVUd5N05CT3R2T2cwamRHaS1EM18yWWVCR0RiaDJva2VOZy02TXlDNHh6VllES19JZ0lWVUc3blNWS3M5clNIUlFONV9LYm5jZUZ2ZTlQaTQzcw?oc=5",
-        "source": "Dnevnik.bg",
-        "image": null
-      },
-      {
-        "title": "Развитието на изкуствения интелект: Може би сме преживели последната си \"нормална\" година - bTV Новините",
-        "description": "",
-        "date": "2026-12-27T11:54:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUDhjTlhNdkQwVDdUcmllaWtLak9oXzJieU91VWdQeUlHQXNDdE1kSWNBQjVOdkRaelJYQmUxSFVSejYtRUFHSGJRSVJVTFg3YjhvNDRoUWxUbnNHemRvR2tZSjV0S2JTYmdNakt1Q0Vtc3AwQjhaWS0zc2g1TGpyWkVTT29ESWdiNHB0V1hZemFaZjFPY0Y0eGQ4YTR3T0Y5UHRaSHBMZWx5Mnp0M0JSZTBTTy02OFpu?oc=5",
-        "source": "bTV Новините",
-        "image": null
-      },
-      {
         "title": "Радев в сърцето на българския дух в Истанбул - от Желязната църква до музея на българската общност (снимки)",
         "description": "Премиерът присъства на храмовия празник и заяви подкрепата на България за съхраняването на историческото наследство и традициите на сънародниците ни",
         "date": "2026-12-27T11:50:00+00:00",
         "link": "https://dnes.dir.bg/politika/radev-v-sartseto-na-balgarskiya-duh-v-istanbul-ot-zhelyaznata-tsarkva-do-otkrivane-na-muzey-snimki",
         "source": "Dir.bg",
         "image": "https://static.dir.bg/uploads/images/2026/12/27/3061230/384x216.jpg?_=1798377639"
+      },
+      {
+        "title": "Фалшив GPS сигнал \"преместил“ самолет от Варна над окупирания Крим",
+        "description": "Случаят е част от над 2300 регистрирани инцидента с фалшиви GPS сигнали при полети на шест британски авиокомпании за една година",
+        "date": "2026-12-27T11:06:00+00:00",
+        "link": "https://dnes.dir.bg/svyat/falshiv-gps-signal-premesti-samolet-ot-varna-nad-okupiraniya-krim",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2022/09/29/2401180/384x216.jpg?_=1798375734"
+      },
+      {
+        "title": "Димитър Стоянов: Очакваме поне още 1000 души да бъдат назначени в армията (снимки)",
+        "description": "Очаква се през 2027 г. страната да придобие безпилотни системи, самолети за гасене на пожари и нови „Страйкър“-и",
+        "date": "2026-12-27T10:45:29+00:00",
+        "link": "https://dnes.dir.bg/politika/dimitar-stoyanov-ochakvame-pone-oshte-1000-dushi-da-badat-naznacheni-v-armiyata",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/12/27/3061183/384x216.jpg?_=1798371204"
+      },
+      {
+        "title": "Първа работа, първи осигуровки: НОИ предупреждава младите за често срещани капани",
+        "description": "Договор на минимална заплата с доплащане \"на ръка\" може да доведе до по-ниски обезщетения и пенсия, предупреждава управителят на института",
+        "date": "2026-12-27T10:02:54+00:00",
+        "link": "https://dnes.dir.bg/obshtestvo/parva-rabota-parvi-osigurovki-noi-preduprezhdava-mladite-za-chesto-sreshtani-kapani",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/11/30/3052856/384x216.jpg?_=1796029569"
       }
     ],
     "Свят": [
@@ -943,28 +871,28 @@
   "health": {
     "България": {
       "fresh": true,
-      "count": 25,
-      "feeds": 2
+      "count": 16,
+      "feeds": 1
     },
     "Свят": {
-      "fresh": true,
+      "fresh": false,
       "count": 25,
-      "feeds": 1
+      "feeds": 0
     },
     "Наука": {
-      "fresh": true,
+      "fresh": false,
       "count": 19,
-      "feeds": 1
+      "feeds": 0
     },
     "Образование": {
-      "fresh": true,
+      "fresh": false,
       "count": 22,
-      "feeds": 1
+      "feeds": 0
     },
     "Технологии": {
-      "fresh": true,
+      "fresh": false,
       "count": 25,
-      "feeds": 1
+      "feeds": 0
     }
   }
 }
