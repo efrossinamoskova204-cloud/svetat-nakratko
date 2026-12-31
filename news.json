@@ -1,14 +1,86 @@
 {
-  "generatedAt": "2026-12-30T18:43:29.458100+00:00",
+  "generatedAt": "2026-12-31T00:05:27.694898+00:00",
   "categories": {
     "България": [
       {
-        "title": "WSJ: Мъск бил заплашен от Русия с унищожение на \"Старлинк\" при разширен обхват за Украйна",
+        "title": "Ливърпул направи впечатляващ обрат над десет от Астън Вила, Вирц отново блести - Gong.bg",
+        "description": "",
+        "date": "2026-12-30T22:22:09+00:00",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZldKYm85djZabU1hTnJuSHlPMDFLc19ycThGSkxwZ1lvUTZBOXc0VE01QnFjZjZGbllFVmVwMXUwSmlSTnp3UnJXWldaUVBlM3JMRy13Wm14Vnd6aS1KNW5qMzFBUHRkRnNtM0g2Z1VlSzFjdzhTbDg2TlB3eGpOVU4zOXpaVXU2OGFjVkttOVVlN2dJeTVRVXg4X2V1OV9wY0xiZmhMc2M5ZW1BcmF0SW5BV1lhRzFrRERQMm52QWFTZE1Z?oc=5",
+        "source": "Gong.bg",
+        "image": null
+      },
+      {
+        "title": "Ученици от СУ \"Св. св. Кирил и Методий\" във Видин зарадваха участниците в 35-та българска антарктическа експедиция с коледни картички",
+        "description": "Участниците в 35-та българска антарктическа експедиция и екипажът на научноизследователския кораб \"Св. св. Кирил и Методий\" (НИК 421) бяха зарадвани с коледни картички от ученици от Видин, докато изчакват подходящи условия за отплаване към остров Ливингстън в чилийския град Пунта Аренас. Децата от училище \"Св. св. Кирил и Методий\" изпратиха на полярниците 42 ръчно изработени картички с коледни послания. Учениците изпращат за втора поредна година ",
+        "date": "2026-12-30T21:48:24+00:00",
+        "link": "https://www.bta.bg/bg/news/lik/1275248-uchenitsi-ot-su-sv-sv-kiril-i-metodiy-vav-vidin-zaradvaha-uchastnitsite-v-35",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14261810/MIL_2192_copy_4500x3000.jpg"
+      },
+      {
+        "title": "Латвия няма да излъчи Новогодишния концерт на Виенската филхармония заради роден в Русия диригент",
+        "description": "Главният редактор на обществената медия LSM Анита Брауна отбеляза, че Туган Сохиев е удостоен с две награди от руския президент Владимир Путин",
+        "date": "2026-12-30T20:40:18+00:00",
+        "link": "https://dnes.dir.bg/svyat/latviya-nyama-da-izlachi-novogodishniya-kontsert-na-vienskata-filharmoniya-zaradi-roden-v-rusiya-dirigent",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/12/30/3061877/384x216.jpg?_=1798666315"
+      },
+      {
+        "title": "Латвия няма да излъчи Новогодишния концерт на Виенската филхармония заради роден в Русия диригент - Dir.bg",
+        "description": "",
+        "date": "2026-12-30T20:40:18+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRjJRajFBdWdxYTJfVkRYc3FLQ2lIOWVSNERxM1A2SXhFbnRlai1kUWZ1TlRuVXVjR0xoZlVHYkV0ZVM4bXczZlNtM21hYlp3ZEM5ODBSZC1nNVZhWkxGRUhKcHlCaUhjMGl5ZEt4Tlh0VFBPd2dTeUJ4cDZvZ05JTXJHZUh0cENOU3NKRnNpVFVpejNralp1cjJJM2VqSHlFU05SVXZOWW9sLVBUd1huMm4wZFh6SW9LT0R0N19Zb3ZSN0RfUDUtdG1xQQ?oc=5",
+        "source": "Dir.bg",
+        "image": null
+      },
+      {
+        "title": "Куба следи войната в Иран и вярва, че може да надживее управлението на Тръмп",
+        "description": "Американското разузнаване не вижда признаци за скорошно падане на режима в Хавана",
+        "date": "2026-12-30T20:04:46+00:00",
+        "link": "https://dnes.dir.bg/svyat/kuba-sledi-voynata-v-iran-i-vyarva-che-mozhe-da-nadzhivee-upravlenieto-na-tramp",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/12/30/3061876/384x216.jpg?_=1798663926"
+      },
+      {
+        "title": "Куба следи войната в Иран и вярва, че може да надживее управлението на Тръмп - Dir.bg",
+        "description": "",
+        "date": "2026-12-30T20:04:46+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW44dzhsVE5pMEtfdlFhQkczbmxrcV9fUlJtQ2dDalFxOUFIcFBjUmdkektfLUV2VndRZE5KNWVLWTRsaFdLQnB1bUhlcFgyUXNlXzAyeE5vVDRlb1JNOUFjcnZYalJzNU5rZjRMXzJLbm5qQ2ZQZXQ5Ykx3SEgzMEdpNjRjbGx5RnlKcEwzUGI0QlN4ZTFsbVFEeEJjeUwyRlR2cXJHUm4?oc=5",
+        "source": "Dir.bg",
+        "image": null
+      },
+      {
+        "title": "Бюрото на Виена в София прекрати работа - Dnevnik.bg",
+        "description": "",
+        "date": "2026-12-30T19:52:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZF9mQ0g0aVdqUlFsSnpibnowU3lJcmFnNkoxTGl1djR5Um1LY2ZxOVFDR3FrdHo3RldtMmRVbWdwSmVWb1JHYVdmSm1SeDA0NjhobGo5d1JhMzVEM3dTUGFGWGh3MUZqMjExcUtyUkZUQW9tUTlIb0cwYWVDR3ppaXVrQm91WG5TSHhRU083QllpMXMxUGZuRmlrbjdQUQ?oc=5",
+        "source": "Dnevnik.bg",
+        "image": null
+      },
+      {
+        "title": "ЦСКА прибира избягалия голям талант на ЦСКА 1948? - Dir.bg",
+        "description": "",
+        "date": "2026-12-30T19:12:20+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORnlPNVZvTFV4anRWQnBQVGFWN2ZTZnYyTXgwWjlxTzRpbVNxT1YyaGlfS1d5d2xMWjc4NE5qT2h2Z0lqUnc0OTdhelVrbVpDa0JTLWJnYTRGTjNGaXk5RHNCQ1ZqWVFWNV9UYXVGRHVVUU01bllHX0ZocWVYY0JqYXFVRVZGZ3VPMGc?oc=5",
+        "source": "Dir.bg",
+        "image": null
+      },
+      {
+        "title": "Военен полицай предотврати грабеж на значителна сума от автомивка",
+        "description": "Двама маскирани нападали обекта с метални щанги и лостове, когато младши сержант Иван Стоянов преминавал случайно оттам и ги прогонил",
+        "date": "2026-12-30T18:56:24+00:00",
+        "link": "https://dnes.dir.bg/sofia/voenen-politsay-predotvrati-grabezh-na-znachitelna-suma-ot-avtomivka",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/12/30/3061874/384x216.jpg?_=1798660250"
+      },
+      {
+        "title": "WSJ: Мъск бил заплашен от Русия с удари по \"Старлинк\" при разширен обхват за Украйна",
         "description": "Тръмп приел план на Зеленски, с който милиардерът първоначално бил склонен да се съгласи, но после отказал",
         "date": "2026-12-30T18:34:44+00:00",
         "link": "https://dnes.dir.bg/svyat/wsj-mask-bil-zaplashen-ot-rusiya-s-unishtozhenie-na-starlink-pri-razshiren-obhvat-za-ukrayna",
         "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/30/3061873/384x216.jpg?_=1798658826"
+        "image": "https://static.dir.bg/uploads/images/2026/07/24/3010559/384x216.jpg?_=1798665882"
       },
       {
         "title": "Пътят по язовирната стена в Николово се затваря за движение от полунощ като превантивна мярка за безопасност",
@@ -27,6 +99,14 @@
         "image": "https://static.dir.bg/uploads/images/2026/12/30/3061870/384x216.jpg?_=1798656913"
       },
       {
+        "title": "Собственикът на \"Гучи\" нарече \"луди\" най-верните клиенти на бранда - Dnevnik.bg",
+        "description": "",
+        "date": "2026-12-30T18:04:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRUh4WWxsZTQybnZOM2xEUkU3bi1nTzUtaENyVGRyczVqZGIwOERfZWY4TzhZZUZnMmotNHIyaU94clhxOFFrOFd1ZVd2TjA3ZEFSSDZaRy1WenVNZmZXMjNRdU80eVRRaHRlUWJEcnF5UThZQTUxR1Q1QzVMbTQyTXAxRElpOW9xSHFxYkh3eFM3ZDZkb0d4RHh1NHN1NWVfa3AySFhCZ0hTd0dEZVVv?oc=5",
+        "source": "Dnevnik.bg",
+        "image": null
+      },
+      {
         "title": "Откриха азбест в строителни отпадъци след експлозията в завода в Барич",
         "description": "Опасните вещества ще бъдат отстранени и обезвредени",
         "date": "2026-12-30T17:33:17+00:00",
@@ -43,11 +123,11 @@
         "image": "https://www.bta.bg/upload/14261829/20261230_140217.jpg"
       },
       {
-        "title": "Тръмп: Имам силното усещане, че Путин иска да сложи край на войната - Новини СЕГА",
+        "title": "Протест пред американското посолство в София срещу ударите по Куба - offnews.bg",
         "description": "",
-        "date": "2026-12-30T17:24:17+00:00",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUUtST2JqOWkwX2QzekxlUW1zX0JlSGJCZzJVZVRrd3NWeHlpWFpXbjJ5VUY4SWY4QjlCSmhRVzlUT0dOYk5vWldrZ2kzNGo4dFE4SUFtQnVWWFpQQ1dXQVVfZUFzbDI2QTlfZndQOHVNWjNtQV94LVlMUVFNSkR4clpzOEEwbXNSQTlYRFM0VXBHNnNPSFdUaGlvaEFWMFA4NExJZ2dPbzNJS0lKWjBkX29mcHZtZndGSG1tVFdn?oc=5",
-        "source": "Новини СЕГА",
+        "date": "2026-12-30T17:27:32+00:00",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVkhqWWlscW50OW5NQktqSzlleE9SQUk0V1djS3lHdUcxdTVzdnN5dHZHaUhWQlhoYy1DdFgzS2lQdHpSbTNJN0dpeTlmVWpKeC1hOG1FVVhBY1Nyck9hOW5vOGdmT3puSkFPaXlwVEpMaGh0dk1DR2lqaURHdVRoemtqaHcyalZKU2R4T3JFaUtyLXNaS2kwNTVsVGJZMFRjWTNsWC1oU1lURGZN?oc=5",
+        "source": "offnews.bg",
         "image": null
       },
       {
@@ -57,6 +137,14 @@
         "link": "https://www.bta.bg/bg/news/bulgaria/1275467-za-magla-i-ogranichena-vidimost-prez-sledvashtite-tri-dni-preduprezhdavat-ot-age",
         "source": "БТА",
         "image": "https://www.bta.bg/upload/14119058/20261116_084226.jpg"
+      },
+      {
+        "title": "Тръмп след разговор с Путин: Вярвам, че той иска мир - nova.bg",
+        "description": "",
+        "date": "2026-12-30T17:05:24+00:00",
+        "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxOekVERVNrVF9EZkRqbGc4eFVSdGxKX1dYQ1VzQkVwYWE0azFVS1F6d05feDl4SHhKeWhfZ0kwNVRKT0JjTUVXQWRkcG1NVU4td1h5YXdycnZrUDBLN0c4dHgtQnpvb3cxNlZaNkVBSnRnYlphTm1tZDRjaEdIYXh6NFV0cjdFbUYyMEVpQ2JaaTJFRnlnVU9OUWdvV2xEd2VNUE5peFZOa2JWaUhZQnJhVzJqZnp2dF9UaktuU0ozUlA3bEFiX3laX04yRWdQSzBrZmZtMUlIR2NSMGZLc2xGN3dtcGxsY2NkV2doVTR6UmNRUFZERlVRYmJLSXRMVlR4LUladnlmeXcwMHk0dndqdFlrUmNYSEF0Rk9rMDFJeUR6Q0NDRGlPWllwZ3dBV09PajN5bjctQk96YWdlWHBnV0dNTTliaUk0SEFtM1NDLVI2TEZfUElBSDZSV3RvbVA0MzNoSGV0NUtsVXRjU25tVzBnekZTQUt4M3RwZGlHU2Y2dkVYdFRJUGxZYl9fNDZrSmlhWXUzNEFEaEhNVGdtMUZtb1FhbGk5N2d5Tw?oc=5",
+        "source": "nova.bg",
+        "image": null
       },
       {
         "title": "\"Куба ще победи\": Протест срещу ударите по Хавана пред посолството на САЩ в София (снимки)",
@@ -83,6 +171,14 @@
         "image": "https://www.bta.bg/upload/11430730/20250629_173933.jpg"
       },
       {
+        "title": "Банкси продължава да създава дръзко улично изкуство дори след разкриването на самоличността му - Impressio.bg",
+        "description": "",
+        "date": "2026-12-30T16:47:09+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTTRqbDF2dkU2X0RHVGNDTlZ4UU5RYnFRTFE0ZWtoQnJ6UnVwYzNjXzNwcERFYy13Ri1iWEo5bnl5UHcteTNDNmppcFc3RnJLUkdVZzBvZVZIWDVkQnRQLWNwa1R5X0V5TC1udUt2cFdvQ0VnZWpubWhKcWI1dW8zd0E1dk1RUEdReDdqSjVaYkc3VUw4R2xjYnpCMmFtT1BjLWRWX3FlWXBEWmczRG1NSWpBSUFLSmUyVFEtQmlGV25wOGpvcDg3NGozX014b2x3N3ZWbHZ3?oc=5",
+        "source": "Impressio.bg",
+        "image": null
+      },
+      {
         "title": "Общинският съвет в Белоградчик одобри кандидатстването с проекти по „Красива България“ и изменение на етичния си кодекс",
         "description": "Общинският съвет в Белоградчик даде съгласие Общината да кандидатства с проектни предложения по Кампания 2027 на Проект „Красива България“ и прие Наредба за изменение и допълнение на етичния си кодекс. Това съобщи за БТА председателят на съвета Ангел Георгиев. Кандидатстването по „Красива България“ е по две мерки. По първата – „Подобряване на обществената среда в населените места“, се предвижда закупуване на нови преместваеми обекти, които да зам",
         "date": "2026-12-30T16:46:43+00:00",
@@ -105,307 +201,219 @@
         "link": "https://dnes.dir.bg/intsidenti/turski-kamion-padna-v-dere-i-zatvori-hainboaz-dokato-go-izvadyat-video",
         "source": "Dir.bg",
         "image": "https://static.dir.bg/uploads/images/2026/12/30/3061830/384x216.jpg?_=1798649632"
-      },
-      {
-        "title": "Граждани протестираха пред Американското посолство в столицата в подкрепа на кубинския народ след ударите на САЩ",
-        "description": "Граждани протестираха пред сградата на Посолството на Съединените американски щати в София в подкрепа на кубинския народ след американските удари по военни обекти в столицата Хавана. Демонстрацията е организирана от Асоциацията за приятелство „България–Куба“ и е под надслов „Не на военната агресия на САЩ срещу Куба“. Има подадено уведомление за протеста в Столичната община. В района има полицейско присъствие. Кубинската територия беше нападната б",
-        "date": "2026-12-30T16:25:00+00:00",
-        "link": "https://www.bta.bg/bg/news/bulgaria/1275471-grazhdani-protestiraha-pred-amerikanskoto-posolstvo-v-stolitsata-v-podkrepa-na-k",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14262294/MIN_7032+%281%29.jpeg"
-      },
-      {
-        "title": "Граждани протестират пред Американското посолство в столицата в подкрепа на кубинския народ след ударите на САЩ",
-        "description": "Граждани протестират пред сградата на Посолството на Съединените Американски щати в столицата в подкрепа на кубинския народ след американските удари по военни обекти в столицата Хавана. Демонстрацията е организирана от Асоциацията за приятелство „България–Куба“ и е под надслов „Не на военната агресия на САЩ срещу Куба“. Има подадено уведомление за протеста в Столичната община. В района има полицейско присъствие. Кубинската територия беше нападнат",
-        "date": "2026-12-30T16:25:00+00:00",
-        "link": "https://www.bta.bg/bg/news/bulgaria/1275439-grazhdani-protestirat-pred-amerikanskoto-posolstvo-v-stolitsata-v-podkrepa-na-ku",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14262294/MIN_7032+%281%29.jpeg"
-      },
-      {
-        "title": "С ритуал по хвърляне на кръста в река Каменица в Угърчин ще бъде отбелязан празникът Богоявление",
-        "description": "С ритуал по хвърляне на кръста в река Каменица в Угърчин на 6 януари ще бъде отбелязан празникът Богоявление, съобщават от общинската администрация. В 10:00 ч. в храма „Света Параскева“ ще бъде отслужена света литургия, а час по-късно от моста над река Каменица (на входа на града откъм Ловеч) отец Мартин ще хвърли кръста във водите. Най-бързият от смелчаците, хванал светинята, ще получи парична награда от кмета на общината Станимир Петков. От адм",
-        "date": "2026-12-30T16:23:53+00:00",
-        "link": "https://www.bta.bg/bg/news/lik/1275424-s-ritual-po-hvarlyane-na-krasta-v-reka-kamenitsa-v-ugarchin-shte-bade-otbelyazan",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14262302/ug_bogoyavlenie01.jpg"
-      },
-      {
-        "title": "Развален телефон от Алжир: халф идва в България, но не в Левски, а в Ботев Пловдив - Dsport.bg",
-        "description": "",
-        "date": "2026-12-30T16:22:14+00:00",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM0dBRldtQ1ota1g5N25OWUlvUjdETk1YUmpBcWZ5Vk1xbEdaOUUtUkhIR29jMDNOUGVXZnFzaXFsTU1YNHZkZUdHQW5OdnhYZmdqU0t1NUFRUnFQUXdDajlIUFRjbmY0enZ0cFF6M2lZajNaQU52Y2FLcDhoY2EyaVhJX3NOQ2tqQTZwNTRJYmtxWmFKVXQ3eTZZQms0YmVvZDNwSUJmOTRkT2I5NEE?oc=5",
-        "source": "Dsport.bg",
-        "image": null
-      },
-      {
-        "title": "\"Срамота е да стоя тук заради лъжи“: Станкович излиза от ареста срещу 10 000 евро гаранция",
-        "description": "Апелативният съд прецени, че няма реална опасност сумистът, обвинен в домашно насилие, да се укрие, а рискът да извърши ново престъпление е намалял",
-        "date": "2026-12-30T16:15:13+00:00",
-        "link": "https://dnes.dir.bg/temida/sramota-e-da-stoya-tuk-zaradi-nechii-lazhi-stankovich-izliza-ot-aresta-sreshtu-10-000-evro-garantsiya",
-        "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/24/3060677/384x216.jpg?_=1798118170"
-      },
-      {
-        "title": "\"Срамота е да стоя тук заради лъжи“: Станкович излиза от ареста срещу 10 000 евро гаранция - Dir.bg",
-        "description": "",
-        "date": "2026-12-30T16:15:13+00:00",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSnY1Nkg5a3NBMXR6SVdBN2xJNVEtcTgtVmRkbzUyd3BrcGFNWjVDa3dabHZaZGJwSlFvUnJvV1oyRHBLbVN5NDFjTjVzVTRQeEhNeXV3ZHQ1eGNmQmxXdk5OMmM1U1NaV29LemdiWFRkQ05DaFhTanpnbUVOMnNWd1dQX19ZZGdLblQzNGJFYWJKRWNiU0VVRnoyTGxaOWZPZHc4UmdadWZJMUY4ekM5Wm1VYUtTZ3FvZ1VJQ3IwcW45S1lJSFNR?oc=5",
-        "source": "Dir.bg",
-        "image": null
-      },
-      {
-        "title": "Велислава Петрова отчете \"седем месеца активна българска дипломация\"",
-        "description": "Ще продължим да работим с нашите съюзници и партньори за една по-сигурна Европа, заяви външният министър",
-        "date": "2026-12-30T16:07:25+00:00",
-        "link": "https://dnes.dir.bg/politika/velislava-petrova-otchete-sedem-mesetsa-aktivna-balgarska-diplomatsiya",
-        "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/09/3056080/384x216.jpg?_=1798650154"
-      },
-      {
-        "title": "Пуснаха нацистки марш в полски коледен трамвай (видео)",
-        "description": "Управата на общинския превозвач в Гданск увери, че отговорните за инцидента служителите са подложени на дисциплинарни и финансови санкции и вече няма да обслужват специални маршрути",
-        "date": "2026-12-30T16:05:40+00:00",
-        "link": "https://dnes.dir.bg/svyat/pusnaha-natsistki-marsh-v-polski-koleden-tramvay-video",
-        "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/30/3061831/384x216.jpg?_=1798650011"
-      },
-      {
-        "title": "Общинският съвет в Кнежа въведе данъчно облекчение за млади семейства при покупка на единствено жилище",
-        "description": "На извънредно дистанционно заседание Общинският съвет в Кнежа прие Наредба за изменение и допълнение на Наредба № 16 за определяне размера на местните данъци на територията на общината. Сред основните промени е въвеждането на данъчно облекчение от 23 процента за млади семейства при възмездно придобиване на единствено жилище. Облекчението ще се прилага, когато едновременно са изпълнени няколко условия – придобиващите имота са в граждански брак, им",
-        "date": "2026-12-30T15:58:13+00:00",
-        "link": "https://www.bta.bg/bg/news/bulgaria/1275416-obshtinskiyat-savet-v-knezha-vavede-danachno-oblekchenie-za-mladi-semeystva-pri-",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14162668/20250731_182829.jpg"
-      },
-      {
-        "title": "3D мапинг разказва историята на Народния театър",
-        "description": "3D мапинг разказва историята на Народния театър за 120-годишнината на сградата му. На 3 януари от 18:00 ч. фасадата на културната институция оживява с визуален разказ, разказват от трупата. Същия ден се навършват 120 години от деня, в който трупата на Народния театър посреща за първи път своята публика в новия си театрален дом. В рамките на няколко минути са включени ключови моменти от историята – от тържественото откриване на сградата през 1907 ",
-        "date": "2026-12-30T15:57:45+00:00",
-        "link": "https://www.bta.bg/bg/news/lik/1275398-3d-maping-razkazva-istoriyata-na-narodniya-teatar",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14262278/Timeline+1_01_00_58_10.jpg"
-      },
-      {
-        "title": "Хора в затруднено положение в община Самуил ще продължат да получават здравно-социална подкрепа още две години",
-        "description": "Хора в затруднено положение в община Самуил ще продължат да получават здравно-социална подкрепа още две години. Това решиха общинските съветници в Самуил на извънредно заседание, като възложиха предоставянето на интегрираните здравно-социални услуги на Общинско предприятие „ОП – Самуил 2024“ за срок от 24 месеца. Зам.-кметът Сами Сами обясни, че решението е свързано с удължаването на проекта „Иновативни здравно-социални услуги в община Самуил“, к",
-        "date": "2026-12-30T15:55:37+00:00",
-        "link": "https://www.bta.bg/bg/news/bulgaria/1275407-hora-v-zatrudneno-polozhenie-v-obshtina-samuil-shte-prodalzhat-da-poluchavat-zdr",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/10307157/20241122_132303.jpg"
-      },
-      {
-        "title": "Защитеното жилище от село Кривица вече ще се помещава в обновена сграда в Самуил",
-        "description": "Защитеното жилище за хора с умствена изостаналост от село Кривица вече ще се помещава в обновена сграда в Самуил. Това решиха на извънредно заседание общинските съветници. Промяната на адреса на социалната услуга влиза в сила от 1 януари 2027 г. Новата база се намира на ул. „Васил Левски“ № 31, обясни зам.-кметът Сами Сами. Той заяви, че за преместването е получено предварително одобрение от Агенцията за социално подпомагане, като промяната е пре",
-        "date": "2026-12-30T15:53:56+00:00",
-        "link": "https://www.bta.bg/bg/news/bulgaria/1275400-zashtitenoto-zhilishte-ot-selo-krivitsa-veche-shte-se-pomeshtava-v-obnovena-sgra",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/13396630/6.jpg"
       }
     ],
     "Свят": [
       {
-        "title": "Русия и Украйна си размениха по 350 военнопленници",
-        "description": "Русия и Украйна осъществиха размяната на по 350 военнопленници от всяка страна в рамките на споразумение, постигнато през ноември с посредничеството на САЩ, което обхваща общо 3404 души, предаде Франс прес. Русия репатрира \"350 руски военнослужещи от територия\", контролирана от Украйна, а \"в замяна бяха предадени 350 военнопленници от украинските въоръжени сили\", се посочва в прессъобщение на руското Министерство на отбраната. Това е третият и пр",
-        "date": "2026-12-30T18:42:30+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1275484-rusiya-i-ukrayna-si-razmeniha-po-350-voennoplennitsi",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14262463/63b40a0458f34fca8f6b1ebddc2a8118--0--e0714ed25ed8446dbe0a34b9d9b6b206.jpg"
-      },
-      {
-        "title": "През последните дни са били открити множество отломки от дронове по крайбрежието на Балтийско море в Естония, съобщиха естонски медии",
-        "description": "През последните няколко дни по крайбрежието на Балтийско море в Североизточна Естония са открити множество отломки от дронове, съобщиха днес естонски медии, предаде ДПА. През изминалата седмица специалисти от естонската служба за обезвреждане на взривни устройства почти всеки ден са посещавали плажовете в област Ида-Вирумаа. Те са установявали и събирали части от дронове, изхвърлени на брега от морето, посочват медиите. Вероятно става дума за ост",
-        "date": "2026-12-30T18:16:51+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1275463-prez-poslednite-dni-sa-bili-otkriti-mnozhestvo-otlomki-ot-dronove-po-kraybrezhie",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/11365182/da339575351e46c4be771841348b7fef--0--847825c7ff8543449ed1c3a6c13e22b7.jpg"
-      },
-      {
-        "title": "Lindsay Clancy Trial - БТА",
+        "title": "Extreme Weather Rose Parade - БТА",
         "description": "",
-        "date": "2026-12-30T18:05:51+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmWHYtMEpGSFhFM2ZCMHhBUVVlal80d3RVN05QZnNkMW1UcF83M3o1V0R1N1BVanNUcDZxV3hfYWtjZjJ4Z2czdGhDTE1sRk4xdkZlLXJtYw?oc=5",
+        "date": "2026-12-31T00:04:45+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjQ1Q1eUxoSmYxWGxlU0pyV09YSURWLXlORnVkenFmdDVUMzBKbGU3VHBUQ1phUGVyekJYN2RUZHl5M194Qk5naFdyVjZVemRzTzNtcnBYQQ?oc=5",
         "source": "БТА",
         "image": null
       },
       {
-        "title": "Israel Palestinians West Bank Christmas - БТА",
+        "title": "ГПБ: Посланикът на САЩ към ОССЕ приветства предложението на Грузия за председателство, заяви депутат от партия \"Грузинска мечта\"",
+        "description": "Депутатът от управляващата партия \"Грузинска мечта\" Давит Матикашвили заяви, че САЩ са изразили признателност за предложението на грузинското правителство и неговата мисия към Организацията за сигурност и сътрудничество в Европа (ОССЕ) за промяна на процедурата за избор на председателстваща държава, съобщи грузинската обществена медия ГПБ. Матикашвили коментира изявлението на американския посланик към ОССЕ Даръл Оуенс, който благодари на Грузия з",
+        "date": "2026-12-30T23:30:11+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1275012-gpb-poslanikat-na-sasht-kam-osse-privetstva-predlozhenieto-na-gruziya-za-predse",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14261485/US+Ambassador+to+OSCE+welcomes+Georgia%E2%80%99s+proposal+for+OSCE+chairmanship.jpeg"
+      },
+      {
+        "title": "US Cuba New York - БТА",
         "description": "",
-        "date": "2026-12-30T18:05:50+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NZW5Qb3hqZF9URDIwTEtxbF8zazR6bDFlV1ZtbEE1UXlwcnFnU0FuU0lwMW1GMUphRlpQYWVxSlg4MG95aDE5Tlc5N1hPYVIyUm9ka2o2RQ?oc=5",
+        "date": "2026-12-30T23:04:52+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sQWkteU5DYlZiQktsZjU2MDF5M0pTM3FHQU9fdkU0bzF0NGNGTy0xT0R4b1JYd01KTUd2ZTdQcGZPMU1lMXhBWGM4dkJwcy1EVHJURG02WQ?oc=5",
         "source": "БТА",
         "image": null
       },
       {
-        "title": "Латвия няма да излъчва Новогодишния концерт на Виенската филхармония заради участието на руски диригент",
-        "description": "Латвийската обществена медия LSM обяви, че няма да излъчи Новогодишния концерт на Виенската филхармония в знак на солидарност с Украйна. Причината е, че оркестърът ще бъде дирижиран от родения в Русия Туган Сохиев, съобщава ДПА. Решението засяга латвийските радио и телевизия. Концертът предизвика полемика в Украйна, където обществената телевизия също обяви бойкот. Участието на Сохиев беше разкритикувано и от украинския посланик в Австрия. LSM е в",
-        "date": "2026-12-30T18:01:01+00:00",
-        "link": "https://www.bta.bg/bg/news/lik/1275477-latviya-nyama-da-izlachva-novogodishniya-kontsert-na-vienskata-filharmoniya-zara",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/12795390/93fc863008b84682b47648ff568464b9--0--8378a1a33bdd45ffa2a7613658df2ccc.jpg"
-      },
-      {
-        "title": "Public Records Massachusetts - БТА",
+        "title": "Brazil Lula Environment Minister - БТА",
         "description": "",
-        "date": "2026-12-30T17:59:43+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFOHFXeGlxSllya0h3VmR5aG9PQS1QNEVRdTJpUG5pc0NrZU83ckMwc1gtSkRRRkp1eUtmUFczTHNTVGFBY0EtUU0xUHo3YnlTaHlDZTIwQQ?oc=5",
+        "date": "2026-12-30T23:04:51+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zQi1QdXp6RnhnTVRoRTJTSXFxbzc3QXo4Z3QzcE56ZmpHeDkxa29WRVBscVd4bVh1VnhGNzJOWDNIVU5NS1g2bjFxYnZUR0dEQVRYN0N6VQ?oc=5",
         "source": "БТА",
         "image": null
       },
       {
-        "title": "Украинска атака с дронове в Курска област е отнела живота на 15 души, съобщи губернаторът на областта",
-        "description": "Украинска атака с дронове срещу руската Курска област е довела до смъртта на най-малко 15 души, 40 души са ранени, предаде Ройтерс, цитирайки губернатора на областта Александър Хинщайн. Спасителни екипи са изваждали хора изпод отломките на пълен с хора магазин за хранителни стоки. В публикация в приложението за съобщения Макс (Max), губернаторът посочва, че ударите са поразили магазина за хранителни стоки, автогара и полицейски участъци в град Лг",
-        "date": "2026-12-30T17:51:13+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1275476-ukrainska-ataka-s-dronove-v-kurska-oblast-e-otnela-zhivota-na-15-dushi-saobshti",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/11487546/d7b1760b6fe84f81ae6071d27fed77fa--0--f8778fb5a9fa4cfab87310d76ac8fb05.jpg"
-      },
-      {
-        "title": "Казинформ: Филми, създадени с помощта на ИИ от основаната в Казахстан компания „Хигсфийлд“, ще дебютират по кината през 2027 г.",
-        "description": "Пълнометражни филми, създадени чрез технология за изкуствен интелект, разработена от основаната в Казахстан компания „Хигсфийлд“ (Higgsfield), се очаква да излязат по кината през 2027 г. Генеративният изкуствен интелект позволява на създателите на филми да продуцират пълнометражни ленти само за няколко седмици, съобщи казахстанската новинарска агенция Казинформ. По време на правителствено заседание съоснователят и главен технологичен директор на ",
-        "date": "2026-12-30T17:36:00+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1275342-kazinform-filmi-sazdadeni-s-pomoshtta-na-ii-ot-osnovanata-v-kazahstan-kompaniy",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14261964/c858265d-ef26-42db-9087-9dfe9055dc5e.jpg"
-      },
-      {
-        "title": "Украйна запазва лицензирането на износа на определени селскостопански стоки за България през 2027 г.",
-        "description": "Украйна запазва през 2027 г. режима на лицензиране на износа на определени видове селскостопанска продукция за България и още четири държави от Европейския съюз, предаде Укринформ, позовавайки се на украинското Министерство на икономиката и околната среда. Мярката обхваща също Румъния, Словакия, Унгария и Полша. Тя е част от одобрено от украинското правителство постановление, което определя списъците със стоки, подлежащи на лицензиране при износ ",
-        "date": "2026-12-30T17:17:01+00:00",
-        "link": "https://www.bta.bg/bg/news/economy/1275472-ukrayna-zapazva-litsenziraneto-na-iznosa-na-opredeleni-selskostopanski-stoki-za-",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/750673/afa2bde6fcd74c14b07af56e14ced0d0-afa2bde6fcd74c14b07af56e14ced0d0-00e6144c30f2465d979f85bc17f61082-c1d59.jpg"
-      },
-      {
-        "title": "Израелската армия съобщи, че е ударила в Северен Ливан превозно средство с оръжия на \"Хизбула\"",
-        "description": "Израелската армия съобщи, че е нанесла удар по пратка с оръжия на шиитското въоръжено движение \"Хизбула\" в района на Триполи, Северен Ливан, предаде Франс прес. Източник от ливанските служби за сигурност заяви, че е бил ударен автобус. \"Пратката се превозваше с цивилно превозно средство. Това е поредното доказателство, че терористичната организация \"Хизбула\" използва граждански ресурси за осъществяване на терористична дейност\", се посочва в изявл",
-        "date": "2026-12-30T17:11:28+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1275402-izraelskata-armiya-saobshti-che-e-udarila-v-severen-livan-prevozno-sredstvo-s-o",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14132552/7da6726390b94f0cb16f50309245c719--0--f289d2ff63cd48979036fdc241ba1a29.jpg"
-      },
-      {
-        "title": "Russia Ukraine - БТА",
+        "title": "Britain Honors Park - БТА",
         "description": "",
-        "date": "2026-12-30T16:59:39+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmMlNvSmpSQ3g4MlVadVREc1k4allfR200RWZqQ09SS2VSNUR4S3NhZm95YzE4RU4wbkk4RVotOFQtVDRKZERRQnhXc2UzMVNpN2lWcHdPcw?oc=5",
+        "date": "2026-12-30T23:04:29+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RNGtDTHpNVXB4Vmttdm9NQ0JCT0UxNlNFYlpGVUxtSlp2SU4tQmdwdEQ4NnRHd3ZYZXQ1WmpIUDlZTmRNcmI1bTRlQ0Y3SnhQZGZuZjBwTQ?oc=5",
         "source": "БТА",
         "image": null
       },
       {
-        "title": "Israel Violence - БТА",
+        "title": "US Cuba Pennsylvania - БТА",
         "description": "",
-        "date": "2026-12-30T16:59:39+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yTHR2NU8wbFZwUHhBQnducUFuUmtCc1lENjZPYkJkY2RMVWJLQzhOcGVEU05wYm9mMVJvSjdGWHRaOFVqWFNxa0JaYnVtcWp5aGNaNE5yWQ?oc=5",
+        "date": "2026-12-30T23:04:28+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0QURuLS1JcVp5N0dhSlNFVFZuVTdUek5XT3hnVUlsR1VGZE9CbFEzenZ1WjU2Wll3M3RpQWNIazV4Rks2cGxobDl4T2RSWWg5TzZBQmJEQQ?oc=5",
         "source": "БТА",
         "image": null
       },
       {
-        "title": "Postal Service 250 - БТА",
+        "title": "Canada World Junior Hockey - БТА",
         "description": "",
-        "date": "2026-12-30T16:59:38+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hSWMtSXJmd1VKZTdjbUpvLWhfcU9GNnRybnB4VjdlUTJWRmhRdHRNXzZXZGE1SmFHUDk5ZG93TjJIbVVkdGJGVnVrU09VYVNyYzdPTFg1SQ?oc=5",
+        "date": "2026-12-30T22:43:06+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4bFJiOGtDVzBmLU5YS3N6Z0RXaU9nVnlycTZJVThSWll6WmJHNkx6YS1DTlptYk5RUk1ZcUhOa3VVSjVPZThsUFgzRzY5bG8?oc=5",
         "source": "БТА",
         "image": null
       },
       {
-        "title": "Colombia Violence - БТА",
+        "title": "Екстремни горещини взеха 37 жертви в Аржентина по Коледа",
+        "description": "Местните власти в две провинции в Северозападна Аржентина свързаха най-малко 37 смъртни случая с екстремни горещини в самия край на старата година. Температурите на някои места достигнаха до 55 градуса, предаде Франс прес. \"Имаме рекордните 34 починали. Мнозина от тях са били с придружаващи заболявания, които са се обострили от жегата\", заяви пред радио \"Митре\" здравният министър на провинция Жужуй, Хосе Мансур. Той обаче не обвини за горещините ",
+        "date": "2026-12-30T22:33:00+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1275515-ekstremni-goreshtini-vzeha-37-zhertvi-v-arzhentina-po-koleda",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/6898085/2ba1b02e4cc147648603fda994eb10ee--0--bb3bde88521a44cab0d48c4944a018e7.jpg"
+      },
+      {
+        "title": "US Capitol - БТА",
         "description": "",
-        "date": "2026-12-30T16:59:37+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmdGltbWV3dWZIbzBMaTItdmFsSFV5bF81dVoyTno0dFd6eUFWdm1VN0owNFE4ZHBtczhQYll5MTZ5cDRtcW1Va2tWTDNYTzBwZ1FBZm40VQ?oc=5",
+        "date": "2026-12-30T22:04:39+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0ZDJYODdSeXI0YTFkSFpqZTdhNFVDZUp0Nnp5SDJDMGsxWk53QzNPVE4zVVFmNm9RMFk2cFd2b1B4c0YyUGxXQWNGT1cxU2ZWZDU3RjQ4dw?oc=5",
         "source": "БТА",
         "image": null
       },
       {
-        "title": "Israeli violence - БТА",
+        "title": "Скарлет Йохансон се връща в „Джурасик свят 5“, но без режисьора Гарет Едуардс - Artportal.news",
         "description": "",
-        "date": "2026-12-30T16:59:35+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZSk5mMTZzTXU0WTllc1JhVzVTQV84elAyd2NoTFhmam9pMk9oSjd2NkU4WTVfNmJZb0N6Y0JieXpUNUlMMEo0Q2ZQUUg3bWczVW83SlpWMA?oc=5",
+        "date": "2026-12-30T21:53:44+00:00",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcEZCSkU5aGRpT1I3YWJtV1pKR2JjalAwNFBCOVVuMlNZN0FwRDAtbHRLWnByamYyZHBCUHVzd0NuV3pHc0FvdEV4RmYyeDM4SDloZEF2eVJEZU94RHk0LTNMbEtBS0l6eFNLRUcyOUo4WnJ5amROb3pyZWlNd2lKblhxRENVU2NhcG5FOFFYY1NpVm1TcWNXVjlaLTg4cXVCUGprQVJ0X3RCU280b212b0Fn?oc=5",
+        "source": "Artportal.news",
+        "image": null
+      },
+      {
+        "title": "Руското Министерство на отбраната потвърди, че примирието за Нова година е влязло в сила",
+        "description": "Руското Министерство на отбраната съобщи, че договореното с американско посредничество примирие за Нова година е влязло в сила и войските му го спазват, предаде Ройтерс. В публикация в Телеграм, поместена в полунощ московско време, ведомството посочи, че руските сили ще отговорят \"по съответния начин\", ако украинската армия наруши спирането на огъня. \"В съответствие с решението на върховния главнокомандващ на Въоръжените сили на Русия (президентъ",
+        "date": "2026-12-30T21:42:18+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1275511-ruskoto-ministerstvo-na-otbranata-potvardi-che-primirieto-za-nova-godina-e-vlya",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/11801668/dc4425eb2d1546b79c7d5cb5d0dec036--0--5a29321448bc468ba72ae293d12c3569.jpg"
+      },
+      {
+        "title": "Руското Министерство на отбраната потвърди, че примирието за Нова година е влязло в сила - БТА",
+        "description": "",
+        "date": "2026-12-30T21:42:18+00:00",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeXMzdGhYd2V5dzdzcy1oMHpKdEhXZVdlVmllRXpHdl9Kb1Z1YTV3RTdXaUV0cHhOUUF2MkhqdlhDTHE5WkY4U3MxbVVlX3d2WG5KaUhidWtkenRlNmg3b2hYSlU0UkNtazN0dzJqRnB0cnN4djlrYWhmT1RXMTZvYUNHY2F3TjhuRHE3bTU3aHBKR1ItbTNYWlJwbTVhUGxvLThDN0FUYnJVR2w1MVh2NkVGYjA0UThYdlREeQ?oc=5",
         "source": "БТА",
         "image": null
       },
       {
-        "title": "Дванадесет души са убити при саудитски въздушен удар в Йемен; хусите атакуваха четири обекта в Саудитска Арабия",
-        "description": "Йеменските бунтовници хуси заяви днес, че са извършили четири военни операции срещу обекти в Саудитска Арабия, сред които електроцентрала в Рияд, пристанището Джеда, икономическото пристанище Джазан и международното летище в Абха, предаде Ройтерс. Засега Саудитска Арабия не е потвърдила изявлението на хусите. По-рано говорител на контролираното от хусите здравно министерство съобщи, че дванадесет души са били убити при саудитски въздушен удар по ",
-        "date": "2026-12-30T16:48:00+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1275440-dvanadeset-dushi-sa-ubiti-pri-sauditski-vazdushen-udar-v-yemen-husite-atakuvaha",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/13853354/8e8785b7e9f1417a91e33210401f9fbf--0--fce791f4b922417f9e94882313dca11a.jpg"
-      },
-      {
-        "title": "Четирима души бяха ранени при експлозия в сграда в Киев, предполага се, че причината е пожар, възникнал от акумулатор",
-        "description": "Експлозия разтърси офис сграда в украинската столица, при което бяха ранени четирима души, предаде Франс прес. Според органите на реда вероятната причина е пожар, възникнал от акумулатор. „По първоначална информация от правоохранителните органи, в складово помещение в сутерена на шестетажната сграда се е запалил акумулатор, което е довело до експлозията“, посочват от полицията в Телеграм. Четиримата пострадали са настанени в болница, допълват отт",
-        "date": "2026-12-30T16:40:14+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1275442-chetirima-dushi-byaha-raneni-pri-eksploziya-v-sgrada-v-kiev-predpolaga-se-che-",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14262291/55571c63ba8f492e87d1ffed7871d3ab--0--ad9980ccfa8f4f989a96ee9148ca3691.jpg"
-      },
-      {
-        "title": "Русия ще изпрати до 4000 допълнителни войници в Калининград, заяви генерал от НАТО",
-        "description": "Русия ще изпрати още 4000 войници в своя ексклав Калининград, заяви литовският генерал Ремегиюс Балтренас, генерален директор на Международния военен щаб на НАТО, пред литовския електронен вестник \"15 мин\" (15min). \"Става въпрос за 3000 до 4000 войници, които ще се присъединят към разположените там в момента под 10 000 военнослужещи\", уточни Балтренас, цитиран от Франс прес. Числеността на руските военни в този район, намиращ се на Балтийско море",
-        "date": "2026-12-30T16:15:00+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1275379-rusiya-shte-izprati-do-4000-dopalnitelni-voynitsi-v-kaliningrad-zayavi-general-",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/401513/3d83ff50cafa4b62ae0fe21f8970cb3f-3d83ff50cafa4b62ae0fe21f8970cb3f-3dc2e8d2a0fa4795b1eda6685283dc3b-a94c7.jpg"
-      },
-      {
-        "title": "Кремъл съобщи, че разговорът между Путин и Тръмп е бил иницииран от руската страна; работи се по нов кръг мирни преговори с Украйна",
-        "description": "Специалните пратеници на Белия дом Стив Уиткоф и Джаред Къшнър ще работят по организирането на нов кръг мирни преговори между Русия и Украйна в Абу Даби още през януари, заяви съветникът по външнополитическите въпроси на Кремъл Юрий Ушаков, цитиран от Ройтерс. Агенцията отбелязва, че това изказване е направено след разговора между президента на САЩ Доналд Тръмп и руския му колега Владимир Путин, в който двамата обсъдиха размяната на военнопленниц",
-        "date": "2026-12-30T16:03:00+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1275408-kremal-saobshti-che-razgovorat-mezhdu-putin-i-tramp-e-bil-initsiiran-ot-ruskata",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/13858956/be8eeeff9bae4f078197f17f6bf23b5c--0--bed23c1475f34ff4aea0b16fa8d1e53d.jpg"
-      },
-      {
-        "title": "Meta AI Chief Apology - БТА",
+        "title": "Между небето и морето: Обявиха цвета на 2027 година - nova.bg",
         "description": "",
-        "date": "2026-12-30T15:59:34+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XMkY2YTVaUUJJeW5jRkRRbGpBTm9FYS0tMEdPSzhjRGxkdi1qYnhTanBFQjFnMEFVQlJLVGpSZG9Xcnc2SHRsbjYybzV2ajRxeVYxNkVrbw?oc=5",
+        "date": "2026-12-30T21:30:15+00:00",
+        "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxPcmQxU3RoRGx3NTdmQVhSZkJyTHdwMENhMFBVLWRHSmhBcURfUEEyNGxMd3EzamFyR3I0bFFnQWdNV3pGdEZPTnlSLTJpV0NOSUZXMDA2bUZvczVHNm5xOUNyS1c2ekViN3RYeHZSZ2JXTmFMTWFKLWh5bnJJT041R3ZvSHEzVHJXUjJFUFBOZ3VlY25xekU3cmh6Y1FNRGk4WFhlZGlFbGhmRW5FUmVZd3R4UXpGbl9nOGFtRWtnbW85UlhkR2dZZ1lpc1Utdmp2dWhZR3ZKTDBZdzJ5VDBkZVdtU3hQZHBfUjhRNnJRQWdPU004QVEzbXlWZ0FMM2trMUhUWjRySDlYOV94V2t6RGJFT2NmQnNnLVJYTXhCVEJQb0VTR1VMc1VTS1o0OWo4NlFiYTdLT0ZBYnc3NjZnUXFrX2tEdEpTZWt0SGNvRzRRLVlWZ3A4UEx3ZlY2M1d6ZzZGZTdXSUJEWE9zd1NpOGl4dk9vTUFxSHJaRFJnOGxMQmVrSXVyaXJaXzNEWWl3SXpuejdOR0M?oc=5",
+        "source": "nova.bg",
+        "image": null
+      },
+      {
+        "title": "Новогодишното спиране на огъня между Русия и Украйна влезе в сила",
+        "description": "Договореното с посредничеството на САЩ 48-часово примирие за Нова година между Русия и Украйна влезе в сила тази вечер в 21:01 ч. по Гринуич, съобщиха агенциите. Срокът му според по-ранни изявления на руската и украинската армия е до 1 януари. То важи \"за всички видове оръжия и обхваща цялата територия на Украйна и водите на Черно море\", заяви украинският генерален щаб.",
+        "date": "2026-12-30T21:24:48+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1275510-novogodishnoto-spirane-na-oganya-mezhdu-rusiya-i-ukrayna-vleze-v-sila",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14215857/684528f8baa14275a7c1664b97f56360--0--9a678d47517b41a2abb1e01cd61f9e30.jpg"
+      },
+      {
+        "title": "Новогодишното спиране на огъня между Русия и Украйна влезе в сила - БТА",
+        "description": "",
+        "date": "2026-12-30T21:24:48+00:00",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSElOcTFxNS01UFJuOUg1N3dNLUF0RUVYOE5xa1V2dFUyQW5Ud1F1RGhmenk1RFlrdW1CZmRsYVMwczVQVk5ZSmk3QWYzeU8zNVJINGhxYnh0NTBPTnRvMDAyNHZDQ2RVamt4TWJaNF9oWEUyeXp4SUk4clF0a3RGQzBkU0RpZU1fM3JrZWtoMVFJY0ROdmtnaUx4TGdUV2V0UUJWUjd2YlZGcUlORnU4?oc=5",
         "source": "БТА",
         "image": null
       },
       {
-        "title": "Lebanon Israel Hezbollah - БТА",
+        "title": "Второто 48-часово примирие между Русия и Украйна влезе в сила",
+        "description": "Русия и Украйна започнаха двудневно новогодишно спиране на огъня след размяна на ожесточени удари и военнопленници, съобщиха агенциите. Примирието влезе в сила в 21:01 ч. по Гринуич в сряда и ще продължи до 21:01 ч. по Гринуич в петък, заяви руското Министерство на отбраната. Украинският генерален щаб посочи малко преди началото на спирането на огъня, че силите му ще го спазват стриктно, и добави, че то важи за всички видове въоръжение и обхваща ",
+        "date": "2026-12-30T21:24:00+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1275516-vtoroto-48-chasovo-primirie-mezhdu-rusiya-i-ukrayna-vleze-v-sila",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/7601161/c8aeeaf3838147199c58d8245290adfa--1--54c7a87a9d9f4ecf83519ea8e6992c59.jpg"
+      },
+      {
+        "title": "Uganda Crude Oil - БТА",
         "description": "",
-        "date": "2026-12-30T15:59:26+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XRUgwY1c2TXc3bURjNUI5MDRWNnV3YWNsaWRaUWhmUUlWMlhfZ21MZWQ0Z1lHZF8wcWtzVXhSaXdMcFcteGFXdDJsQk1yei1JaHlRLWtJRQ?oc=5",
+        "date": "2026-12-30T21:06:51+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nekY4NmJ2YURmZFZGanp1YkNJSWRXREF2eE1HSlhSamFwVzhYcjUtYVlRYzF6NlhnZEkwZ3pkZm4yWlNxNm1DUzlKeE9TeHUweWVicGNBUQ?oc=5",
         "source": "БТА",
         "image": null
       },
       {
-        "title": "Дванадесет души са убити при саудитски въздушен удар в Йемен, съобщи контролирано от хусите министерство",
-        "description": "Дванадесет души са убити при саудитски въздушен удар по автомобил в йеменската провинция Ал Дали днес, съобщи говорител на контролиранoто от хусите здравно министерство, предаде Ройтерс. Засега няма коментар от страна на Саудитска Арабия. Сблъсъците между Саудитска Арабия и подкрепяните от Иран хуси се засилиха, след като през септември бунтовническото движение превзе стратегически райони по крайбрежието на Червено море и напредна към протока Баб",
-        "date": "2026-12-30T15:42:00+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1275392-dvanadeset-dushi-sa-ubiti-pri-sauditski-vazdushen-udar-v-yemen-saobshti-kontrol",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14247458/31eaad0738d14729a4b74995e1c2595e--0--644546e0922c4245a32ce2106cc35c8f.jpg"
-      },
-      {
-        "title": "АКП: Камбоджа призова за сдържаност и диалог във връзка с ударите на САЩ срещу Куба",
-        "description": "Камбоджа изрази сериозна загриженост относно ударите, нанесени от САЩ срещу Куба, като призова всички страни към сдържаност, пълно зачитане на националния суверенитет и разрешаване на ситуацията чрез дипломация и диалог, предаде камбоджанската новинарска агенция АКП. Тази позиция беше изразена от говорителя на Министерството на външните работи и международното сътрудничество в отговор на въпрос по време на брифинг относно действията на САЩ срещу ",
-        "date": "2026-12-30T15:35:00+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1275381-akp-kambodzha-prizova-za-sdarzhanost-i-dialog-vav-vrazka-s-udarite-na-sasht-sre",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/303966/Cambogia-flag.jpg"
-      },
-      {
-        "title": "Инфлацията в Испания през декември се забави до 3,5% - 3e News",
+        "title": "Photos of the Day Photo Gallery - БТА",
         "description": "",
-        "date": "2026-12-30T15:21:06+00:00",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORW1oN2tINFA0ZTlEelJxb2tyTDdhN2dwdUI1N1lOYjgxRTA5dldUMmhmaVM4WWk1dWktcmJTNV93TjNlazhpUXAwamRFR2FfdXRBOXRETEtZX25qWXM3V2Q3OC1QYU8yM25Pa1hRSE1iU3U5TXRNSmI5Nk1wVy1qZHRBaUh4LWU1bDhGSnBxUkp0dzQ?oc=5",
-        "source": "3e News",
+        "date": "2026-12-30T21:01:58+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16OW9mWVRNRlNjWS1FMnV2Sll3REotNmlnc3NBY2hkVEEtNXE0ZTZDOTQ2emNfeVRzUzAwaUVMSWtUb1JuNE5oSkZBZXlCb292TjFTX0NUSQ?oc=5",
+        "source": "БТА",
         "image": null
       },
       {
-        "title": "Украйна и Русия се споразумяха да разменят по още 500 военнопленници в началото на януари, съобщи Киев",
-        "description": "Украйна и Русия се споразумяха да си разменят по още 500 военнопленници в началото на януари, заяви ръководителят на украинската преговорна делегация Давид Арахамия, докато представители на Киев и Москва наблюдаваха днешния етап от размяната, организирана с посредничеството на САЩ, предаде Франс прес. \"По време на днешната размяна беше постигнато окончателно споразумение за третия етап от най-голямата размяна на военнопленници - още по 500 души о",
-        "date": "2026-12-30T15:20:00+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1275386-ukrayna-i-rusiya-se-sporazumyaha-da-razmenyat-po-oshte-500-voennoplennitsi-v-nac",
+        "title": "APTOPIX India Kashmir Weather - БТА",
+        "description": "",
+        "date": "2026-12-30T21:01:58+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFYlFZSFNkNHQ5VndVekV1TDJWc1FPYnNWQWVrbWYydFcwZFJRVUZlbXVZUE1UV2JsY0pvRXBHNnpMUDI5UGFzSFd4VVlBOUdNUEljSldCZw?oc=5",
         "source": "БТА",
-        "image": "https://www.bta.bg/upload/14078416/c1b333fbde7143ca935df462bfeae4e9--1--0475c3de9a224d59967f6f7b3e8a74b7.jpg"
+        "image": null
+      },
+      {
+        "title": "Paraguay Floods - БТА",
+        "description": "",
+        "date": "2026-12-30T21:01:58+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WSnVSQUFkVjdUdlBiTXplUTZ4cGh1a2Yzdk5lTjB2WVRfVGFYa01Cay1VWm5YTkZpa1ZEMVoxblItTmRpWU9GTERidjVCaV8yREN1N0tlcw?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "\"Хизбула\" и ливанската армия отричат да е имало оръжия в автобус, поразен от Израел",
+        "description": "Ливанската групировка \"Хизбула\" отрече в автобус, поразен днес при израелски удар в Северен Ливан, да е имало нейни оръжия. Ливанската армия от своя страна съобщи, че при първоначалния оглед на превозното средство не са били открити никакви оръжия, предаде Франс прес. В свое изявление подкрепяното от Иран движение осъди \"фалшивите и необосновани твърдения на врага, че автобусът е превозвал оръжия, принадлежащи на \"Хизбула\". Междувременно ливанска",
+        "date": "2026-12-30T20:42:16+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1275502--hizbula-i-livanskata-armiya-otrichat-da-e-imalo-orazhiya-v-avtobus-porazen-ot",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14262284/743a01d8baf04ce88ac58909fcce42a6--0--f50aec89e0dd44e081852c0995d110b2.jpg"
+      },
+      {
+        "title": "По-голямата част от Киев остава без ток след руски въздушни удари, съобщи енергиен оператор",
+        "description": "Руски въздушни удари оставиха по-голямата част от Киев без ток, часове преди да влезе в сила двудневното празнично примирие, предаде Ройтерс, позовавайки се на официални представители. В съобщение на най-големият частен енергиен оператор в Украйна ДТЕК, разпространено и от военната администрация на украинската столица, се посочва, че седем от 10-те района на Киев са без ток. \"В Киев и Киевска област се наблюдават мащабни прекъсвания на електросна",
+        "date": "2026-12-30T20:39:38+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1275503-po-golyamata-chast-ot-kiev-ostava-bez-tok-sled-ruski-vazdushni-udari-saobshti-e",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/3776781/4826ae2bdd0c4231aed4904ac36059e9--1--902074f97cbd48e0b5716b55da14f53d.jpg"
+      },
+      {
+        "title": "Украинският президент осъди руските атаки срещу енергийната мрежа в навечерието на примирието",
+        "description": "Украинският президент Володимир Зеленски осъди руските нападения срещу енергийната инфраструктура на страната му, малко преди да влезе в сила двудневното спиране на огъня за Нова година, предаде ДПА. Зеленски отхвърли схващането, че руският му колега Владимир Путин иска край на войната, и изтъкна като пример поредните спирания на тока в Украйна след руски удари по електропреносната мрежа. \"Колко много Путин желае край на войната, личи най-добре о",
+        "date": "2026-12-30T20:39:00+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1275504-ukrainskiyat-prezident-osadi-ruskite-ataki-sreshtu-energiynata-mrezha-v-navecher",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14252974/655a8052042e4ccd9a1369f2b2b345fe--0--a4057dab2e154b88b62e88783eda42e9.jpg"
+      },
+      {
+        "title": "Президентът на Израел осъди \"отвратителните атаки\" срещу арабското малцинство",
+        "description": "Президентът на Израел Ицхак Херцог осъди днес зачестилите в последните седмици атаки срещу представители на арабското малцинство в страната и призова властите за \"нулева толерантност\" към насилието, предаде Франс прес. Израелските араби, които съставляват около 20% от населението на страната и мнозинството от които се самоопределят като израелски палестинци, от години са жертва на тежка дискриминация, сочат данни на редица неправителствени органи",
+        "date": "2026-12-30T20:19:38+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1275493-prezidentat-na-izrael-osadi-otvratitelnite-ataki-sreshtu-arabskoto-maltsinstvo",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14262336/40b4acae7f314a7bad4a26349064e844--0--4a58cd116e4242f283505c059cdd4deb.jpg"
+      },
+      {
+        "title": "Egypt New Year - БТА",
+        "description": "",
+        "date": "2026-12-30T19:59:04+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFWnZzczlKbGtPbVVGbEhkUjVYemxtVnQ2ZE45em9ZdFJ6NnFuTmFMT2JSWVZxYmQtV2tPaTFMZGJBZ0MtYzEzSk1hbEpmMUhfcjJ4ZWFMTQ?oc=5",
+        "source": "БТА",
+        "image": null
       }
     ],
     "Наука": [
+      {
+        "title": "Заниманието с наука е най-смисленото, което може да предложим на младите хора, каза Любов Костова, организатор на Варненския фестивал на науката - БТА",
+        "description": "",
+        "date": "2026-12-30T18:09:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2ZtdjFqQmE2X2tpLWJpWEQ5dHBOSU1vdWNtWS1naUdpSTdfZm13dzhEdnZZTjliNUZfUFVRWExwNFdFQXowMGM5MldWRk1CV2hFeFl5dWNvWFp0TFJDY0NMb1BsNWtpOXpxQ01rWU5kdjJBaVNCR05kODMxNDVjXzNQT2FBcW1Z?oc=5",
+        "source": "БТА",
+        "image": null
+      },
       {
         "title": "От Бов до световната наука: д-р Ася Асенова разкрива тайните на майчината кърма (Своге, Новини) - Balkanec.bg",
         "description": "",
@@ -503,11 +511,11 @@
         "image": null
       },
       {
-        "title": "Заниманието с наука е най-смисленото, което може да предложим на младите хора, каза Любов Костова, организатор на Варненския фестивал на науката - БТА",
+        "title": "СЪБИТИЯТА НА 2026: Изкуственият интелект е все по-автономен и изисква нови правила - БНТ Новини",
         "description": "",
-        "date": "2026-12-29T18:50:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2ZtdjFqQmE2X2tpLWJpWEQ5dHBOSU1vdWNtWS1naUdpSTdfZm13dzhEdnZZTjliNUZfUFVRWExwNFdFQXowMGM5MldWRk1CV2hFeFl5dWNvWFp0TFJDY0NMb1BsNWtpOXpxQ01rWU5kdjJBaVNCR05kODMxNDVjXzNQT2FBcW1Z?oc=5",
-        "source": "БТА",
+        "date": "2026-12-29T18:49:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMlFqaldpdUVrdnNuazdLUDZhcEZwVS0wQTltbjVvS0tuNTYyeDNNU2xHVjdDT0xfRkZqdzBqdWFnZkQtdm1Qd2xBS3lweVM3OGNBdlcwRjN1LXpZZlJRMElTcmdXTTFvbWkxTnZ5WTU3aFpPQmdFMzZ1ZGVhUHBHaVBUTHlRdWxSR3ZBYU9wSTlTMHhQdWNocGNBdW1LeTFsdENEbXRnbFhFNkVZeUNKQWdvZ3dqY04yUF9WLXdOdnYxUQ?oc=5",
+        "source": "БНТ Новини",
         "image": null
       },
       {
@@ -516,14 +524,6 @@
         "date": "2026-12-29T17:07:00+00:00",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ3VKdW9hcE1YWjg0QUxoM3NsdHNBQVZsc1p3UWdscE1lckRYekZOWjd4Uzk0VUxKcXMwWkVEcV9EVUVua0RvVk1GRTNpaEhMSjMySGZjNTRIRWVMNkl4VVFaRUtfV0RtRmJ0enhkUEtFZjJYTTFKWkxpTHBrRmRBR0VNbFBMWk02MGFyc1dyQUtNdmtQS0xRbkhuSER4dHdEYWNYQUhUcG9WTDNPYW5teFJOUQ?oc=5",
         "source": "БГНЕС",
-        "image": null
-      },
-      {
-        "title": "Сто години сър Дейвид Атънбъро: На български език вече четем най-новата му книга – „Океанът: Последното диво място на Земята“ - MediaBricks",
-        "description": "",
-        "date": "2026-12-29T13:28:10+00:00",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSms1WUxxX0xBQktkTVVmdkltYWZxSWdkVFIzSnJIdnZid2llUURUb29namtxTWxCS2pTSnp1MGtLRkUzTlk4eEI5eXVrRFowMVpRQUcxa2JTMW8ta0Q5SjBFcGlFVFlFbW9lQTRXWjBpSHNGZEYzVGRab2psc01fS1p0ekVyc2Z4Rmg0THJybEpMTUVJX0swLVJnOG5lMERaNmszaG95dWN3NE1HMkJfMnYtYUFpY0VnM1oweS1HazR3SmpWLXJULXlWZWxKa1lKT3pGSjlOb3FVZUR1NkZzTg?oc=5",
-        "source": "MediaBricks",
         "image": null
       },
       {
@@ -540,14 +540,6 @@
         "date": "2026-12-29T12:22:30+00:00",
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObm9nZy1TU2l0QnozRjJCYUJBZ1RyMHhMS3lVdXU2V2M5OXh6UDU1UDFteW5ZTXYzOFhNWVRBMDA2U0k5SHhyOS1RbTdrcFF1ZDFpQ0VDbk5fbVk4ZmFtZzltOHU1YURSZDhOS0RxNzZncE1KekZ6bXBLOGJQd1Y2LTFmR1JEVGRSdkg4X1Q3cm4yZ28xcEpSV1k0aTlmM0hJcmo5eHppTDh6ajdYcy12NEp3?oc=5",
         "source": "БНР Новини",
-        "image": null
-      },
-      {
-        "title": "От Нова Зеландия до България: Къде ще се проведат най-престижните олимпиади по науки през 2027 година? - MediaBricks",
-        "description": "",
-        "date": "2026-12-29T11:25:39+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTG5yRENYWlR5RkFzWTVZLVVfVjE2aFJ5TzM1RnB2QjFTaE1GdWVKNVVHMF9GMjR5aHRpU0RLbU40MmFzOHdXeTZybXR1U3RnTE5ZdEVZVUd6T3Z3UDQ3UklVb2NhZVNmTno3bDA2bWRtTjdoZXh1eElwdV9ldXkwc0F0NjRkMUdYRDRDR2RBSnp3OHVtYkZMV2Rzb2c5bmY5c2htSW8wRTJHeVBMM2dkaFVnalJDTWJ3bFRVR29kaXBqSlYwTk5FLQ?oc=5",
-        "source": "MediaBricks",
         "image": null
       },
       {
@@ -611,9 +603,17 @@
       {
         "title": "Заплатите на учителите в училищата и в детските градини ще се увеличат със 7,5 процента от 1 януари 2027 година - Утро Русе",
         "description": "",
-        "date": "2026-12-30T15:48:17+00:00",
+        "date": "2026-12-30T17:25:47+00:00",
         "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kZnVIZUhfVVlpc2c1RU5RcjRyYTB6WU02YXVLQWdaV1ZOenRBUDZuLWROU3JEOW5TeE5pR18wWjlJaDJiVUdqYmhabmRJZ9IBSEFVX3lxTFB6VzlUbTRWQXVlSEp1eF9TRC1HLTJvZjUxWXRYUGpIUDdGUGxMMnVBRXFuWGRVR1ZUZUtKbUtocFR3R3Zra0FfaQ?oc=5",
         "source": "Утро Русе",
+        "image": null
+      },
+      {
+        "title": "Най-трудно се влиза в медицина, най-лесно - в материалознание - Новини СЕГА",
+        "description": "",
+        "date": "2026-12-30T15:29:39+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkxDZl9ZZmFTVHgteVNRejVlNGlLdTdIODFuRnBVMXVYUTRlOHpPdk1NSW9ieWtMWEdRSWt0RVFEdjE5UlRyMEhTcjFxMGdzTzNUTy1pMXU0TE8zczJfdHdfbGhRYjZ2R3dRZExFS1VXQVpMNEx3YW41LXYyT29VNW5IY0xHSUc4NWxIU3RwUFRPUjg0b3hsLXQtOHlUMG1pOUE?oc=5",
+        "source": "Новини СЕГА",
         "image": null
       },
       {
@@ -735,25 +735,17 @@
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbDlHR2FrbjdCZkppd0d3R01rbWhGZmdTalpmV3Y0em5OWGdWX3NCMlFGTTFDYm4wbTFsaVowWnJMOXNvNG9idVpWN2NpdUdvYlRJOWxaZkJ4S2hBb2NtSllPZ2wyc2FIcVJxMXZhTVJDaFd0OE9FZEhFMzBnVlZXcURURUVzZGJFc3g4OXNLalFuYmlHWk5HWldfTjFEbXFqOUtMV3VLcmE0UXVyWHdiVA?oc=5",
         "source": "БНР Новини",
         "image": null
-      },
-      {
-        "title": "В Стара Загора ще се проведе кръглата маса на тема „Образование за промяната – какви умения ще бъдат необходими в регионите на бъдещето?“ - БТА",
-        "description": "",
-        "date": "2026-12-27T17:02:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVnBmR281ZE9VOFRGNkxWZTBhNS1CbHU4MFROT2tvZ0lhQ0Qtc2UybldIeDB4R2NXVDNZcERlNkpyOXRCT2xnVll3T0k3eE9CZXB3U1AtbllFaWdLOW9jazZ4RV9HRTBVbHN5eUFOOGcxMVB3Zk5uWmFrNmo1cV9JVTZCVUNJeFBXSHN2WEhCdEJNeUhyd2gzVU1lT3A2ZXAtTG02dUhHdDl1V0J3OTZLWmc3VUk?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Австрийските студенти протестират срещу планираните бюджетни съкращения за висше образование - БТА",
-        "description": "",
-        "date": "2026-12-26T18:44:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmxTVlZDVnFYT1JSblRzZEVLVmtPbWp4ZHFjX3YzMWFvYzhreXR5a0JFejZ3RUtqb25XYVBhSm5iMXlReWJLWGJhNVduQjlPOHpQUUtZWmxJdUF4dWNjTldZbXVXdmE5SDlxbmZueElKaDFTRzJnWjBZRHhrUFVIQW80Y3dBZGo4MDdScmVXU3EwRHNzUzY4cElMeEUxZjVyMXNXbVNNcmYzT0JpVVJfeTNMcVNpdw?oc=5",
-        "source": "БТА",
-        "image": null
       }
     ],
     "Технологии": [
+      {
+        "title": "Как AI променя изискванията към служителите? - Investor.bg",
+        "description": "",
+        "date": "2026-12-30T19:23:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQVBSR2NwZDBaSHBGYm4ya3dzMGxXeHEtS0R0UFU5eFBsdHZUa2JRT1h3ZkpSQmhvazh0NDVJdzREUjRfcWdWSkktSDRHNmFyZmcwZjJiRnY5VHlwY1c2d0xyaTlzaWMzV1pva1ZERXpobG5sdlhsTkt2c0x0MkllR01kencwZWdoNUpqcHBobktrUy12anVVaU9sa2syYmM?oc=5",
+        "source": "Investor.bg",
+        "image": null
+      },
       {
         "title": "Тайван произвежда над 90% от най-модерните чипове. Може ли това да предизвика война? - Digital.bg",
         "description": "",
@@ -781,7 +773,7 @@
       {
         "title": "Интегрираната растителна защита трябва да е водещ подход в земеделското производство - Български Фермер",
         "description": "",
-        "date": "2026-12-30T14:13:37+00:00",
+        "date": "2026-12-30T14:12:19+00:00",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mVWQ5YU8wRUFpNVkzMDViTV9EMWFNS2pib2VKRWlQTkdodmxZejBaZUNvNlJzNmFQWmlSbWlMNzBvNWpvSmpObkhELUs0Y294OEE?oc=5",
         "source": "Български Фермер",
         "image": null
@@ -819,11 +811,27 @@
         "image": null
       },
       {
+        "title": "SpaceX планира да изгради интернет мрежа около Луната - Artportal.news",
+        "description": "",
+        "date": "2026-12-30T09:33:19+00:00",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYUwtaHdhMmpCX1N6My0zaUlqdURjSTRrTHlfUlB5TWcxdUdpcHJROTcwLVhTT3d1eXM3WUctZEJTZWJfLW9tMW96ZnFQU2dyV2doX1ZDZktHVUhFTV9KV21HTlZlTi1KQ1QyUnJkY2QySG02U05wQmItem4zVEZwdzB4MFRwWWQtNDc4VG5qbzJrUQ?oc=5",
+        "source": "Artportal.news",
+        "image": null
+      },
+      {
         "title": "Alphabet: Хакер е откраднал код от AI моделите Gemini при киберпробив - Технологии - manager.bg",
         "description": "",
         "date": "2026-12-30T09:05:14+00:00",
         "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQlNmSlRpVUhHdjlYRlF1cVFFcjVNTzlBb1lBTWVDNUxsbXFhS2ZBTVpucmM1b0xOdko5emZBNmhBSWxKaEhOazNfUjdLam0yc0tRSXRpNFZKcFYwaDg4dW1HQ1JPazBkNlQzTWJPWTRPNXJ4S0pPX2dVdzlUbV80bFRiWnhoZEdHMDZOczltZ3VPcXkyd3liM2k0SVFydGpyVTRKUS1QeHNQb2F6akpIYzlDcUhQVTlieTRYdFlFMXExN2V6ZkV4a1pRN29nbkVmOEw3NzFuU0RWem41ZGtZWFhn?oc=5",
         "source": "manager.bg",
+        "image": null
+      },
+      {
+        "title": "Истинско видео или AI? Как да не се хванем на въдицата - Webcafe.bg",
+        "description": "",
+        "date": "2026-12-30T08:00:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ3Q3ZC1BYWxUUzhrUXNoREhWUmpMelZMa2k2OGJhR0w1RUFkd0lZQmFXZ296dHZEWW5sSWJScUNYVTA2R3BfbDV4M0V4aEd0dDA2ZkRvWjEyZk1SLTlRNUJmSDh6TFJnYmNQQWJXRjN5NEdUT3VLNFdrRVRhWHFJaVVPblFFQnhvNEhIN1lB?oc=5",
+        "source": "Webcafe.bg",
         "image": null
       },
       {
@@ -840,14 +848,6 @@
         "date": "2026-12-30T06:00:00+00:00",
         "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYkVCWTBBQU40ZERkbUVQeUJXbTBHb1Mwem1jdThIYnhhdi1mb0ZrS1BhcU1EenpQYks2VS04SVJaRDJINlRFNnBSem5JMnhobVI4TWJzTE9FY21vWEFaVHdsbUdHdWcwc1N5WVZzX2R0NmtwcUtqQ202bkJ1YlpVbkxickhyeENnbmJKdmRHTmYzazk3OVJpaS1YWWJVVmM5VU9sV3JHa0pqTlh5cGJuckJsY09USm03dnBRT0hadGpRWDVXTnJ3Tk1sQUg0Nl93OUpqeFFuTllPQQ?oc=5",
         "source": "Mediapool.bg",
-        "image": null
-      },
-      {
-        "title": "Асен Доцински от INSAIT е приет в програмата Anthropic Fellows сред 1,6% от кандидатите - Artportal.news",
-        "description": "",
-        "date": "2026-12-30T03:08:16+00:00",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVklVUG00VXFfakZTYVdJQUVydzA4TEVJTkpKMmJ1Mm5uT2R2eUFQTVZVaW5XdHVnQjgzWml3RlRCM3NXVWgwSVVuTkZuWFc2V1g3dURnM0N2VDNPTWtGdFpBUGJNdUp1cnFFRmxzMzc3NjYtNE14RkhBTVhZMkktM09idVEzYkdyMF9Jc2pjbmd5Mzd3MmtNZENLYmM5c2dNcVkxLU1kclpTTWp0b0lJUVJhZDM2OFYyY3gzblNR?oc=5",
-        "source": "Artportal.news",
         "image": null
       },
       {
@@ -872,14 +872,6 @@
         "date": "2026-12-29T19:50:00+00:00",
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hSDI0enZDZXVvam41LS1IZ21pR1V0R0wtaWtXVWJWTE1hQ1ladkRSazh1Vk5DMmNHWTJwUnZoU2hiV051cThoRVpvYWxYazM5VVVwSURsR3VhMUMyS3c?oc=5",
         "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Китайските автомобили набират популярност в България: AutoChina с ново представяне в София - bTV Media Group",
-        "description": "",
-        "date": "2026-12-29T16:00:53+00:00",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMVB1Zmd1NjJUVGVzTFpFaFIzM3RvRFVlNnhmZkYwSGRUMVVLVzVXbVBUanVlUDNLOElLeFo3My1MbDhHUXpaZGg0cmdlZ0E5VXBja3pfNVl2SjR4R2lHRGtDWllIaU11b0p0ZnRCNjcxTFJoZGpKSnE0eWUwZXB0NHl1akhtUi1zamRKMG1OYUw2eWQ1WUZSSUNxVTRjTUpaMmhxUUNoaHJZdkw5clN6blNNOXMxTzIxYlQ3Q3B1bi10elROSDVQNTBKZ2c1Zk5MU2JkeHBMYkQ?oc=5",
-        "source": "bTV Media Group",
         "image": null
       },
       {
@@ -945,14 +937,6 @@
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUEpLUFpkMTVCT0dfWjBPZzRqQ0tseEQ5OGNXR21qUmp3UXZsMEJWUWpUUlVudGowMkNvd0UxY0hrRGlUQTh1dXhhT2JMUmpKSEYydk95RXJDN1RlWTY3NGltX1pvUV9ZdzBJVnFYWHR6dVZHRFhzV01oYzUwa2U4amhKZ0FpNmJDa3NpYUZsT2VnZ2p2NWNpcW5OX3ByNGJ5d1lGdlFn?oc=5",
         "source": "Economic.bg",
         "image": null
-      },
-      {
-        "title": "Кипър обяви три програми за технологични иновации за 4 млн. евро - БНР Новини",
-        "description": "",
-        "date": "2026-12-29T08:00:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWFIbVlfN29Jbjk0Q3JNdzJDRC1pRkEzblNEaFQ3TkduM1MwdTZzTzNfM2twVEd5UkYwMlNoRFJXWXBwNjRtSTJoOUhkVDdTeUo2NGJRZEJHVWM4cEp1MWNDVTZNSE9rbEt0aFZPVkk2V2NZOUlZNVc2ZnBSWVBJcHhWdE1jcTBrYnpWSWY4WklaaWZyQmhjeTh3QmQ4OFpzTHJ3cHMtd3cwa0trZkE?oc=5",
-        "source": "БНР Новини",
-        "image": null
       }
     ]
   },
@@ -969,12 +953,12 @@
     },
     "Наука": {
       "fresh": true,
-      "count": 24,
+      "count": 23,
       "feeds": 1
     },
     "Образование": {
       "fresh": true,
-      "count": 19,
+      "count": 18,
       "feeds": 1
     },
     "Технологии": {
