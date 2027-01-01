@@ -1,7 +1,119 @@
 {
-  "generatedAt": "2027-01-01T18:13:06.094928+00:00",
+  "generatedAt": "2027-01-01T23:40:55.931604+00:00",
   "categories": {
     "България": [
+      {
+        "title": "\"Аксиос\": Израел е направил опит да убие върховния лидер на Иран Моджтаба Хаменей",
+        "description": "Това е вторият опит за ликвидиране на върховен ирански лидер за по-малко от година, след като баща му Али Хаменей бе убит в началото на войната",
+        "date": "2027-01-01T23:26:09+00:00",
+        "link": "https://dnes.dir.bg/svyat/aksios-izrael-e-napravil-opit-da-ubie-varhovniya-lider-na-iran-modzhtaba-hameney",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/04/10/2971907/384x216.jpg?_=1775803844"
+      },
+      {
+        "title": "САЩ и Израел подновиха мащабните удари срещу Иран",
+        "description": "Американският президент е взел решението въпреки опитите на част от съветниците му да го разубедят",
+        "date": "2027-01-01T23:24:10+00:00",
+        "link": "https://dnes.dir.bg/svyat/sasht-i-izrael-podnoviha-mashtabnite-udari-sreshtu-iran",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2027/01/02/3062201/384x216.jpg?_=1798849178"
+      },
+      {
+        "title": "Четвърта жертва на катастрофата в Свети Влас",
+        "description": "Пострадалият младеж, който бе настанен с политравма в УМБАЛ-Бургас, е издъхнал в реанимация",
+        "date": "2027-01-01T21:51:58+00:00",
+        "link": "https://dnes.dir.bg/intsidenti/chetvarta-zhertva-na-katastrofata-v-sveti-vlas",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2027/01/01/3062109/384x216.jpg?_=1798845768"
+      },
+      {
+        "title": "Великобритания изтегли дипломатите си от Иран",
+        "description": "Причината за временната мярка е сигурността им, съобщиха от външното министерство на Острова",
+        "date": "2027-01-01T21:00:11+00:00",
+        "link": "https://dnes.dir.bg/svyat/velikobritaniya-iztegli-diplomatite-si-ot-iran",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2027/01/01/3062196/384x216.jpg?_=1798840447"
+      },
+      {
+        "title": "Сакскобургготски: Фактът, че сме в ЕС, не е даденост. Постигнали сме го с адски усилия",
+        "description": "Бившият премиер пожела преди всичко да сме българофили и заяви, че Съюзът е без алтернатива",
+        "date": "2027-01-01T20:21:35+00:00",
+        "link": "https://dnes.dir.bg/politika/sakskoburggotski-faktat-che-sme-v-es-ne-e-dadenost-postignali-sme-go-s-adski-usiliya",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/11/17/3048557/384x216.jpg?_=1798838138"
+      },
+      {
+        "title": "Нова авария в \"Младост 1\" остави без парно на празника хората от 8 жилищни блока и сгради",
+        "description": "В момента без топлоподаване са 271 абонатни станции",
+        "date": "2027-01-01T19:57:54+00:00",
+        "link": "https://dnes.dir.bg/sofia/nova-avariya-v-mladost-1-ostavi-bez-parno-horata-ot-8-zhilishtni-bloka-i-sgradi",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/12/31/3061924/384x216.jpg?_=1798704833"
+      },
+      {
+        "title": "Общо 259 мисии за спешна медицинска помощ по въздуха са изпълнени през 2026 година",
+        "description": "Общо 259 мисии за спешна медицинска помощ по въздуха са изпълнили екипите на „България Хели Мед Сървиз“ ЕАД през 2026 година, съобщиха от дружеството на страницата си във Фейсбук. През изминалата година са проведени и 305 тренировъчни полета. От дружеството благодариха на всички, които допринасят за функционирането и утвърждаването на системата за спешна медицинска помощ по въздуха (HEMS). „Посрещаме 2027 г. в готовност за всяка предстояща мисия,",
+        "date": "2027-01-01T19:43:55+00:00",
+        "link": "https://www.bta.bg/bg/news/bulgaria/1276200-obshto-259-misii-za-speshna-meditsinska-pomosht-po-vazduha-sa-izpalneni-prez-202",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/13896005/1000158816.jpeg"
+      },
+      {
+        "title": "САЩ вече облагат вноса на рафинирана мед с 15% мито",
+        "description": "Ставката ще се вдигне двойно догодина",
+        "date": "2027-01-01T19:35:43+00:00",
+        "link": "https://business.dir.bg/ikonomika/sasht-veche-oblagat-vnosa-na-rafinirana-med-s-15-mito",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2026/08/04/3013305/384x216.jpg?_=1785827566"
+      },
+      {
+        "title": "Класика с усмивка: Музикантите от фестивалния оркестър на НДК свириха с уста, пяха и забавляваха публиката",
+        "description": "С много настроение, виртуозни изпълнения, музикални изненади и активно участие на публиката премина традиционният „Празничен новогодишен концерт“ в Националния дворец на културата. Под диригентството на маестро Емил Табаков фестивалният симфоничен оркестър предложи на слушателите музикално пътешествие, което съчета познатия блясък на виенската класика с по-неочаквани произведения, оперетни мелодии и латиноамерикански ритми. Специални гости на таз",
+        "date": "2027-01-01T19:34:00+00:00",
+        "link": "https://www.bta.bg/bg/news/lik/1276191-klasika-s-usmivka-muzikantite-ot-festivalniya-orkestar-na-ndk-sviriha-s-usta-p",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14266612/1000047477.jpeg"
+      },
+      {
+        "title": "Общо 412 бебета са родени в болницата в Търговище през 2026 година, последното за годината е момиче",
+        "description": "Общо 412 бебета са родени в Многопрофилната болница за активно лечение (МБАЛ) в Търговище през 2026 г. Последното за годината е момиченце, проплакало на 31 декември в 9:10 ч. сутринта. То тежи 3050 грама и е с ръст 49 сантиметра, съобщи за БТА от старшата сестра в родилното отделение на областната болница Антония Иванова. По нейни думи майката е от село Вардун, а момиченцето е първото ѝ дете. Първото новородено за 2026 г. бе момче, припомня БТА. ",
+        "date": "2027-01-01T19:29:46+00:00",
+        "link": "https://www.bta.bg/bg/news/bulgaria/1276198-obshto-412-bebeta-sa-rodeni-v-bolnitsata-v-targovishte-prez-2026-godina-posledn",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14009409/20261019_140400.jpg"
+      },
+      {
+        "title": "Тръмп може да реши до часове да удари ли отново Иран - Dnevnik.bg",
+        "description": "",
+        "date": "2027-01-01T19:08:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZUY4djBfTzN2TXRFa2cwbUExU1duTW02c2MzeU9nY1lOWmNwTnQ4UUMxWEExbldnS09DLXd5X1JDbm40bkxCVXRPMmhiME1mN2lmRWtkUkhuT0tJeVpyWjl1dllVeGlrNlBpQ0xGVHAxbGlNZ3JKSzBscHhIdnRMUERiZi1XbmYyR3Y5SlZ3R3RjUzNISXpHVDVXSk9ETl9td3c?oc=5",
+        "source": "Dnevnik.bg",
+        "image": null
+      },
+      {
+        "title": "Момче на 12 г. е с травми на лицето и застрашено зрение на едното око след инцидент с пиратка в Русе",
+        "description": "Момче на 12 години е пострадало тежко от пиротехническо изделие в първия ден на 2027 г. в Русе. Детето е с травми на лицето и сериозно увреждане на едното око, като към момента не вижда с него, съобщиха от Университетската болница \"Медика Русе\", където пострадалото момче е потърсило помощ. Инцидентът е станал, след като то е запалило пиратка и я хвърлило, но тя не избухнала. Детето се приближило, взело я в ръка и в този момент последвала експлози",
+        "date": "2027-01-01T18:43:23+00:00",
+        "link": "https://www.bta.bg/bg/news/bulgaria/1276189-momche-na-12-g-e-s-travmi-na-litseto-i-zastrasheno-zrenie-na-ednoto-oko-sled-in",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/13690659/ru-22-07-26-21.jpg"
+      },
+      {
+        "title": "Американското разузнаване: Пекин доставя части за дронове на Куба, Русия обучава персонала",
+        "description": "Според властите в САЩ Хавана поне от година прави изпитвания на надводни и подводни безпилотни машини",
+        "date": "2027-01-01T18:35:26+00:00",
+        "link": "https://dnes.dir.bg/svyat/amerikanskoto-razuznavane-pekin-dostavya-chasti-za-dronove-na-kuba-rusiya-obuchava-personala",
+        "source": "Dir.bg",
+        "image": "https://static.dir.bg/uploads/images/2027/01/01/3062166/384x216.jpg?_=1798832267"
+      },
+      {
+        "title": "Момче с името Самуил е първото бебе за 2027 г., родено в „Майчин дом“",
+        "description": "Момче с името Самуил е първото бебе за 2027 г., родено в Университетската акушеро-гинекологична болница „Майчин дом“ в София, съобщиха от лечебното заведение на страницата си във Фейсбук. Самуил е роден с тегло 2090 грама. В момента за него се грижи екипът на Интензивното отделение на Клиниката по неонатология. Екипът, който е посрещнал новороденото, е ръководен от д-р Любомир Джеров, началник на Отделението по следродилни грижи. В него участват ",
+        "date": "2027-01-01T18:20:39+00:00",
+        "link": "https://www.bta.bg/bg/news/bulgaria/1276184-momche-s-imeto-samuil-e-parvoto-bebe-za-2027-g-rodeno-v-maychin-dom-",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/1034582/1005937.jpg"
+      },
       {
         "title": "Общо 271 абонатни станции в София са без топлоподаване, нова авария остави без отопление 15 станции в „Младост 1“",
         "description": "Общо 271 абонатни станции в София са без топлоподаване, от които 244 поради недостатъчно налягане в топлопреносната мрежа, а 27 – заради аварии. Това показват актуалните данни към 13:34 ч. днес, 1 януари, публикувани в платформата „Топло“ на Столичната община. Спрямо последната справка от 31 декември броят на абонатните станции без топлоподаване се е увеличил с 15 заради нова авария в ж.к. „Младост 1“. Засегнати са блокове 1, 2А, 7, 8, 9 и 11, ка",
@@ -9,6 +121,14 @@
         "link": "https://www.bta.bg/bg/news/bulgaria/1276176-obshto-271-abonatni-stantsii-v-sofiya-sa-bez-toplopodavane-nova-avariya-ostavi-",
         "source": "БТА",
         "image": "https://www.bta.bg/upload/14263140/MIN_5814+%281%29+%281%29.jpeg"
+      },
+      {
+        "title": "Титлата „Бангаранга“: Зад фасадата на музикалния успех, изпитанията пред DARA и силата да продължиш да пееш пред света - nova.bg",
+        "description": "",
+        "date": "2027-01-01T18:03:45+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi3AZBVV95cUxPWnpVS3o4TVlzVUwyalZmM1lpc3ZxMG5GcVhCck16R3otYWNYN3JXSDNDTUtudTNTd250WkxaY19SbmhjWlJfZUdwVU1jTG1SWUFPZWRjc1Bjc1dwS2htOEhzUFp3akRPSmVGUGVFV0R1VWZ5R0RvcUpENXYtdWI5VWp2WHd6V1BFTlhwVnNRZHNsVU1UVVJrSTZIVDctcG5OZWJqZ1U3UWF6T0djU3VBUTUtRGJKZ1ZxdEpvN0dsUnNnV0JSTGhoTDV0Wmc2THZKMG00VkQxQ3hoNUZnZ0hDMzBFM3lraUI4QnJQbDZDazdiWFM5clZkcEM0eWZIVUpRaWRyWDNKZXE5T2lvbUplOTVicHV0MkNGVDZQSFNPN3dWdHIyX2ItWlphQk41cUxPNXlROWV3ejVjU0djMDJfNlBfRVJxRnFpRkQyTkdxMWN3SVBtZ0ZOR0JQVlEzS0RtY3hnZXp0bHVOdHlEMEUxeHZWU2tVX0w4aXJxMXI4NUEwNkt3NE13NTk1UVphWjVxbTRXOFF0SWJib1NkckxfYnpMd04tR1I1X3Jxb0Q0dUpkTF8zMDNObFFHTklXSmt3UkZOTlJvQlhQenVKWkVRUlBvc05ySHlLNEw5NkkwMEs3N1NSTzI0aU94V19DdDlGSXh1RkR1eEpKeEVMUWIyUjdGMmJfcXhkSHFCRnJMcU1UR015OHZ1ZEp4UW9DMXJOYzRia2t2MkNkMnFTMEdHUGRMMk1ZS3ZkMm1FY3ZDdTExa1lRTEItc2lVWUFqSmV6aW9MZm5HaHlsd3FLMEdLd1lKMkVOa05lbXMwWkZXdlc1blBpUmRvZm4xX1JGYzdsWDZ1aWxLcXJFVFZLYnpnb1RvN1BvbzZJc0hNVlh5SkpMNkNrLUg0ei1PekEyWThvaFBZSmVCSXd1Z1J2QzNBemVYNU1kczMzZXN4UHF6Y2NDWEthZDY4ZzhyV0tWUUZRMVRoZ2JfUXZpLWpIMnROaTF5VklzZU9yZ3V5SEpKbHE2Wmo4SEZzRnhRREE4M2hCd0NUUW9yV3FnZWVmaWdyR0xWU05BZWYzNm8tZnd1ck1SQm9KZnIwRVFOZGdLN09xa0xuM1FLYzd2S1lZTkFtUWFGR1RzVU5WX1Nibg?oc=5",
+        "source": "nova.bg",
+        "image": null
       },
       {
         "title": "Шест станчинарски групи бяха отличени в тазгодишните игри „Сурва“ в Петрич",
@@ -35,14 +155,6 @@
         "image": "https://static.dir.bg/uploads/images/2026/12/23/3060575/384x216.jpg?_=1798051859"
       },
       {
-        "title": "Трагедия в Африка: Футболист преди две седмици игра срещу ПСЖ, а вече не е сред живите - Dir.bg",
-        "description": "",
-        "date": "2027-01-01T17:32:52+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQW5vQUc2bzd5TThZRGhrWURMd2hvbGxQa3g2N0ZORnBlbnF6MWYxcVlkLWR1aHczSklHY0Z5SXJiZ3lXNUpMemlWZzQ1QWh1MlM4elF2bHJ2WTB0dzFPcWs4T0ZlYnhtWG5LYjNTYXVvOWxDQUJ5YVE2S0xKVFEtai1jS3hoMnNaeFI1SmJvalhrUmVaVnBrcTRhT2lpX3ZWbU9mU0ptTG4?oc=5",
-        "source": "Dir.bg",
-        "image": null
-      },
-      {
         "title": "В първия ден на годината общо 886 туристи са разгледали крепостта „Царевец“",
         "description": "В първия ден на годината общо 886 туристи са разгледали крепостта „Царевец“, съобщиха от Регионалния исторически музей във Велико Търново. За четири часа историческата крепост бе разгледана от 227 чужденци и 659 българи, от които 31 деца до 7 години, 90 ученици и 75 студенти. По традиция, най-многобройни в първия ден на новата година сред чуждестранните посетители са румънците - 89 %, или 203-ма души. Регистрирани са туристи от още девет европейс",
         "date": "2027-01-01T17:28:17+00:00",
@@ -67,6 +179,14 @@
         "image": "https://static.dir.bg/uploads/images/2027/01/01/3062163/384x216.jpg?_=1798826565"
       },
       {
+        "title": "България и еврото: какво показа първата година - Клуб 'Z'",
+        "description": "",
+        "date": "2027-01-01T16:54:02+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE81VjZ2dVBEZDFOVzh4SFp6SU40ZTFRUUNoSVpNT01GczNYNUpDa1h6LVNNUWpPemxzWVlR?oc=5",
+        "source": "Клуб 'Z'",
+        "image": null
+      },
+      {
         "title": "От 1 януари във Великобритания е забранена продажбата на цигари за родените след 2008 г.",
         "description": "Това е първата страна в Европа, въвела ограничението за цели поколения",
         "date": "2027-01-01T16:35:15+00:00",
@@ -81,129 +201,193 @@
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnJnX202bWVXdDlYYzZpSzFZUDl5RUt3Y3o1ZWpLSnV1UU50cTVtcGNDN19YSTU0cDduQk1SaU1ud2FTbnFHRDBTeklwal80NF9LNW9UVnlHWWhLTmxuODhYeUtzNU03VC1YR1Z1dnJUVm1ES245R1YxMmJCZ0VWdnNtVHZSXzVVR01GaUZlV2QwLVJkODlINHBkbkU2WXVSeEE?oc=5",
         "source": "Gong.bg",
         "image": null
-      },
-      {
-        "title": "Трима сирийски граждани са задържани до село Капитан Андреево и обвинени за държане с цел разпространение на близо 23 кг марихуана",
-        "description": "Окръжна прокуратура-Хасково привлече като обвиняеми трима сирийски граждани на 24, 26 и 31 години за държане с цел разпространение на 22,850 кг марихуана на стойност 233 755 евро. Тяхното задържане е станало вчера в землището на свиленградското село Капитан Андреево, съобщиха от пресцентъра на Апелативна прокуратура - Пловдив. Към 15:00 часа в последния ден на 2026 година полицейски патрул е спрял за проверка лек автомобил с пловдивска регистраци",
-        "date": "2027-01-01T16:22:09+00:00",
-        "link": "https://www.bta.bg/bg/news/bulgaria/1276157-trima-siriyski-grazhdani-sa-zadarzhani-do-selo-kapitan-andreevo-i-obvineni-za-da",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/10786031/1%D0%B7.jpg"
-      },
-      {
-        "title": "КЕВР вдигна цената на газа с 3,4%, но с 5 на сто по-малко от поисканата от \"Булгаргаз\"",
-        "description": "Енергийният регулатор остави без промяна цените на тока и на парното",
-        "date": "2027-01-01T15:54:06+00:00",
-        "link": "https://business.dir.bg/ikonomika/kevr-vdigna-tsenata-na-gaza-s-3-4-no-s-5-na-sto-po-malko-ot-poiskanata-ot-bulgargaz",
-        "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/07/19/3008942/384x216.jpg?_=1788017500"
-      },
-      {
-        "title": "Първото за 2027 г. бебе, родено в шуменската болница, е момиченце",
-        "description": "Първото за 2027 г. бебе, родено в Многопрофилната болница за активно лечение (МБАЛ) в Шумен, е момиченце. То е с тегло 3750 грама и дължина 51 сантиметра. Родено е в 15:00 часа на 1 януари, от втора бременност на майката, съобщи за БТА началникът на Неонатологичното отделение в шуменската болница д-р Лиляна Куздова. Последното за 2026 г. бебе, родено в шуменската болница, е момче с тегло 3650 грама. Родено е в 15:15 ч. на 29 декември. Майка му е ",
-        "date": "2027-01-01T15:52:00+00:00",
-        "link": "https://www.bta.bg/bg/news/bulgaria/1276147-parvoto-za-2027-g-bebe-rodeno-v-shumenskata-bolnitsa-e-momichentse",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14123139/20261117_095907.jpg"
-      },
-      {
-        "title": "Общо 1186 души са получили финансова подкрепа по мярката „Избирам България“, през 2027 г. се предвиждат нови възможности за подкрепа",
-        "description": "Общо 1186 души са получили финансова подкрепа в размер на близо 4,3 млн. евро по първия компонент на мярката „Избирам България“, съобщиха от Министерството на труда и социалната политика (МТСП) в отговор на запитване на БТА. Сключените договори с одобрени участници са 1670. През 2027 г. ще продължи приемът по втория компонент на мярката, а през втората половина на годината се очаква да започне приемът на документи по нов, трети компонент, насочен",
-        "date": "2027-01-01T15:49:28+00:00",
-        "link": "https://www.bta.bg/bg/news/bulgaria/1273121-obshto-1186-dushi-sa-poluchili-finansova-podkrepa-po-myarkata-izbiram-balgariya",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14185055/20261204_125051.jpeg"
-      },
-      {
-        "title": "Зеленски обвини Путин, че с празничното примирие цели да повлияе на Тръмп",
-        "description": "Украинският президент съобщи, че с шведските изтребители \"Грипен\" от февруари Украйна ще сваля руски бомби",
-        "date": "2027-01-01T15:18:29+00:00",
-        "link": "https://dnes.dir.bg/svyat/zelenski-obvini-putin-che-s-praznichnoto-primirie-tseli-da-povliyae-na-tramp",
-        "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2026/12/23/3060613/384x216.jpg?_=1798064187"
-      },
-      {
-        "title": "Две предложения за брак бяха отправени по време на станчинарските игри „Сурва“ в Петрич",
-        "description": "Две предложения за брак бяха отправени по време на традиционните станчинарски игри „Сурва“ в Петрич на 1 януари. Максим Димитров и Станислав Домовчиев избраха празничния ден, за да поискат ръцете на своите приятелки – Божанка Ангелова и Моника Гочева. Максим Димитров отправи предложението си към Божанка Ангелова, като падна на колене, извади пръстен и поиска ръката ѝ. Двамата са част от станчинарската група „Веселяци“. Другото предложение за брак",
-        "date": "2027-01-01T15:02:55+00:00",
-        "link": "https://www.bta.bg/bg/news/lik/1276138-dve-predlozheniya-za-brak-byaha-otpraveni-po-vreme-na-stanchinarskite-igri-surv",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14266411/20270101_134328.jpg"
-      },
-      {
-        "title": "Шарка по овцете и козите в село Джинот налага ветеринарни мерки в Ямболско, Сливенско и Бургаско",
-        "description": "Вторично възникнало огнище на шарка по овцете и козите е констатирано от ветеринарните власти в животновъден обект в село Джинот, община Стралджа, област Ямбол, съобщиха от Българската агенция по безопасност на храните (БАБХ). Преди четири месеца там беше установено първично огнище на заболяването. Мерките за ограничаване на разпространението на заразата заради новото огнище шарка ще засегнат овцеферми и козеферми в три области - Ямбол, Сливен и ",
-        "date": "2027-01-01T15:02:43+00:00",
-        "link": "https://www.bta.bg/bg/news/economy/1276143-sharka-po-ovtsete-i-kozite-v-selo-dzhinot-nalaga-veterinarni-merki-v-yambolsko-",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/10369902/20241205_121253.jpg"
-      },
-      {
-        "title": "Празнуващ в Русе почти ослепя от пиратка, приет е в болница с откъснат ирис на окото",
-        "description": "Мъжът е приет в университетската болница \"Канев\" с тежък оток, хематом на клепачите и множество наранявания около очите",
-        "date": "2027-01-01T15:02:34+00:00",
-        "link": "https://dnes.dir.bg/ruse/praznuvasht-v-ruse-pochti-oslepya-ot-piratka-priet-e-v-bolnitsa-s-otkasnat-iris-na-okoto",
-        "source": "Dir.bg",
-        "image": "https://static.dir.bg/uploads/images/2022/01/01/2294793/384x216.jpg?_=1641063443"
-      },
-      {
-        "title": "С 3.4% по-скъп газ през януари утвърди КЕВР - nova.bg",
-        "description": "",
-        "date": "2027-01-01T14:55:46+00:00",
-        "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPSHpMVXFGRzFLVVRTdmJFdENhVWZGMmM4OHRrTjZqalJDMEQ3cXFLSjdmSFRiQVZ2Y3JZMTdRb0pXX0pNY1pRV2hXTG5Tc0hVNlJfUzNvdEtlR29zUVNHNkFNNGpBaTRPQnJ3Z2tfWnc2X2lmSUF3WTVzbzBOQTBuaFE3QzItSEJyZEFxZjZKaWxsVmN1aDhkTElldEhhUHFrMkp5YXp5Rm00elZzN3BUNmZ1Y2NyeExLcFp0alVaMldIZUpZMmIzV2w3ZmdQUjU1RDRBN1doRXFJMkE3YV9oV0RQbzhqRkNkc1c0SUJtbGduWl9Wd2JxTU0zNVVGM1p6R2ZTTWJQcWI2Ql9Va1dTUmFQSW5icWt6cVE3bmlOVmQzaEtDT1gyN3V5ZlZxMHljeUtxWVh6YTlJREZhLWRBaGdiSXA0cWFTbGNtRjNXRlRISkJqUkpyQXJNVzh0UQ?oc=5",
-        "source": "nova.bg",
-        "image": null
-      },
-      {
-        "title": "Арсен е първото бебе на Монтана за 2027 година, роден е в 00:45 часа",
-        "description": "Първото бебе на Монтана за 2027 година е момче. Той е наречен Арсен и е роден в 00:45 часа тази нощ, съобщиха за БТА от родилното отделение на Многопрофилната болница за активно лечение (МБАЛ) „Д-р Стамен Илиев“ в Монтана. Арсен е трето дете на 28-годишната майка от село Долно Церовене в община Якимово. Той тежи 2640 грама и с дължина 50 сантиметра. В момента бебето и майката са добре и са в болницата. До този момент той е единственото бебе в Мон",
-        "date": "2027-01-01T14:43:50+00:00",
-        "link": "https://www.bta.bg/bg/news/bulgaria/1276140-arsen-e-parvoto-bebe-na-montana-za-2027-godina-roden-e-v-00-45-chasa",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14266418/Bolnica_bebe_001.JPG"
-      },
-      {
-        "title": "Българският патриарх и архиереи в страната отслужиха празнични литургии и отправиха послания за мир, вяра и духовно израстване в първия ден на 2027 г.",
-        "description": "Българският патриарх Даниил и архиереи в страната отслужиха празнични литургии и отправиха послания за мир, вяра и духовно обновление в първия ден на 2027 г. На 1 януари Православната църква отбелязва Обрезание Господне и почита паметта на свети Василий Велики. „Пред нас е примерът на неизброимия сонм на всички онези, които са постигнали тази най-висша цел на човешкия живот, като са се богоуподобили и са получили венеца на светостта. Всички те св",
-        "date": "2027-01-01T14:37:00+00:00",
-        "link": "https://www.bta.bg/bg/news/lik/1276134-balgarskiyat-patriarh-i-arhierei-v-stranata-otsluzhiha-praznichni-liturgii-i-otp",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14265859/1000047434.jpeg"
-      },
-      {
-        "title": "Парма ще плати 3 милиона евро на ЦСКА за Жоел Цварц - БТА",
-        "description": "",
-        "date": "2027-01-01T14:19:44+00:00",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZDQyXzNPSVJLTmhHN25BZXpFdEJVWTV0eXNXOTlSOF9NZG1zdnJvSm5JUFQ2NF9DVGpxbDA4S1JUWTViUmZ4eWNIeG5OUDZGUHpuRmZWT0x2bGFsZ21LbmNmallUYnBRVm9tTjlmdHVjWFVKVldQNmF3SWJxTnhRNlctU1B6RzhKVDRTQkh0RjV0U2g5SFZxOVZvanc5am8?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Традиционно кукерско шествие събра стотици бабугери в Банско в първия ден на новата година",
-        "description": "Стотици бабугери, както в Банско наричат кукерите, отбелязаха първия ден на новата година с традиционно кукерско шествие. В тазгодишното издание се включиха представители на три махали в Банско – „Стражите“, „Вийоново Блато“ и „Костай Блата“. Те пресъздадоха ритуали за прогонване на злите сили, облечени в колоритни костюми и с чанове и звънци, чиито звуци огласиха централната част на планинския град. Сред тях имаше и много деца, които заедно с по",
-        "date": "2027-01-01T13:53:00+00:00",
-        "link": "https://www.bta.bg/bg/news/lik/1276128-traditsionno-kukersko-shestvie-sabra-stotitsi-babugeri-v-bansko-v-parviya-den-na",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14266351/20270101_125224.jpg"
-      },
-      {
-        "title": "Виенската филхармония обяви кой ще дирижира Новогодишния концерт догодина - Dnevnik.bg",
-        "description": "",
-        "date": "2027-01-01T13:48:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ05oclJWcFZ6ZmV0d0kyMUFpa0NZREdxcUtBbTh2cjFEdW16MEtOVUdhQXhjZFFwQnZGckhzdlE0RG92a2pnVlB6bkJ3MHV1c3pUUlEzcHRpQll3Q1BqWWVIaGQtenExSEMyTWRib0dhejd2Tlo3SXAyaDl2UlNhc1JQSHlnT2g1blVPR1d3NlkyVloydTQyRWdQOU1vbTA?oc=5",
-        "source": "Dnevnik.bg",
-        "image": null
-      },
-      {
-        "title": "Сурвакането, новогодишните балове и коледните тържества в Ески Джумая „оживяват“ по страниците на вестник от 1928 г.",
-        "description": "Статия за обичая сурвакане, разказ за новогодишен бал и описание на коледно тържество за деца връщат читателите близо век назад към празничния живот в Ески Джумая (днешно Търговище). Публикациите са поместени в третия брой на вестник „Обществена трибуна“ от 13 януари 1928 г. и са сред любопитните исторически свидетелства, представени от Регионалната библиотека „Петър Стъпов“ в дигиталната библиотека „Мост през вековете“. В рубриката „Тъй рече печ",
-        "date": "2027-01-01T13:40:05+00:00",
-        "link": "https://www.bta.bg/bg/news/lik/1276119-survakaneto-novogodishnite-balove-i-kolednite-tarzhestva-v-eski-dzhumaya-ozhiv",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/11966988/20260102_184459.jpg"
       }
     ],
     "Свят": [
+      {
+        "title": "Експлозии разтърсиха иранските градове Техеран, Машхад и Исфахан",
+        "description": "Три експлозии разтърсиха днес Машхад, втория по големина град в Иран, разположен в североизточната част на страната, предадоха Франс прес и Ройтерс, като цитират ирански медии. \"Преди няколко минути в Машхад се чу звукът от три експлозии\", съобщи държавната информационна агенция ИРНА, като добави, че \"естеството и точното местоположение на тези експлозии засега са неизвестни\". Междувременно рано в събота експлозии са били чути и в иранската столи",
+        "date": "2027-01-01T23:27:00+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1276213-eksplozii-raztarsiha-iranskite-gradove-teheran-i-mashhad",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14266319/4764836419c540038eecacab0295df28--0--1166c8fa46ac47f6a52b8bcbaab17e9a.jpg"
+      },
+      {
+        "title": "New Year’s Day Canada - БТА",
+        "description": "",
+        "date": "2027-01-01T23:05:51+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UajMzNHhNZUlwblRZampmZ2pVcmpwenA5X3hwVDduQ0VOZTg2QTBMNG9EYVhvbnFWcnppb1hKZ2VxWjd5TjdwOGgyMHY4SVRNWlAyZURRRQ?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "APTOPIX Iran Daily Life - БТА",
+        "description": "",
+        "date": "2027-01-01T23:05:42+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GVTk0RGFUaHBNdF9TUnpUaFNsbW9VcGpoaEFEY0FHRzFMOU80SWJFQU9teTc2Rno2ZDQzQnU2VWh2ZU5KUUxLRjNxMFBXOGhOVnZXSzVXNA?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Експлозии разтърсиха иранските градове Техеран и Машхад",
+        "description": "Три експлозии разтърсиха днес Машхад, втория по големина град в Иран, разположен в североизточната част на страната, предадоха Франс прес и Ройтерс, като цитират ирански медии. \"Преди няколко минути в Машхад се чу звукът от три експлозии\", съобщи държавната информационна агенция ИРНА, като добави, че \"естеството и точното местоположение на тези експлозии засега са неизвестни\". Междувременно рано в събота експлозии са били чути и в иранската столи",
+        "date": "2027-01-01T22:55:00+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1276212-eksplozii-raztarsiha-iranskite-gradove-teheran-i-mashhad",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14266319/4764836419c540038eecacab0295df28--0--1166c8fa46ac47f6a52b8bcbaab17e9a.jpg"
+      },
+      {
+        "title": "Сирийските власти съобщиха, че са ликвидирали двама души, планирали нападения в крайбрежен район",
+        "description": "Сирийските власти съобщиха, че са ликвидирали двама членове на група, която планирала нападения срещу новогодишните празненства в крайбрежен район на Сирия, където живеят много християни и алауити, предаде Франс прес. Силите за сигурност са \"провели операция срещу група\", свързана с привърженици на бившия режим на Башар Асад, \"в района на Сафита, провинция Тартус, която планирала да атакува новогодишните празненства в провинцията\", съобщи сирийск",
+        "date": "2027-01-01T22:22:52+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1276210-siriyskite-vlasti-saobshtiha-che-sa-likvidirali-dvama-dushi-planirali-napadeni",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14264560/536c9d6c42ee4918b4e579d145b667fe--0--62602e5c87b14711bae8afc0b999807b.jpg"
+      },
+      {
+        "title": "APTOPIX New Governor New Mexico - БТА",
+        "description": "",
+        "date": "2027-01-01T22:05:41+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GbDg5YnA3SEZISlp1RTBMT0c2RE12Ym9rOXQ5UVBhNVpEUzI1NzlZeW9rUURwUTBqLU8xb09oTjZrel9uRTRTY0tVYWVIUlAyZE1IQ2Rxcw?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "APTOPIX Cuba US - БТА",
+        "description": "",
+        "date": "2027-01-01T22:05:37+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hWmdWS0swME4tVk1mdW1wV1JsZTdmcDR4X2hmY05TeEFNQ19ET1FOYXQ1azNpWC1tTngyblZtNkNKQWFBSHBXcXByQWxvZGV6UXRsV2FyYw?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Германски полицейски синдикат призова за запазване на граничните проверки",
+        "description": "Германски полицейски синдикат определи въведените в страната гранични проверки като успешни и призова за запазването им, предаде ДПА. През септември 2024 г. Германия въведе временни гранични проверки по всичките си сухопътни граници с цел ограничаване на незаконното влизане в страната. Действието на мерките беше удължавано многократно, въпреки че правилата на Шенгенското пространство не предвиждат постоянен контрол по вътрешните граници. \"Граничн",
+        "date": "2027-01-01T21:47:05+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1276168-germanski-politseyski-sindikat-prizova-za-zapazvane-na-granichnite-proverki",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/10675647/ffc533c2eb484277861a82c085c7de67--0--759141b5bb91487f86ce80ae6d2b54d6.jpg"
+      },
+      {
+        "title": "САЩ се готвят за нова серия от удари по Куба, съобщава в. \"Уолстрийт джърнъл\"",
+        "description": "САЩ се готвят за нова серия от удари по Куба, съобщава в. \"Уолстрийт джърнъл\". Пентагонът премества нападателна военна техника на места, откъдето може да бъде използвана, ако президентът Доналд Тръмп нареди втора серия от удари по Куба, съобщава изданието, като се позовава на свои източници. Подготовката се извършва на фона на мащабните искания, отправени от администрацията на Тръмп към лидерите на острова след нападението в понеделник.",
+        "date": "2027-01-01T21:29:38+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1276209-sasht-se-gotvyat-za-nova-seriya-ot-udari-po-kuba-saobshtava-v-uolstriyt-dzhar",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14266818/a96daac7365f457083ce9fc912711466--1--b8d46f06b19a4abcb1e6f6a9afede623.jpg"
+      },
+      {
+        "title": "Броят на мигрантите, пристигнали във Великобритания през 2026 г., прекосили Ламанша, е достигнал най-ниското си равнище от шест години",
+        "description": "Броят на мигрантите, пристигнали във Великобритания през 2026 г., след като са прекосили Ламанша от Франция, най-често с малки лодки, е достигнал най-ниското си равнище от шест години, предаде Асошиейтед прес. Според британското вътрешно министерство през миналата година в страната по този начин са пристигнали 25 636 мигранти, което е с 38% по-малко спрямо 2025 г., когато броят им е бил 41 472. Това е най-ниската стойност от 2020 г., когато панде",
+        "date": "2027-01-01T21:17:29+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1276204-broyat-na-migrantite-pristignali-vav-velikobritaniya-prez-2026-g-prekosili-la",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14266479/fd0bc1c7dd6643a48730d6876f7dc34c--0--21c447df02af4975ba5e84646a78a5f1.jpg"
+      },
+      {
+        "title": "Extreme Weather Rose Bowl Football - БТА",
+        "description": "",
+        "date": "2027-01-01T21:06:19+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pMUhOVWZOYUJSbS12RWpDVE54eTVwYk9mT25hUnhoa19wTnlZMEZMdWR3ckJFaGNWdWRVMTg1Z3NtYnFfSWt6Z2xleWRucGppQ28xQXZxRQ?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "APTOPIX Extreme Weather Rose Bowl Football - БТА",
+        "description": "",
+        "date": "2027-01-01T21:05:42+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pb2RGQWpRMnA5MHFCY1FidHZZay1hQWliQjVmX1ltMFFDcTRBcUxLZEwxdUJaeWw2bTdSLVc1Q2RZRDBfTEd5RVpja0dUZjctZHU4THZwSQ?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Китай подготвя закон, който да държи изкуствения интелект под човешки контрол",
+        "description": "Китай планира да използва законодателни мерки, за да предотврати излизането на изкуствения интелект (ИИ) извън контрол, предаде ДПА. Съответният проектозакон беше публикуван в пълен текст за първи път в навечерието на Нова година. В проектозакона се посочва, че ИИ трябва „по всяко време“ да остава „под човешки контрол“. Разработчиците и доставчиците са длъжни да предприемат строги предпазни мерки срещу „екстремни рискове, свързани с ИИ“. В докуме",
+        "date": "2027-01-01T20:47:09+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1276132-kitay-podgotvya-zakon-koyto-da-darzhi-izkustveniya-intelekt-pod-choveshki-kontr",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/13687093/8bc52ac7fc4e4b07ab244b3777facd38--0--51759089a1cc4fb59722774916fea5f8.jpg"
+      },
+      {
+        "title": "Аржентинският президент е уверен, че ще бъде преизбран през 2027 г., без да се отказва от политиката на бюджетни икономии",
+        "description": "Аржентинският президент Хавиер Милей изрази увереност, че ще бъде преизбран през октомври тази година, без да се отклонява от политиката си на строги бюджетни икономии, предаде Франс прес. \"Ще спечелим изборите, без да прибягваме до популистки мерки, като запазим стабилността на публичните финанси и макроикономическата стабилност и продължим настоящата си монетарна политика\", заяви Милей в интервю, излъчено в Ютюб. Според аржентинския президент з",
+        "date": "2027-01-01T20:16:00+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1276205-arzhentinskiyat-prezident-e-uveren-che-shte-bade-preizbran-prez-2027-g-bez-da",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14260681/7050916de0ca4d27a519f3b7f433ac9f--0--34cc4ce0691d4cdbb4e14230fe7620b9.jpg"
+      },
+      {
+        "title": "Michigan Inauguration - БТА",
+        "description": "",
+        "date": "2027-01-01T20:05:43+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51bVh5d0hnS3piMEZmQWNhM2RRRXYxMDZfNXBQc0NtTjRncGY2RUg4dDNVSGNpb052SUo2UllIZnhnN3FLNFZZWVc5M29HT1NxQUw0b0lBYw?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Два инцидента с танкери са регистрирани днес край бреговете на оманския град Сохар",
+        "description": "Два инцидента с танкери са регистрирани днес край бреговете на оманския град Сохар, съобщи Британската служба за морски търговски операции, цитирана от Ройтерс. От единия танкер са съобщили за взрив, предизвикан от снаряд с неустановен произход на 17 км северно от Сохар. Няма данни за пострадали, като все още не е ясно дали корабът е претърпял щети и дали има последици за околната среда. При отделен инцидент снаряд с неустановен произход е паднал",
+        "date": "2027-01-01T20:02:06+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1276197-dva-intsidenta-s-tankeri-sa-registrirani-dnes-kray-bregovete-na-omanskiya-grad-s",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/13344517/db4f118c59314f3cac60208a0149e7f7--0--404bb3f6d6af4bf8a8dd1a9accb2ce6e.jpg"
+      },
+      {
+        "title": "Най-малко 29 души са убити при удар на колумбийската армия срещу наркотрафиканти, съобщи президентът на Колумбия",
+        "description": "Най-малко 29 души са били убити при въздушен удар на армията срещу групировка за трафик на наркотици в Северна Колумбия, съобщи колумбийският президент Абелардо де ла Есприеля, цитиран от Франс прес. Ударът в северния департамент Ла Гуахира е бил насочен срещу \"Сили за самоотбрана - завоеватели на Сиера Невада\", паравоенна групировка, която се финансира чрез контрол върху маршрутите за трафик на наркотици и чрез изнудване. Президентът, който прек",
+        "date": "2027-01-01T19:38:00+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1276193-nay-malko-29-dushi-sa-ubiti-pri-udar-na-kolumbiyskata-armiya-sreshtu-narkotrafik",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14186827/fbba8a7476784b17b1326e4deb87e755--0--430a4f67aaf843caaab7e091bbc0db18.jpg"
+      },
+      {
+        "title": "В Иран са арестувани 33 души за предполагаемо участие в насилието на протестите през януари 2026 г.",
+        "description": "Иранските власти съобщиха, че са арестували 33 души, обвинени в извършването на насилствени действия по време на антиправителствените протести през януари 2026 г., предаде иранската новинарска агенция ИРНА. \"Разузнавателните служби идентифицираха и арестуваха 33 наемници на американско-ционисткия враг в град Саве\", се казва в изявление на Министерството на разузнаването. Иранските власти обвиняват САЩ и Израел, че са организирали протестите минал",
+        "date": "2027-01-01T19:15:00+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1276194-v-iran-sa-arestuvani-33-dushi-za-predpolagaemo-uchastie-v-nasilieto-na-protestit",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/14075878/b3fc5ca9dfbc41688fb0446abae68739--1--9ab9ea9cdbeb43538a0170f7ef16662c.jpg"
+      },
+      {
+        "title": "Място на трапезата. Свят, който ви предстои да откриете: Експо 2027 Белград - bTV Новините",
+        "description": "",
+        "date": "2027-01-01T19:08:23+00:00",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVmlCZ3hOekZtNm9XbGVRdFFMSGVCZnIyTEl2cGctbFBnaDl6X3RKTERUZks1R21XS01Qa2p4dUJmNGZRY245eHRWUE1kd3I1eGxKVW5QX2NYYURUd3ZlNjhEWE5uZ19KTURDNkpEMGhJbGV2Vno1N2RDWDZjWWVJay1mdEFEM0tBX0tVUm83dW5jR1ZfRjcyaEt1dTg1MDRxaC1NZjJlRmJuYThJRkZaYlAxZUhJR2dTM1NweHZDbVV6cHNi?oc=5",
+        "source": "bTV Новините",
+        "image": null
+      },
+      {
+        "title": "Denmark Royals - БТА",
+        "description": "",
+        "date": "2027-01-01T19:05:04+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OMjVZckg3bWpJcTR4LVhvSGY5WFdFUnVzMEQ4djgzS3Izb2RMM0xLMWVHRlc5ZHgyOXBMX3ZkeHFUcnotS0NzU0puVVBPWXg3ekRhdS15VQ?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "New Year's Day Guatemala - БТА",
+        "description": "",
+        "date": "2027-01-01T19:05:04+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lblVXRHdQZ2ZkVndDaW12Q1ZhN1hzT1VZMzliWm52MU5JeGs1X3Bsa2g2Z2ZnbTBuVWYxN1JQTWtJNkZtM2k4aDdMdmdRS3lfOUYtcFVvZw?oc=5",
+        "source": "БТА",
+        "image": null
+      },
+      {
+        "title": "Великобритания временно изтегли дипломатическите си служители от Иран от съображения за сигурност",
+        "description": "Великобритания съобщи, че временно е изтеглила дипломатическите си служители от Иран заради обстановката в областта на сигурността, предаде Ройтерс. Това стана ден след като американският президент Доналд Тръмп заяви, че не се планират непосредствени действия срещу Иран. \"Предвид настоящата обстановка в областта на сигурността предприехме предпазната мярка временно да изтеглим британските служители от Иран\", посочи британското Министерство на вън",
+        "date": "2027-01-01T18:36:21+00:00",
+        "link": "https://www.bta.bg/bg/news/world/1276180-velikobritaniya-vremenno-iztegli-diplomaticheskite-si-sluzhiteli-ot-iran-ot-saob",
+        "source": "БТА",
+        "image": "https://www.bta.bg/upload/303774/Velikobriatania-flag.jpg"
+      },
+      {
+        "title": "Великобритания временно изтегли дипломатическите си служители от Иран от съображения за сигурност - БТА",
+        "description": "",
+        "date": "2027-01-01T18:36:21+00:00",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWHhTWmd4V3pGQTNZeTVwazR4dFVxci1uR2wwb2YzelFhUmRRenRSdm5HdGFCMDBzOXlaSmI1RG1LUnVuaXhSdDB0UDJxLVJCYXVyMHdGcVhNLTBSaFF3dnFFUGR5aDZZSURLb0NtbjBmbm9VUEdLT2pqNW1jVWx1Slo5QjZnMVpHMUxjbEdTeGFUaWJBc0EyOU9Wdm5GbVN0M3VXSG4wdC1ya3JTWHc5Z0ZkdkJ6UGs3ckdnNzRB?oc=5",
+        "source": "БТА",
+        "image": null
+      },
       {
         "title": "New Governors New Mexico - БТА",
         "description": "",
@@ -219,199 +403,15 @@
         "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EbURzYVZjRFh1cVpPblUwaDB3dVpIeEpVVWp6QWU5b3VPNWFiYVZrYmRpcTZEbC1TQVFSQkgtUHk2YmV1dVRxenVRenpKdl9VV3pXejl0OA?oc=5",
         "source": "БТА",
         "image": null
-      },
-      {
-        "title": "ЕС и Индонезия намаляват търговските бариери",
-        "description": "ЕС и Индонезия започнаха временно да прилагат широкообхватно споразумение за свободна търговия в началото на тази година, съобщи днес Европейската комисия, цитирана от ДПА. Машините, електроуредите и повечето химически и фармацевтични продукти от Европа, както и други стоки, вече са освободени от мита, заяви Европейската комисия. Индонезийските вносни мита върху европейските автомобили, които преди достигаха до 50 процента, ще бъдат постепенно пр",
-        "date": "2027-01-01T18:05:07+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1276170-es-i-indoneziya-namalyavat-targovskite-barieri",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/9361636/62c28d4bffb749aa89273e8263c9b963--0--28947eb4892040e39573028c5e045426.jpg"
-      },
-      {
-        "title": "Лидерката на венецуелската опозиция призова за демонстрации с искане за президентски избори през 2027 г.",
-        "description": "Лидерката на венецуелската опозиция и носителка на Нобеловата награда за мир за 2025 г. Мария Корина Мачадо призова за демонстрации с искане за произвеждане на президентски избори през 2027 г., предаде Франс прес. Венецуела е управлявана от Делси Родригес, бившата вицепрезидентка на Николас Мадуро, който бе заловен от американските военни преди година. \"Отправям първия си призив за тази година: на 23 януари (...) ще се съберем по улиците на стран",
-        "date": "2027-01-01T17:25:55+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1276175-liderkata-na-venetsuelskata-opozitsiya-prizova-za-demonstratsii-s-iskane-za-prez",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14153802/31157194627b49ea9b503d2da9f07d79--0--0a2b3b8352924562a35193cc3c0de213.jpg"
-      },
-      {
-        "title": "Britain New Year Day Parade - БТА",
-        "description": "",
-        "date": "2027-01-01T17:07:07+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JVW45UUotN0xmb05SNVQ4NnkwX1d6eGl0T05fS0VuMEItYWp5SzJUWG9UajZKVnZVVlFoLUhVMmNCRzRvZ21zbEFyRnVCU1NnZmpGT1c5WQ?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Президентът на Тайван призова за мир с Китай",
-        "description": "Президентът на Тайван Уилям Лай призова днес в новогодишното си обръщение за мир с Китай и запазване на статуквото, ден след като китайският президент Си Дзинпин призова за мирно обединение, предаде Асошиейтед прес. \"Народът на Тайван има право да води начин на живот, основан на свободата, демокрацията и правата на човека. Това не бива да се възприема като провокация\", заяви Лай. Китай смята самоуправляващия се остров за част от своята територия.",
-        "date": "2027-01-01T17:02:56+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1276166-prezidentat-na-tayvan-prizova-za-mir-s-kitay",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/11451785/25cc74dab79542d6a843c04144f87117--0--6fea716284e642dc8f76f4e20ba8897e.jpg"
-      },
-      {
-        "title": "Двама души бяха убити, а шестима - ранени, при атентат срещу военна база в Колумбия",
-        "description": "Двама цивилни бяха убити, а шестима - ранени, днес при експлозия на камион бомба, насочена срещу военна база в Колумбия, като се предполага, че атаката е дело на партизанската групировка \"Армия за национално освобождение\" (АНО), съобщиха местните власти, цитирани от Франс прес. Този първи атентат за 2027 г. се случи през нощта в североизточния департамент Норте де Сантандер, граничещ с Венецуела, докато поредица от атаки на различни места в стран",
-        "date": "2027-01-01T16:48:33+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1276155-dvama-dushi-byaha-ubiti-a-shestima-raneni-pri-atentat-sreshtu-voenna-baza-v-",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14220749/9a95c26de8534a05bcb99b80875a66fd--0--284723eed0cf4ea899e3b6f677a42744.jpg"
-      },
-      {
-        "title": "Мощна зимна буря връхлетя Калифорния в първия ден на новата година",
-        "description": "Нова мощна зимна буря връхлетя американския щат Калифорния в първия ден на новата година, като проливните дъждове предизвикаха наводнения и кални свлачища в южните райони на щата, а в планините падна обилен сняг, предаде Асошиейтед прес. Метеоролозите предупредиха за опасност от торнада по крайбрежието на Южна Калифорния от Санта Барбара до Сан Диего. Очаква се количеството на валежите в Лос Анджелис да достигне 250 литра на квадратен метър, а в ",
-        "date": "2027-01-01T16:36:58+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1276162-moshtna-zimna-burya-vrahletya-kaliforniya-v-parviya-den-na-novata-godina",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14266553/042016a506b141ab9877a31b92dded95--1--909f1a548ee9460997dfe63cf6b22a70.jpg"
-      },
-      {
-        "title": "Куба твърди, че произвежда дронове единствено за отбранителни цели; според американското разузнаване разчита на подкрепата на Китай",
-        "description": "Куба заяви, че дроновете, произвеждани във военнопромишления комплекс, поразен при американските удари, са били предназначени единствено за отбранителни цели, съобщи Ройтерс. Същевременно според разсекретена оценка на американското разузнаване, с която Ройтерс се е запознал, Куба и Никарагуа разчитат в голяма степен на Китай за разработването на дронови системи. Директорът на кубинския военнопромишлен комплекс \"Гранма\" Ласаро Ернандес потвърди пр",
-        "date": "2027-01-01T16:23:32+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1276158-kuba-tvardi-che-proizvezhda-dronove-edinstveno-za-otbranitelni-tseli-spored-am",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14257868/f70f7c6ec5a044cd89ee61b125db3dd5--0--7d4d646612e048069dbfe4452db0d1c5.jpg"
-      },
-      {
-        "title": "Регистрирани са по-малко пътнотранспортни произшествия с фатален край в Австрия през миналата година",
-        "description": "През миналата година от ПТП в Австрия са загубили живота си 366 души, което е с 9,2 процента по-малко в сравнение с 2025 година, когато загиналите са 403. Така броят на жертвите е четвъртият най-нисък от началото на воденето на статистика от Министерството на вътрешните работи през 1950 година се посочва в съобщение, публикувано днес в канала на радиото и телевизията ОРФ. Невниманието и разсейването са предполагаемите основни причини за пътнотран",
-        "date": "2027-01-01T16:18:20+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1276161-registrirani-sa-po-malko-patnotransportni-proizshestviya-s-fatalen-kray-v-avstri",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/9060170/a5dcb96115ee45a98cf98491264238a5--0--e3d3acb02796413ebf800f517fc681ad.jpg"
-      },
-      {
-        "title": "Осемнадесет са вече жертвите на израелски обстрел в новогодишната нощ в ивицата Газа, обяви палестинска служба",
-        "description": "Най-малко 18 души бяха убити днес при израелски удари в ивицата Газа, съобщи палестинска спасителна служба, цитирана от Ройтерс. Това е най-големият брой жертви за едно денонощие, откакто на 10 декември израелският премиер Гади Айзенкот встъпи в длъжност. При артилерийски обстрел на семейно жилище в квартал \"Ат Туфа\" на град Газа са загинали седем души, съобщиха палестински представители. Сред жертвите са медицинският работник Уалид ал Халили и ч",
-        "date": "2027-01-01T16:07:45+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1276148-osemnadeset-sa-veche-zhertvite-na-izraelski-obstrel-v-novogodishnata-nosht-v-ivi",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14265918/9a5fc3d693ee402fa8babbde113f2a24--0--2063bd65d4544d0eab225c216ddaa9ed.jpg"
-      },
-      {
-        "title": "Един човек загина, а няколко бяха ранени при стрелба в американския щат Мериленд в новогодишната нощ",
-        "description": "Един човек загина, а няколко бяха ранени при стрелба в търговски комплекс в американския щат Мериленд в новогодишната нощ, предаде Асошиейтед прес. Стрелбата е станала в търговския комплекс \"Абърдийн шопинг плаза\", съобщи в социалната мрежа Екс службата на шерифа на окръг Харфорд, която води разследването по искане на полицията в Абърдийн. Засега не се съобщават повече подробности за инцидента. В бар с билярдна зала в търговския комплекс е било о",
-        "date": "2027-01-01T15:55:20+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1276146-edin-chovek-zagina-a-nyakolko-byaha-raneni-pri-strelba-v-amerikanskiya-shtat-me",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/12874416/964c3a3e603345b0bbd0a5064bd55344--0--d7bd774e4e69466786c0c5532f6189a5.jpg"
-      },
-      {
-        "title": "Над 20 ранени служители на силите за сигурност по време на протестите в Ливан в новогодишната нощ",
-        "description": "При нападения по време на протести в Бейрут и околностите му снощи са пострадали 24 ливански войници и служители на силите за сигурност - двама от тях сериозно, съобщиха днес въоръжените сили на страната, цитирани от Ройтерс. Агенцията отбелязва, че това се случва а фона на ескалиращо напрежение между правителството и подкрепяната от Иран групировка „Хизбула“. Според въоръжените сили, протестиращи са блокирали основни пътни артерии в столицата и ",
-        "date": "2027-01-01T15:29:35+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1276126-nad-20-raneni-sluzhiteli-na-silite-za-sigurnost-po-vreme-na-protestite-v-livan-v",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14263353/dc305d05e74348bfbc44641cca88d89e--0--e085f28a416f4210acda1d96adec1fc3.jpg"
-      },
-      {
-        "title": "Бурята \"Ерик\" връхлетя Франция със силен вятър, проливни дъждове и снеговалеж в планините, затруднявайки пътуванията по празниците",
-        "description": "Франция навлезе в 2027 г. с тежки метеорологични условия, след като бурята \"Ерик\" връхлетя днес голяма част от страната, особено западното крайбрежие, със силни ветрове, проливни дъждове и снеговалеж в планините, предаде Франс прес. Около 50 000 домакинства остават без електричество, а транспортът е сериозно затруднен в този период на новогодишните празниците. Националната метеорологична служба \"Метео-Франс\" обяви за два департамента в югозападна",
-        "date": "2027-01-01T15:15:34+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1276144-buryata-erik-vrahletya-frantsiya-sas-silen-vyatar-prolivni-dazhdove-i-snegova",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14266157/f1d4208964d94b6d952f1b520891f110--0--9910fad93bc14a3fb0ec78ea10e18397.jpg"
-      },
-      {
-        "title": "Трима мъже са ранени при взрив на граната край жилищна сграда в Киев, съобщи полицията",
-        "description": "Трима мъже са ранени при взрив край жилищна сграда в Дарницки район на украинската столица Киев, съобщи полицията, цитирана от Укринформ. \"Около 14:40 ч. в полицията е постъпил сигнал за експлозия на неизвестен предмет край жилищна сграда на улица \"Здолбунивска\", се посочва в съобщението. По информация към момента е избухнала граната, при което са пострадали трима мъже. И тримата са откарани в болница. На мястото на експлозията са изпратени следс",
-        "date": "2027-01-01T15:11:35+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1276141-trima-mazhe-sa-raneni-pri-vzriv-na-granata-kray-zhilishtna-sgrada-v-kiev-saobsh",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/14261639/1c64891690d54838a8df9fbf2cb8c0fb--0--917ea16e7b8d4b1bafea77e7917f3bb5.jpg"
-      },
-      {
-        "title": "Netherlands-Fireworks-New Year - БТА",
-        "description": "",
-        "date": "2027-01-01T15:06:33+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5fem15Z3JrRDJqbDRPX1ZrdmlOZ2pRZ2l3cW9CcmNHdkdKTHZscV82X2tIVlBjNVhCeTRpc0tsNDBVRGVuMFlCTDVvMkpCMTlTRFN3ZndmQQ?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "New Year's Day Spain - БТА",
-        "description": "",
-        "date": "2027-01-01T15:06:31+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXLWJCT3NIa0hNR0VOTENNSHM4S05saVBpYWxwWU54RnhVZnRneG5NWVdpeXZwaDNESXhaU2ZHUEZCam11LWtiemVEeFhTRnFhTzNLcFFnbw?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Switzerland Bar Fire Anniversary - БТА",
-        "description": "",
-        "date": "2027-01-01T15:06:30+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ka0pNbExhU3NfVm5vUHZPOVQ3dnA4VTdTeDRNYUU5bWNqa3Y0M1hsUVRuVVJicU9MdlBOUDNESzkxUFA4bE1rMjhPU05oTzRyQWFfVjYtNA?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Нигерия отзова постоянния си представител в ООН след изказвания за Куба",
-        "description": "Нигерия отзова постоянния си представител си в ООН поради публични изказвания, които той е направил относно американската военна операция в Куба, съобщи нигерийското правителство, цитирано от Франс прес. В своето изявление нигерийското правителство не споменава изказванията, приписвани на посланика Джимох Ибрахим, но според нигерийски медии той е осъдил американските удари по Хавана, като ги е определил като нарушение на международното право. \"Фе",
-        "date": "2027-01-01T14:33:43+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1276133-nigeriya-otzova-postoyanniya-si-predstavitel-v-oon-sled-izkazvaniya-za-kuba",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/1487776/7b5cece20efc4e44ad3ef7a40a482b7f--0--470cbb953b674f98b1271a28d0179044.jpg"
-      },
-      {
-        "title": "France Storm - БТА",
-        "description": "",
-        "date": "2027-01-01T14:09:03+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oWlhMV2swdC1QdUh0Vy1GUjdqbEU0d3RuYUtuMGhDampTOFBfSmxOSXo1RHRPb1ZQa2JVYWphSXQ2ZWNpNjVsSDJCQi0wUEJHUUxUcEV1UQ?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "Britain Weather - БТА",
-        "description": "",
-        "date": "2027-01-01T14:07:08+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vWlBsQ19oYWJVSVNKTWltdHYwRVdUdmpXdElCRjNGRm8wUjMyQ3VMa2lsbmN0RDV1NVBIUFg2RWlLZnhNQ09pY0EyOTZUSFN5c3dkT0w5QQ?oc=5",
-        "source": "БТА",
-        "image": null
-      },
-      {
-        "title": "От Левски: И на стадион \"ИНТЕРНЕТ\" сме домакини! Дигиталният свят е син - Sportal.bg",
-        "description": "",
-        "date": "2027-01-01T14:04:01+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GelJmdmZZNHN2S0hoeFFUb0g4ZzYwdlVTWXFkVGw4NVJUVUxQR0NTRnBLdVhfVU96ekRRWGFJYk9tZG51UkZQNUVZdE9NSU9PSWxUZUpR?oc=5",
-        "source": "Sportal.bg",
-        "image": null
-      },
-      {
-        "title": "Папа Лъв XIV с призив за мир и спасение за един свят, доминиран от \"поклонението пред властта\" през 2027 г. - ФОКУС",
-        "description": "",
-        "date": "2027-01-01T14:01:14+00:00",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZGJZRU5qTVR1cG9qRHFRWWF5MC05Z1ZqNFZhM05jMS1GbG1CNFl4RlBuaFFEZ29SeldFTkFEbDJxbDRtOGNqU3F0VVVNYXlrWmhDTHZNSzhUNjA0M2hxOHV6T1ZhTFhJeDIwdnlrVjRwZXdvaEZkRXAzRGljSVdtRmJIdUZ3R3M5MzQtSHFaQmNIeUlCUXpEM29QMm9hN2pWdkEwSUhuVkx3b25aeElsLWR1REI3NEVCcjAzWEZkZWU0YWhwSU5ZMjZ3eHJlWmNnd0VjRDlGSVU5N3pNenBoZWF6UDA3V0poUm5waGt3RHQ?oc=5",
-        "source": "ФОКУС",
-        "image": null
-      },
-      {
-        "title": "Левски: Дигиталният свят е син, и на стадион „ИНТЕРНЕТ“ сме домакини - Dsport.bg",
-        "description": "",
-        "date": "2027-01-01T13:54:43+00:00",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN3lZcnp1WGEwdEsxdlNPdjZBVTEwQmlpSEczUGVnLUdtVG1zRTY2bkpQMG5QcndIc2NCVzJ1a0kxUnVQWktEaUN5dGoxRVkzLUVNUXhRYWJoY0ktSGN3dldtUmFvdjIzenlJR2E5MHBZbUlPM2hmaS1EODNBTUo2X3FSbld1SDJrRVJQbXZEaDVOd0kwSGxfTEpn?oc=5",
-        "source": "Dsport.bg",
-        "image": null
-      },
-      {
-        "title": "Киев ще получи първите шведски бойни самолети през февруари, заяви Зеленски",
-        "description": "В новогодишното си обръщение украинският президент Володимир Зеленски заяви, че страната му ще получи първите си изтребители „Грипен“ от Швеция през февруари, предаде ДПА. Той отбеляза, че самолетите са способни да свалят руските планиращи бомби, които причиняват мащабни разрушения в районите близо до фронтовата линия. Президентът допълни, че Украйна води преговори и със САЩ относно доставката на 100 нови изтребителя Ф-16, но не даде повече подро",
-        "date": "2027-01-01T13:51:17+00:00",
-        "link": "https://www.bta.bg/bg/news/world/1276113-kiev-shte-poluchi-parvite-shvedski-boyni-samoleti-prez-fevruari-zayavi-zelenski",
-        "source": "БТА",
-        "image": "https://www.bta.bg/upload/1400756/203e357460534fd9b0eb5266d7105836--0--f1389c6ba8254a219aeecd5c2664c040.jpg"
       }
     ],
     "Наука": [
       {
-        "title": "Д-р Светлин Наков: Очаквам инцидентите с ИИ да зачестят, но не заради злонамерено действие на моделите - mediabricks.bg",
+        "title": "Д-р Светлин Наков: Очаквам инцидентите с ИИ да зачестят, но не заради злонамерено действие на моделите - MediaBricks",
         "description": "",
         "date": "2027-01-01T15:09:37+00:00",
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObzBwT1lTM1I1UW8xUWpGUGZCNUpxNUxxWmZrOGRDbEI0NzRNd2wzMTFiVjdxdWVKQmRXcUxvVmg5amhIbzdtb0VjcldnLVkwWEJpVlBKX3NCcmhfSTBqWnZiNlg3YWh3WUwwU2M2Z1NCZmVsdkJXMTVJSGYyZEtHXy1QUmNTU1EtZUNfYmJpaFVVQ2ZMSTRTdXRhMFpvWU1oa1JIZlpZazdPNjFQZ2p0My0xRWN6QWNzc09sUlVSMy1zaWFXM2Jz?oc=5",
-        "source": "mediabricks.bg",
+        "source": "MediaBricks",
         "image": null
       },
       {
@@ -420,6 +420,14 @@
         "date": "2027-01-01T13:47:00+00:00",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT1ZRbnFmSzkxVlRCVUlhT1FSNmlENEZ6dmVBYl9ZRnVwWHAwQzlfMzNQY3BvaWhmeURXZDVxOGc4VjdqMFVjWGxhNFZNMWxWb2xpNjZSeG1VQ2pGd1RRSWh6ZmxlMmZkS0o5SWVvc0JtVk5TZTN2ODJoRFd1cjVPaUJMX3BzZUlsc3h3eU8yTEZjSFA1SmRoc0dCTnBad0tPTlE1eE8wV21YWHVaTXdNRk9fZHFFaGkwRnkw?oc=5",
         "source": "БНТ Новини",
+        "image": null
+      },
+      {
+        "title": "Боряна Козарева от Селскостопанската академия бе отличена с наградата за принос към отворената наука - БТА",
+        "description": "",
+        "date": "2027-01-01T13:24:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdWV5R1Q1N3NHQ21IV1FYalZaN2E0SGc3RkZCeEtMdktNcTJDOHlaSDVSVVl2TEQ3TDZGdW5kZXFyMWJIdEdKUUNsVXVhVE5YVm9SU1Jwci1Kc1JWQl9XbHRQeWViYnRvX0JPck5vQ0lzN2hYMEwwdk9IM0NYZnFBSGFKVFVmQkFBeXhzY1VZbnFmbGJNS3RPVmNuRVNpbTVqWnh1YU5mcXlweG5UWnBvcDN2d3RJZw?oc=5",
+        "source": "БТА",
         "image": null
       },
       {
@@ -447,10 +455,10 @@
         "image": null
       },
       {
-        "title": "Боряна Козарева от Селскостопанската академия бе отличена с наградата за принос към отворената наука - БТА",
+        "title": "На форум в БАН бе обсъдено актуалното състояние на ветеринарномедицинската наука и образование - БТА",
         "description": "",
-        "date": "2026-12-31T12:45:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdWV5R1Q1N3NHQ21IV1FYalZaN2E0SGc3RkZCeEtMdktNcTJDOHlaSDVSVVl2TEQ3TDZGdW5kZXFyMWJIdEdKUUNsVXVhVE5YVm9SU1Jwci1Kc1JWQl9XbHRQeWViYnRvX0JPck5vQ0lzN2hYMEwwdk9IM0NYZnFBSGFKVFVmQkFBeXhzY1VZbnFmbGJNS3RPVmNuRVNpbTVqWnh1YU5mcXlweG5UWnBvcDN2d3RJZw?oc=5",
+        "date": "2027-01-01T06:54:05+00:00",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80N2stT0dzSHMyRGQ3R2MxeFdYRGxjZWpzcXVLQ3M5eHN2SENka2c2SnJLaVc5djNBYVNXN1JmaHQxZXV1a0JYcFItaExmMF9wd1U4YkpTRHNoRUItck1RTXc0TGJIR1hJRm5BS0gwZ19zSXQyemkw?oc=5",
         "source": "БТА",
         "image": null
       },
@@ -511,11 +519,19 @@
         "image": null
       },
       {
-        "title": "Изследване на майчината кърма е пример за гражданска наука, каза експертът Теодора Гандова - БТА",
+        "title": "INSAIT: 2026 г. беше година на исторически постижения за Института за компютърни науки, изкуствен интелект и технологии и България - MediaBricks",
+        "description": "",
+        "date": "2026-12-30T11:07:17+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMXFPLUZHX0Izc3h1eThNM1NfMWY0RUg3VVBFdkNaNTBqRzE0dGlScDFfS3I1cVd2OFJHbGNEX0pCV0VmZFVaZlduX1JWZkxBT21MM01YS2sySW0tVk9YV1FmcE9WTWstTG9VTGhNZV84Uzh2dmR5OTZJU1VDRXo4cE82UW16WmcxZ3RTNlNZZF9Ua0o0cUdrQkJ0RWZvbTVfS3Uxck5yY2RkMXM2UVpUbWxpem90UENpZ3NWSy1FNGtPelQ3Z0VwUXJNcmN0MVJDdlNzSy1FQmtLNlkwOGdoc1ZpQ2ZDODIwNzlMcDF3?oc=5",
+        "source": "MediaBricks",
+        "image": null
+      },
+      {
+        "title": "Изследване на майчината кърма е пример за гражданска наука, каза експертът Теодора Гандова - Утро Русе",
         "description": "",
         "date": "2026-12-30T07:39:20+00:00",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRDExUGpwQU9ScmFrWVNSdnN5dV9RMWN6TnVmcnJEVEpCVXlicHdXR2N4UllKTk5qR1I4bGVna2tzWjQ2SjVpWVJyV3NXYW9BdkpuQmc1MnlSZEM4aFpac2lBZkF3dER4RFB1eDZhQnhxZ0pCaV9TbXVWNTRTN1p5UjF4YnVrU1NNRmFTUlh6SWVncDgyZ1Y1bmV6WWV6TzFZdmZ5MlotaE5GZ2ZYNFlsNjdNZk0wMk5BM3hMeWNkT05KWGo3?oc=5",
-        "source": "БТА",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwRDRXVndBektwcHlWSkpfQmk0cllNem04ZVRVbkY5TDdRV2QtQms1V0dpWGpnR0NUUXhaamMxYzNkdm5JLUVBWXBlY3JiUdIBSEFVX3lxTE9lZmg0by1lcnloeEdmV0liWmVjTm9jUV9TdnhFN0c4bHFCc0RBWGZlQUo2aURqTU9hdEMwUWhjb1lscTlYVlFlZg?oc=5",
+        "source": "Утро Русе",
         "image": null
       },
       {
@@ -557,23 +573,15 @@
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQm4zdDlDeHNYRkVmQVlNZG1UN0lXdWFyY01YcDNLdUFlS0EyZjJFWnl3Y2d0LWRreE5sWnc2WjJGNmlmVVptUlpTMnQ3SDloTW14TzFxT1QxLWc0eE1GMlNfMmxhQmFhSGFaS3BxMTdiand4cDd6dGQ4ZUtqWFlBYnJiZzMtZ3BLNVZ6TVRpZExvakNiYXVKbEhwUjYwZ3pxWmpWckRKMjlueXYw?oc=5",
         "source": "Капитал",
         "image": null
-      },
-      {
-        "title": "XXXIX Международна научна конференция \"Лека атлетика и наука\" - nsa.bg",
-        "description": "",
-        "date": "2026-12-28T21:51:59+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQZ2tMdVBuNzBpOVFhdUp4Q291enZiaXFmeEdDbGcxOVFtdDV2SnVCTDJGYzc5UXhLd0JTdEhZckFSUTJDb28zLXBCMFMxN3Fha19uY2NFalFZYkZyNGNTZTA5Sjc2ZkVad1ZqS011UGFzeFJqRFRyNDhBckVxODI1NmNrRTVBbjlOOTZuczA4RXdiRDJYLVNZMDRkcUxXYmIwc0MtXzNGenBLdFBlZFh4NGpCclh0N21meUlNajJsNkV6RU1kMm5ib3lVUmpBZGltaGZDWFBUMnJMRkNHRWVOempkRUQ5WkxkWl9RR1ZKWVkxbEJ3cmF6c0dPclFNbnBBTVZuWTU0NWlqZDVIN0ZSWEJqcjFSQ3RhdlBSNmJzdDMwX3p0ZUp0Y0REYmhIMmlsYXU0Y3E1RlZDZw?oc=5",
-        "source": "nsa.bg",
-        "image": null
       }
     ],
     "Образование": [
       {
-        "title": "Джанлуиджи Буфон се върна в училище на 48, за да вземе истинска диплома - Artportal.news",
+        "title": "Джанлуиджи Буфон реши да се върне в училище на 48 години, за да завърши средното си образование - nova.bg",
         "description": "",
-        "date": "2027-01-01T12:26:57+00:00",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcVI4Wk9sTU1GNGR1eFpHYkdkRXJjM0hHeDFqVFB6LVQ1RlF1RXowSVJKdmFXaXk0VXB0MVA4V2ExR2xNWWhwOEhzbXpXN29iV09oQWNvWDFENjVIVldpMHdIazBCYmRlU3Y3X0pjS1g0UFM2LWlVdDdJUnBYU25tN3pKZUpzQVZnNXNLZGJGMU9EMEtWdXZQb012ZGZEMjRPVkRhOEtUbkJiMm1Z?oc=5",
-        "source": "Artportal.news",
+        "date": "2027-01-01T20:40:55+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi0AVBVV95cUxOaW0zUV9ObXVDVGc0RGV0X2lodWJKQ005MWxSWTBYamZUWU4xYXNWSXVKbk1tRnlpM0lpanBpaUFZMzJDaEdtMDhFS2tRd0VRX2o3eVlwRmhJZEZlUUVkbHluUTZ0eTFDVGNlNFdpeG1uTzZXLWo2Rk95WnhvZUxTSzFfaXFQOEJpX3EyRHlIRW44RTlJb1A4WXdHT18zd2M1ak9YYmIyMXZxWUxQSG15TGNXTURtY181MG1hczNfN2tNOUNmaXNzcE8yTGlNeTVUc0NPYTNhWXpyd2pjZUlLSlpZWEFQdlNnc3RGWU5jdWFOa0taZjBUQ0lJWndGOUQybkEwYW1PaW1wUHNUajlZYUpEVURWWWR6U1B2X1hWMGNmQkJ2Q3hFNDNBcHlKTmJzVjZzSkEwbzhDY0xYRmRwWGhyQWRIcVloTk9nRHFnOWFQYlRXSk5zMlRzeWJtd1hYb0ROWHY2eHdLaFdWdWZiUmJtelR3NEpaNDdrZF80djQ2OVdRbXZZR1pkVzM2ZXlBNVVnbU12akE5M3BuV2J6Ql80T3NCV1pNX1ZYRV9jVWc1TlAzQVB5YWdzS1hmZHlBU0Z0MERUVHljU1AyNW9xQ1pBakpfQURBZFNKazlJMkJ3ck5IekpSU0xmSENSR0NndmZKYjFoeWEyaVhIS3ZUSURxdVhfQXlaNWdoY2N6SHlUbk5rZ1FtRE8yZzl3ODZYZlhyXzEwT2ZJYlNSblFSMGloWEsxTXdOYXVMMkdqSnNSX0JBQlJ4aUtFQzZsd0pfb1liaFBydXdvaW5YQ0RVeXRHWEhETmEtQVJDNE1YY0NtS2ZrMjBCWkNhMGZHQWxWQzBrQWk0OHF5NHdGQUV3WDMxQmN6NFp0UUF6ZnN4X3VGdUgtV0pQUXVOODhYLV9xalJvS1ozYi1Kd1E5d0RtN2xNeXkzLWRHU3oxUkZPdTc?oc=5",
+        "source": "nova.bg",
         "image": null
       },
       {
@@ -585,11 +593,11 @@
         "image": null
       },
       {
-        "title": "Свободни работни места в Казанлък към 31.12.2026, обявени от Дирекция „Бюро по труда“ / Новини от Казанлък - Kazanlak.Com",
+        "title": "Професионалното образование трябва да заеме много по-важно място в българската образователна система, каза министър Георги Вълчев в Костинброд - БТА",
         "description": "",
-        "date": "2026-12-31T19:50:25+00:00",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14YmZhSEc4NEJ2amFJaDRtTV92UDlxSWxFQnJTXy1jbW1JQmdLU3ZNODBpbW9WZ3dwOTJvUmJZTUJsaHBiRF9QdWhrcTY?oc=5",
-        "source": "Kazanlak.Com",
+        "date": "2027-01-01T04:43:48+00:00",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORTl5VDdTU3ZsN3NTaEx5cV80b1N3RW44NllyUnFTUWI1b01KVmY1Qlg1aGxIZ2dpZHZEMHFBZTYyeTdaeDl1VmNTekg3TVlZUENlSkF5MkNhU0hvdVZyd1BnYjlWUGFXblR6MXhjQzFUMDV3VnBXY0RUUksyejVkVE85MEp2RFU4eGxBNlowRnE5bzRNdU85OWFOZ1FueU9WUUd5T3h3TnZTcDRFaDU4ZmVWd2ZoLVd0S0hyaXZmWlBjUQ?oc=5",
+        "source": "БТА",
         "image": null
       },
       {
@@ -625,10 +633,10 @@
         "image": null
       },
       {
-        "title": "„Яйцето“ в Софийския университет е отворено като зала за конференции и събития - Stolica.bg",
+        "title": "INSAIT към Софийския университет отчита над 12 милиона въпроса към чат асистента BgGPT - Stolica.bg",
         "description": "",
-        "date": "2026-12-29T20:47:00+00:00",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR09pM052dUdfQURrMWVuQmZjUXV4eFFTZ25GRWNJd1NkS293MUFzcE9Ca1F5SFY3YnM1WVF4VzBLV1RJOHFOYXNjT0tqclM2TEJ3b1pxelA5N0RoT1kycnZrS0ZwUFJpbzNNYkd3QXQ5TUlXSVZFTlFpZUM5aEZ5aWJ4U1BwX25JVUxVMVR3Qm84VWxYcmthdV9Hck9VNGpiYi12Y2t4YkxUcEdzSUVaOWFR?oc=5",
+        "date": "2026-12-29T23:13:00+00:00",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDhJcF9GVmVhVVgzaGJUSFZOdWVSZ0s3SktWNUNLNHdUXzJXY0VyZmh3WHRXa2sycGJham1Yb0UyYXVjT1VTaHlYaXdubEQ5UGh4MkJMVUNZVXBMNkFWQ3A5RFF4UnlJSUk2c2ZOSjUya0QyVHFVWmVDOHBjbGFvWFZCYTM5R2R6U0R3aHNEVHUxbE1tVzRwUF91YVk4VDZWNEY2bVcyNlFPTlQzX2o2c0xTdFN6cVlCZkUxVQ?oc=5",
         "source": "Stolica.bg",
         "image": null
       },
@@ -638,14 +646,6 @@
         "date": "2026-12-29T08:12:00+00:00",
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX0t6M0ViV0htRVhuYXEtblNuNkUybk5hNWxuOHJsYU15YTlVcFFfQ3BrNElHcW9uY3o5MmdoTEhsV1E5UjlZUlp3QUtTdHQ4NGVoWXBuRkpWeWlWcDM1Zk5OQnhIc0o0U3pMUlBOY0xNZ3RZRHFQbFp4Z1JsZ0VhSGo0ZEE0aXpUWkZyaXd2X180ZkRMWVB5NnNkem84NGxVU2MtSGpTV01iTzVPc3VmbVp5ZTB5cjJqZFRWWm45SEpDZ2w4NklDeF9xTQ?oc=5",
         "source": "bloombergtv.bg",
-        "image": null
-      },
-      {
-        "title": "Красимир Вълчев: \"Еразъм +\" трябва да се свърже с професионалното образование - БНР",
-        "description": "",
-        "date": "2026-12-28T21:55:50+00:00",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUJ6b25nZHpnSXo4bTdDVzdfMFFCanJydFctVy1GZV9uUmg4Z0pEZ0hFQlRRaDRJUzdFeWE5VXdURm5lLWJRd0ZtLXBsNGxVXzFmTEs2RWlrVFd4aEV5enJ1Mnk1VVR0UEJJSDZPRUhWS0lxVXBpZWRiaXhlMGV3U1pzc2NHY2VoV1ZOVmE5V1dUMEZjQm9BTUozNzlPQmx5d25YY3B5X0Njc1VZVVN4VW9qNFlxZw?oc=5",
-        "source": "БНР",
         "image": null
       }
     ],
@@ -865,18 +865,18 @@
     },
     "Наука": {
       "fresh": true,
-      "count": 20,
+      "count": 21,
       "feeds": 1
     },
     "Образование": {
       "fresh": true,
-      "count": 10,
+      "count": 9,
       "feeds": 1
     },
     "Технологии": {
-      "fresh": true,
+      "fresh": false,
       "count": 25,
-      "feeds": 1
+      "feeds": 0
     }
   }
 }
